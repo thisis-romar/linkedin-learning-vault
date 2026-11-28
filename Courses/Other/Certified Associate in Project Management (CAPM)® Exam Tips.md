@@ -21,7 +21,7 @@ status: not-started
 created: 2026-11-28
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/pathways/30-60-90/Courses/Other/Certified%20Associate%20in%20Project%20Management%20(CAPM)%C2%AE%20Exam%20Tips.md)
+> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/roadmaps/analytics-automation-business-analysis/Courses/Other/Certified%20Associate%20in%20Project%20Management%20(CAPM)%C2%AE%20Exam%20Tips.md)
 
 # Certified Associate in Project Management (CAPM)® Exam Tips
 

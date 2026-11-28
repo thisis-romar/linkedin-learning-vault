@@ -25,7 +25,7 @@ status: not-started
 created: 2026-11-28
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/pathways/30-60-90/Courses/Other/Microsoft%20Fabric%20Analytics%20Engineer%20Associate%20(DP-600)%20Cert%20Prep%20by%20Microsoft%20Press.md)
+> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/roadmaps/analytics-automation-business-analysis/Courses/Other/Microsoft%20Fabric%20Analytics%20Engineer%20Associate%20(DP-600)%20Cert%20Prep%20by%20Microsoft%20Press.md)
 
 # Microsoft Fabric Analytics Engineer Associate (DP-600) Cert Prep by Microsoft Press
 

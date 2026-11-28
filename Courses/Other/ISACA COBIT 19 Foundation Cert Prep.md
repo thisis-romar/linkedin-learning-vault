@@ -21,7 +21,7 @@ status: not-started
 created: 2026-11-28
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/pathways/30-60-90/Courses/Other/ISACA%20COBIT%2019%20Foundation%20Cert%20Prep.md)
+> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/roadmaps/analytics-automation-business-analysis/Courses/Other/ISACA%20COBIT%2019%20Foundation%20Cert%20Prep.md)
 
 # ISACA COBIT 19 Foundation Cert Prep
 

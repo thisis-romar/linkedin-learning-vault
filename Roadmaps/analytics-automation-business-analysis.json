@@ -1,0 +1,255 @@
+{
+  "schema_version": 1,
+  "kind": "curated",
+  "title": "Analytics, automation and business analysis",
+  "shared": [
+    {
+      "id": "az-900",
+      "url": "https://www.linkedin.com/learning/microsoft-azure-fundamentals-az-900-cert-prep-by-microsoft-press",
+      "note": "Courses/Other/Microsoft Azure Fundamentals (AZ-900) Cert Prep by Microsoft Press.md"
+    },
+    {
+      "id": "dp-900",
+      "url": "https://www.linkedin.com/learning/microsoft-azure-data-fundamentals-dp-900-cert-prep-by-microsoft-press",
+      "note": "Courses/Other/Microsoft Azure Data Fundamentals (DP-900) Cert Prep by Microsoft Press.md"
+    },
+    {
+      "id": "sc-900",
+      "url": "https://www.linkedin.com/learning/microsoft-security-compliance-and-identity-fundamentals-sc-900-cert-prep-by-microsoft-press",
+      "note": "Courses/Other/Microsoft Security, Compliance, and Identity Fundamentals (SC-900) Cert Prep by Microsoft Press.md"
+    },
+    {
+      "id": "power-query",
+      "url": "https://www.linkedin.com/learning/excel-power-query-for-beginners-25101020",
+      "note": "Courses/Data Science/Excel- Power Query for Beginners.md"
+    },
+    {
+      "id": "power-bi-desktop",
+      "url": "https://www.linkedin.com/learning/learning-power-bi-desktop-25612913",
+      "note": "Courses/Data Science/Learning Power BI Desktop.md"
+    },
+    {
+      "id": "sql",
+      "url": "https://www.linkedin.com/learning/sql-essential-training-20685933",
+      "note": "Courses/Data Science/SQL Essential Training.md"
+    },
+    {
+      "id": "dax",
+      "url": "https://www.linkedin.com/learning/power-bi-data-modeling-with-dax-26160373",
+      "note": "Courses/Data Science/Power BI Data Modeling with DAX.md"
+    },
+    {
+      "id": "excel-data-model",
+      "url": "https://www.linkedin.com/learning/excel-working-together-with-power-query-and-power-pivot",
+      "note": "Courses/Data Science/Excel- Working Together with Power Query and Power Pivot.md"
+    },
+    {
+      "id": "azure-functions",
+      "url": "https://www.linkedin.com/learning/azure-essential-training-for-developers",
+      "note": "Courses/Cloud Computing/Azure Essential Training for Developers.md"
+    },
+    {
+      "id": "azure-identity",
+      "url": "https://www.linkedin.com/learning/microsoft-azure-identity-and-access-management-23388392",
+      "note": "Courses/Cloud Computing/Microsoft Azure- Identity and Access Management.md"
+    },
+    {
+      "id": "power-automate",
+      "url": "https://www.linkedin.com/learning/microsoft-power-automate-essential-training-26159458",
+      "note": "Courses/Other/Microsoft Power Automate Essential Training.md"
+    },
+    {
+      "id": "power-apps",
+      "url": "https://www.linkedin.com/learning/microsoft-power-apps-essential-training-the-basics-25188686",
+      "note": "Courses/Other/Microsoft Power Apps Essential Training- The Basics.md"
+    },
+    {
+      "id": "business-analysis",
+      "url": "https://www.linkedin.com/learning/business-analysis-foundations-4",
+      "note": "Courses/Data Science/Business Analysis Foundations.md"
+    },
+    {
+      "id": "requirements",
+      "url": "https://www.linkedin.com/learning/requirements-elicitation-and-analysis",
+      "note": "Courses/Data Science/Requirements Elicitation and Analysis.md"
+    },
+    {
+      "id": "project-management",
+      "url": "https://www.linkedin.com/learning/project-management-simplified-2019",
+      "note": "Courses/Data Science/Project Management Simplified.md"
+    },
+    {
+      "id": "ctfl",
+      "url": "https://www.linkedin.com/learning/international-software-testing-qualifications-board-istqb-4-0-plus-foundation-cert-prep",
+      "note": "Courses/Software Development/International Software Testing Qualifications Board (ISTQB) 4.0+ Foundation Cert Prep.md"
+    },
+    {
+      "id": "data-governance",
+      "url": "https://www.linkedin.com/learning/learning-data-governance-14224082",
+      "note": "Courses/Data Science/Learning Data Governance.md"
+    },
+    {
+      "id": "data-management",
+      "url": "https://www.linkedin.com/learning/data-management-essential-training",
+      "note": "Courses/Data Science/Data Management Essential Training.md"
+    },
+    {
+      "id": "capm",
+      "url": "https://www.linkedin.com/learning/certified-associate-in-project-management-capm-exam-tips",
+      "note": "Courses/Other/Certified Associate in Project Management (CAPM)® Exam Tips.md"
+    },
+    {
+      "id": "cobit",
+      "url": "https://www.linkedin.com/learning/isaca-cobit-19-foundation-cert-prep-49391079",
+      "note": "Courses/Other/ISACA COBIT 19 Foundation Cert Prep.md"
+    },
+    {
+      "id": "six-sigma",
+      "url": "https://www.linkedin.com/learning/lean-six-sigma-foundations",
+      "note": "Courses/Hardware/Lean Six Sigma Foundations.md"
+    },
+    {
+      "id": "dp-600",
+      "url": "https://www.linkedin.com/learning/microsoft-fabric-analytics-engineer-associate-dp-600-cert-prep-by-microsoft-press",
+      "note": "Courses/Other/Microsoft Fabric Analytics Engineer Associate (DP-600) Cert Prep by Microsoft Press.md"
+    },
+    {
+      "id": "dp-700",
+      "url": "https://www.linkedin.com/learning/implementing-data-engineering-solutions-using-microsoft-fabric-dp-700-cert-prep-by-microsoft-press",
+      "note": "Courses/Other/Implementing Data Engineering Solutions Using Microsoft Fabric (DP-700) Cert Prep by Microsoft Press.md"
+    },
+    {
+      "id": "pyspark",
+      "url": "https://www.linkedin.com/learning/pyspark-essential-training-introduction-to-building-data-pipelines",
+      "note": "Courses/Data Science/PySpark Essential Training- Introduction to Building Data Pipelines.md"
+    },
+    {
+      "id": "synapse",
+      "url": "https://www.linkedin.com/learning/microsoft-azure-synapse-for-developers-14246261",
+      "note": "Courses/Cloud Computing/Microsoft Azure Synapse for Developers.md"
+    },
+    {
+      "id": "rpa-developer",
+      "url": "https://www.linkedin.com/learning/paths/become-an-rpa-developer",
+      "note": "Paths/Cloud Computing/Learning Paths/Become an RPA Developer.md"
+    }
+  ],
+  "routes": [
+    {
+      "id": "power-bi-analytics",
+      "title": "Power BI and analytics",
+      "milestones": [
+        {
+          "label": "Day 30",
+          "focus": [
+            "dp-900",
+            "power-query",
+            "power-bi-desktop",
+            "sql"
+          ]
+        },
+        {
+          "label": "Day 60",
+          "focus": [
+            "dax",
+            "power-bi-desktop",
+            "azure-identity"
+          ]
+        },
+        {
+          "label": "Day 90",
+          "focus": [
+            "excel-data-model",
+            "ctfl"
+          ]
+        },
+        {
+          "label": "Months 6–12",
+          "focus": [
+            "dp-600",
+            "dp-700",
+            "pyspark",
+            "synapse"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "automation-integration",
+      "title": "Automation and integration",
+      "milestones": [
+        {
+          "label": "Day 30",
+          "focus": [
+            "az-900",
+            "azure-functions",
+            "sql"
+          ]
+        },
+        {
+          "label": "Day 60",
+          "focus": [
+            "power-automate",
+            "power-apps"
+          ]
+        },
+        {
+          "label": "Day 90",
+          "focus": [
+            "azure-functions",
+            "azure-identity",
+            "ctfl"
+          ]
+        },
+        {
+          "label": "Months 6–12",
+          "focus": [
+            "rpa-developer",
+            "dp-700",
+            "pyspark"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "business-analysis-qa",
+      "title": "Business analysis and QA",
+      "milestones": [
+        {
+          "label": "Day 30",
+          "focus": [
+            "business-analysis",
+            "requirements",
+            "project-management",
+            "sc-900"
+          ]
+        },
+        {
+          "label": "Day 60",
+          "focus": [
+            "requirements",
+            "ctfl"
+          ]
+        },
+        {
+          "label": "Day 90",
+          "focus": [
+            "ctfl",
+            "capm",
+            "data-management",
+            "cobit"
+          ]
+        },
+        {
+          "label": "Months 6–12",
+          "focus": [
+            "data-governance",
+            "data-management",
+            "cobit",
+            "six-sigma"
+          ]
+        }
+      ]
+    }
+  ]
+}

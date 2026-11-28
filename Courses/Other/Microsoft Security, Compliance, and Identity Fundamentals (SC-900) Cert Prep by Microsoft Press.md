@@ -23,7 +23,7 @@ status: not-started
 created: 2026-11-28
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/pathways/30-60-90/Courses/Other/Microsoft%20Security%2C%20Compliance%2C%20and%20Identity%20Fundamentals%20(SC-900)%20Cert%20Prep%20by%20Microsoft%20Press.md)
+> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/roadmaps/analytics-automation-business-analysis/Courses/Other/Microsoft%20Security%2C%20Compliance%2C%20and%20Identity%20Fundamentals%20(SC-900)%20Cert%20Prep%20by%20Microsoft%20Press.md)
 
 # Microsoft Security, Compliance, and Identity Fundamentals (SC-900) Cert Prep by Microsoft Press
 

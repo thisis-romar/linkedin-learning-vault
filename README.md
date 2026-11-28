@@ -4,7 +4,7 @@
 
 Obsidian knowledge vault with 3,600+ interlinked notes from the LinkedIn Learning Technology catalog.
 
-The [[30-60-90]] study plan maps LinkedIn Learning courses to three pathways in Power BI, automation and business analysis. [Read the roadmap on GitHub](Roadmaps/30-60-90.md).
+The [[30-60-90|Analytics, automation and business analysis]] roadmap uses one shared course list across three study routes. [Read the roadmap on GitHub](Roadmaps/30-60-90.md).
 
 | | Count |
 |---|---:|

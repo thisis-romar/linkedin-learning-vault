@@ -23,7 +23,7 @@ status: not-started
 created: 2026-11-28
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/pathways/30-60-90/Courses/Other/Implementing%20Data%20Engineering%20Solutions%20Using%20Microsoft%20Fabric%20(DP-700)%20Cert%20Prep%20by%20Microsoft%20Press.md)
+> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/roadmaps/analytics-automation-business-analysis/Courses/Other/Implementing%20Data%20Engineering%20Solutions%20Using%20Microsoft%20Fabric%20(DP-700)%20Cert%20Prep%20by%20Microsoft%20Press.md)
 
 # Implementing Data Engineering Solutions Using Microsoft Fabric (DP-700) Cert Prep by Microsoft Press
 

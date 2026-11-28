@@ -21,7 +21,7 @@ status: not-started
 created: 2026-11-28
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/pathways/30-60-90/Courses/Other/Microsoft%20Power%20Automate%20Essential%20Training.md)
+> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/roadmaps/analytics-automation-business-analysis/Courses/Other/Microsoft%20Power%20Automate%20Essential%20Training.md)
 
 # Microsoft Power Automate Essential Training
 

@@ -21,7 +21,7 @@ status: not-started
 created: 2026-11-28
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/pathways/30-60-90/Courses/Other/Microsoft%20Power%20Apps%20Essential%20Training-%20The%20Basics.md)
+> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/roadmaps/analytics-automation-business-analysis/Courses/Other/Microsoft%20Power%20Apps%20Essential%20Training-%20The%20Basics.md)
 
 # Microsoft Power Apps Essential Training: The Basics
 
