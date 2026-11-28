@@ -4,6 +4,8 @@
 
 Obsidian knowledge vault with 3,600+ interlinked notes from the LinkedIn Learning Technology catalog.
 
+The [[30-60-90]] study plan maps LinkedIn Learning courses to three pathways in Power BI, automation and business analysis. [Read the roadmap on GitHub](Roadmaps/30-60-90.md).
+
 | | Count |
 |---|---:|
 | Learning Paths + Certificates | 376 |
@@ -12,7 +14,7 @@ Obsidian knowledge vault with 3,600+ interlinked notes from the LinkedIn Learnin
 | Skills | 916 |
 | LinkedIn Official Topics | 12 |
 
-> **You are on `main` — the source-of-truth branch.** Notes use Obsidian `[[wikilinks]]` that won't resolve on GitHub. To browse on GitHub, switch to the **[github-browse](../../tree/github-browse)** branch. To view as a website, visit the **[Quartz site](https://thisis-romar.github.io/linkedin-learning-vault)**.
+> **You are on `main` or a study branch based on it.** The source vault uses Obsidian `[[wikilinks]]`. To follow those links on GitHub, browse the **[github-browse](../../tree/github-browse)** mirror of `main`. To view the vault as a website, visit the **[Quartz site](https://thisis-romar.github.io/linkedin-learning-vault)**.
 
 ## How to Access
 
