@@ -14,6 +14,8 @@ The plan uses **29 linked chapters and 43 lessons**. Each chapter is paired with
 
 The PL-300 chapters follow the exam blueprint. Week 4 covers **Prepare the data**, Weeks 5–6 cover **Model the data**, Week 7 covers **Visualize and analyze the data**, and Week 8 covers **Manage and secure Power BI**. [PL-300 study guide][pl300-guide]
 
+Publish the first VMC portfolio version at the end of Week 4 when the SQL check passes. Start applying once you can show runnable SQL and a report preview, with Week 7 as the working target. [Portfolio and application checkpoints](#portfolio-publishing-and-first-applications) · [Job search in months 4 to 6](#job-search-for-months-4-to-6)
+
 ## Set up the SQL practice
 
 Unpack `VMC SQL-first practice.zip` and start with `START-HERE.md`. From the project root, install the pinned DuckDB version with `python -m pip install -r requirements.txt` in a virtual environment. Run `python run.py --verify` to see the control totals. Write your port and per-device SELECTs in `practice/my_ports.sql` and `practice/my_devices.sql`.
@@ -200,6 +202,34 @@ Save your `port_qa` result from each `open_snapshot()` connection to a separate 
 
 Confirm **zero removed rows and one added review row**, `D001-P99`. The two changed results should agree. The case record states what would close the issue and which Desktop or Service evidence still awaits a live run.
 
+## Portfolio publishing and first applications
+
+Use VMC as the main case study. The GitHub README should let a reviewer understand the fixture-to-port problem, run the SQL and see why a flagged port needs review. Link that page from the résumé and, if you use a separate portfolio page, from its project index.
+
+| When | What to publish or do |
+| --- | --- |
+| **End of Week 4** | After the SQL check passes, publish a SQL-first GitHub case study. Include the port and device queries, a runnable synthetic or publication-approved sample, one verification command, and the expected results for the included sample. Test the instructions from a clean checkout. Explain the one-row-per-port grain and trace a review case from input to result. |
+| **Weeks 4–8, target Week 7** | Add a Power BI screenshot or a short walkthrough as soon as the report preview is ready. Demonstrate the device filter and review list using public-safe inputs. Test the links while signed out, then start applying with the repository and preview. Start with GTA reporting, BI and data analyst roles where the requirements match your experience. Use data quality or operations analyst titles where the work includes reconciliation and recurring reports. |
+| **Weeks 8–13** | Attach the Desktop refresh and SQL export comparison when you complete that check. Label a static preview as a snapshot while live evidence is pending. By Week 13, show the added port, the before-and-after review count, the reviewer’s first action and the closure rule. Add a small Invoicing example with synthetic or cleared values to show the reconciliation method transfers. |
+
+For a public report preview, screenshots or a walkthrough can show the results with no viewer account. A live Service link depends on access and licensing. Power BI Publish to web can expose underlying model data, so use synthetic or publication-approved inputs for any public embed. [Power BI sharing][portfolio-share] · [Power BI Publish to web][portfolio-public]
+
+Keep the first paid exam slot for PL-300 on the schedule above. Use DataCamp for a specific SQL drill if it helps. If Python comes up across your target roles or interviews, use an applicable IBM module and apply it to one small project. Add a Tableau sample when target postings repeatedly ask for Tableau. [DataCamp SQL track][portfolio-datacamp] · [IBM Data Analyst curriculum][portfolio-ibm]
+
+## Job search for months 4 to 6
+
+Start with about five hours per week. A workable pace is two to three tailored applications, one conversation or follow-up and one interview practice session each week. Adjust the pace around eligible postings and scheduled interviews. Keep a tracker with the role and posting link, key requirements, portfolio evidence sent, stage, next action and date.
+
+| Month | Applications and outreach | Portfolio and interview work |
+| --- | --- | --- |
+| **4 · Test your positioning** | Pick two target titles that fit the work you can show. Save representative GTA postings and tailor the top résumé bullets to the stated requirements. Ask a peer, recruiter or former colleague to review the résumé and project links. | Practise a 90-second VMC walkthrough covering the input problem, the SQL check, the report and the decision. Reproduce the grouped join and one device’s totals without reading the solution. |
+| **5 · Practise what interviews test** | Continue applying and follow up when you have a contact and a useful update. Record the questions and hiring stages in the tracker. | Each week, practise a timed join and aggregation, a Power BI measure under a filter, or a reconciliation case. Use interview feedback to improve the case study or the matching résumé bullet. Link to the exact evidence a reviewer should see. |
+| **6 · Focus on the roles getting traction** | Compare which titles and teams led to screens or interviews. Focus the next round on those matches and recent postings with similar duties. | Improve one work sample around a skill that comes up repeatedly, such as T-SQL, Tableau, Python ingestion or a Fabric pipeline. Choose any next credential using the requirements in those postings. [Credential options](credentials.md#what-to-pursue-first) |
+
+Review the tracker each week. If applications rarely lead to screens, check role fit, résumé wording and whether the evidence links work for a signed-out viewer. If you get screens and stall at technical interviews, record the specific skill gap and practise it on VMC or an equivalent sample before the next interview.
+
+Consider a part-time bridge role if it meets an income need or offers a defined reporting assignment. For internal and volunteer projects, look for a sponsor, approved data and a decision to support, such as who owns the next step on a weekly exception report. Keep direct analyst applications in progress. [Toronto Data for Good volunteer page][portfolio-volunteer]
+
 [pl300-guide]: https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/pl-300
 [pl300-exam]: https://learn.microsoft.com/en-us/credentials/certifications/data-analyst-associate/
 [ms-prep]: https://learn.microsoft.com/en-us/training/modules/clean-data-power-bi/
@@ -207,6 +237,11 @@ Confirm **zero removed rows and one added review row**, `D001-P99`. The two chan
 [ms-roles]: https://learn.microsoft.com/en-us/power-bi/collaborate-share/service-roles-new-workspaces
 [duckdb-insert]: https://duckdb.org/docs/current/sql/statements/insert
 [filter-chapter]: ../Courses/Data%20Science/Power%20BI%20Challenges-%2015%20Skills-Building%20Analytics%20Exercises%20for%20Data%20Professionals.md#4-design-report-page-filters
+[portfolio-share]: https://learn.microsoft.com/en-us/power-bi/collaborate-share/service-share-dashboards
+[portfolio-public]: https://learn.microsoft.com/en-us/power-bi/collaborate-share/service-publish-to-web
+[portfolio-datacamp]: https://www.datacamp.com/tracks/associate-data-analyst-in-sql
+[portfolio-ibm]: https://www.coursera.org/professional-certificates/ibm-data-analyst
+[portfolio-volunteer]: https://toronto.dataforgood.ca/become-a-volunteer/
 
 <!-- Lesson links -->
 [sql-relational]: ../Courses/Data%20Science/SQL%20Essential%20Training.md#relational-database-theory
