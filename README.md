@@ -4,7 +4,7 @@
 
 Obsidian knowledge vault with 3,600+ interlinked notes from the LinkedIn Learning Technology catalog.
 
-The [[30-60-90|VMC fixture-to-port roadmap]] starts with SQL and ETL, then uses the reconciled ports for reporting and business operations. [Read the roadmap](Roadmaps/30-60-90.md) · [Three hands-on courses](Roadmaps/vmc-applied-practice.json)
+The [[30-60-90|VMC fixture-to-port roadmap]] starts with SQL and ETL, then uses the reconciled ports for reporting and business operations. [Read the roadmap](Roadmaps/30-60-90.md) · [Credential order, coverage and fees](Roadmaps/credentials.md) · [Three hands-on courses](Roadmaps/vmc-applied-practice.json)
 
 | | Count |
 |---|---:|
