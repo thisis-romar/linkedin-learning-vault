@@ -10,7 +10,7 @@ Spend about five hours a week on this 13-week plan. Weeks 1–4 build the fixtur
 
 **Start PL-300 prep at the end of Week 4**, after your SQL passes. Take Microsoft's practice assessment as a diagnostic and start its Power Query module. Reserve one 60–90 minute exam-prep session each week through Week 8, alongside the VMC build. Aim for **Weeks 9–10** to book or sit the exam once you can repeat the VMC report and explain mistakes from a fresh practice attempt across all four exam areas. [PL-300 study guide][pl300-guide] · [Microsoft practice assessment][pl300-exam] · [Clean, Transform, and Load Data in Power BI][ms-prep]
 
-The plan uses **29 linked chapters and 43 lessons**. Each chapter is paired with the part of the VMC exercise it supports. Watch the named lessons in the order shown, then run the week's SQL check. Chapter links open the exact section of the vault. Lesson headings lead to LinkedIn Learning. The two Week 7 challenge videos open directly.
+The plan uses **29 linked chapters and 43 lessons**. Each chapter is paired with the part of the VMC exercise it supports. Follow the lessons and SQL checks in the order shown. Chapter links open the exact section of the vault. Lesson headings lead to LinkedIn Learning. The two Week 7 challenge videos open directly.
 
 The PL-300 chapters follow the exam blueprint. Week 4 covers **Prepare the data**, Weeks 5–6 cover **Model the data**, Week 7 covers **Visualize and analyze the data**, and Week 8 covers **Manage and secure Power BI**. [PL-300 study guide][pl300-guide]
 
@@ -78,12 +78,13 @@ Expect **624 physical rows**. Three distinct ports target `(116, 1)` and each re
   - Revisit the grouping pattern and change the grain to one row per device. [8. Grouping][ch-sql-8]
 - *ETL in Python and SQL*
   - Check the staged result against the reference in both directions. [3. Loading Data into Target Systems][ch-etl-3] · [Loading data into relational databases][etl-load] · [Data quality checks and validation with SQL][etl-validate]
-- *Complete Guide to Power BI for Data Analysts by Microsoft Press*
-  - Start the PL-300 preparation block by inspecting Power Query's applied steps. [2. Importing and Transforming Data Using Power Query Editor][ch-pbi-2] · [Power Query Editor overview][pbi-power-query]
 
 Finish `practice/my_devices.sql` by grouping `submitted_ports` by device. Run `python practice/check_sql.py`. Read both directions of each `EXCEPT ALL` for ports and device summaries. Save the checker result and a short source-to-output trace of `D001-P02`.
 
 All difference counts should be zero, including both replays and the malformed/duplicate test. The baseline is **624 / 230 / 394** for total ports, exact matches and review. The added port produces **625 / 230 / 395** on both runs.
+
+- *Complete Guide to Power BI for Data Analysts by Microsoft Press*
+  - After the SQL passes, start PL-300 prep by inspecting Power Query's applied steps. [2. Importing and Transforming Data Using Power Query Editor][ch-pbi-2] · [Power Query Editor overview][pbi-power-query]
 
 Open the PL-300 outline, run the diagnostic and start **Prepare the data**. Start a study log with the first three gaps you find. [PL-300 study guide][pl300-guide] · [Practice assessment][pl300-exam] · [Power Query module][ms-prep]
 
