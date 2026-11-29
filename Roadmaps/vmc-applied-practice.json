@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "kind": "curated",
+  "title": "VMC hands-on practice",
+  "shared": [
+    {
+      "id": "etl-lab",
+      "url": "https://www.linkedin.com/learning/etl-in-python-and-sql",
+      "note": "Courses/Data Science/ETL in Python and SQL.md"
+    },
+    {
+      "id": "report-lab",
+      "url": "https://www.linkedin.com/learning/power-bi-challenges-15-skills-building-analytics-exercises-for-data-professionals",
+      "note": "Courses/Data Science/Power BI Challenges- 15 Skills-Building Analytics Exercises for Data Professionals.md"
+    },
+    {
+      "id": "ops-lab",
+      "url": "https://www.linkedin.com/learning/business-analysis-foundations-business-process-modeling",
+      "note": "Courses/Data Science/Business Analysis Foundations- Business Process Modeling.md"
+    }
+  ]
+}
