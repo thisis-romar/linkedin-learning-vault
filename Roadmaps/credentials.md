@@ -8,7 +8,7 @@ tags:
 
 Provider details checked November 29, 2026. Use the [VMC fixture-to-port project](30-60-90.md) as the work sample. The audit ranks SQL/ETL first, reporting second and business operations third after weighting existing portfolio evidence. That sets the learning order. **PL-300 is the first paid exam** because one exam assesses the Power Query, semantic modeling, DAX and report work you can demonstrate in VMC. **DP-700 is the next exam for a Fabric pipeline role** after you build and run the pipeline.
 
-Start PL-300 prep at the end of Week 4 after the SQL checks pass. Use Weeks 5–8 for modeling, DAX, reporting and the service. Use Weeks 9–10 for a fresh practice assessment and an exam sitting if ready. [13-week lesson and SQL schedule](vmc-week-by-week.md)
+Start PL-300 prep at the end of Week 4 after the SQL checks pass. Use Weeks 5–8 for modeling, DAX, reporting and the service. Use Weeks 9–10 for a fresh practice assessment and an exam sitting if ready. [13-week chapter, lesson and SQL schedule](vmc-week-by-week.md)
 
 ## What to pursue first
 

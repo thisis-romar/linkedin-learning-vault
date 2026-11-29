@@ -10,7 +10,9 @@ Spend about five hours a week on this 13-week plan. Weeks 1–4 build the fixtur
 
 **Start PL-300 prep at the end of Week 4**, after your SQL passes. Take Microsoft's practice assessment as a diagnostic and start its Power Query module. Reserve one 60–90 minute exam-prep session each week through Week 8, alongside the VMC build. Aim for **Weeks 9–10** to book or sit the exam once you can repeat the VMC report and explain mistakes from a fresh practice attempt across all four exam areas. [PL-300 study guide][pl300-guide] · [Microsoft practice assessment][pl300-exam] · [Clean, Transform, and Load Data in Power BI][ms-prep]
 
-The named lessons go to their exact headings in the vault. Select the heading to watch on LinkedIn Learning. The two Week 7 challenge videos link directly to their recordings from the chapter note.
+The plan uses **29 linked chapters and 43 lessons**. Each chapter is paired with the part of the VMC exercise it supports. Watch the named lessons in the order shown, then run the week's SQL check. Chapter links open the exact section of the vault. Lesson headings lead to LinkedIn Learning. The two Week 7 challenge videos open directly.
+
+The PL-300 chapters follow the exam blueprint. Week 4 covers **Prepare the data**, Weeks 5–6 cover **Model the data**, Week 7 covers **Visualize and analyze the data**, and Week 8 covers **Manage and secure Power BI**. [PL-300 study guide][pl300-guide]
 
 ## Set up the SQL practice
 
@@ -41,7 +43,10 @@ Use `db.sql("SELECT ...").show()` for a quick check. After Week 4, use `db.sql(P
 
 ## Week 1 · Read the two inputs
 
-- *SQL Essential Training* · [Relational database theory][sql-relational] · [Query composition][sql-composition] · [Aggregate functions][sql-aggregates]
+- *SQL Essential Training*
+  - Identify the keys for a physical port and a fixture start. [1. The Basics of Database Structures][ch-sql-1] · [Relational database theory][sql-relational]
+  - Select the raw `D001-P02` record. [4. Composing Queries][ch-sql-4] · [Query composition][sql-composition]
+  - Count fixture rows, port rows and distinct devices. [7. SQL Functions][ch-sql-7] · [Aggregate functions][sql-aggregates]
 
 Use `SELECT`, `WHERE` and `COUNT` to profile both tables. Write the key for a physical port and the two fields that define a fixture start. Pull the raw row for device `D001`, port `2`. Search the fixture table for its universe and address. Write a short rule for exact matches and review cases.
 
@@ -49,7 +54,8 @@ Confirm **624 ports across 64 devices and 68,502 fixture rows**. `D001-P02` poin
 
 ## Week 2 · Normalize coordinates and reject bad input
 
-- *ETL in Python and SQL* · [Extracting your data][etl-extract] · [Cleaning, preprocessing data, and data formatting][etl-clean] · [Standardization, handling duplicates, and missing values][etl-standardize]
+- *ETL in Python and SQL*
+  - Stage the two CSV inputs and normalize their fields. [2. Extracting and Transforming Data with Python][ch-etl-2] · [Loading data from different sources][etl-sources] · [Extracting your data][etl-extract] · [Cleaning, preprocessing data, and data formatting][etl-clean] · [Standardization, handling duplicates, and missing values][etl-standardize]
 
 Build staging SELECTs that trim spaces and parse port numbers and coordinates as non-negative, 32-bit integers. Combine a digits-only check with `TRY_CAST`. Keep a port with an invalid coordinate available for review. Use `GROUP BY` and `HAVING` to detect duplicate physical port keys and count repeated target coordinates separately.
 
@@ -57,7 +63,10 @@ Confirm that ` 003 ` becomes `3` and `2147483647` stays valid. An empty value, `
 
 ## Week 3 · Join grouped fixtures to ports
 
-- *SQL Essential Training* · [Joins explained][sql-joins] · [The LEFT JOIN][sql-left] · [Grouping by many fields][sql-group-keys] · [IF THEN logic with CASE][sql-case]
+- *SQL Essential Training*
+  - Translate the four match rules into `CASE` outcomes. [5. Discovering Insights in Data][ch-sql-5] · [IF THEN logic with CASE][sql-case]
+  - Use ports as the preserved side of the join. [6. Accessing Data from Multiple Tables][ch-sql-6] · [Joins explained][sql-joins] · [The LEFT JOIN][sql-left]
+  - Group on universe and address before joining. [8. Grouping][ch-sql-8] · [Grouping your query results][sql-group] · [Grouping by many fields][sql-group-keys]
 
 Group valid fixture rows by universe and channel, then `LEFT JOIN` their counts to normalized ports by universe and address. Count the ports pointing to each valid target separately. Use `CASE` to label exact matches, missing starts, ambiguous fixture counts and invalid coordinates. Return the eight fields named in `practice/my_ports.sql`.
 
@@ -65,9 +74,12 @@ Expect **624 physical rows**. Three distinct ports target `(116, 1)` and each re
 
 ## Week 4 · Verify the SQL and start PL-300
 
-- *SQL Essential Training* · [Grouping your query results][sql-group]
-- *ETL in Python and SQL* · [Loading data into relational databases][etl-load] · [Data quality checks and validation with SQL][etl-validate]
-- *Complete Guide to Power BI for Data Analysts by Microsoft Press* · [Power Query Editor overview][pbi-power-query]
+- *SQL Essential Training*
+  - Revisit the grouping pattern and change the grain to one row per device. [8. Grouping][ch-sql-8]
+- *ETL in Python and SQL*
+  - Check the staged result against the reference in both directions. [3. Loading Data into Target Systems][ch-etl-3] · [Loading data into relational databases][etl-load] · [Data quality checks and validation with SQL][etl-validate]
+- *Complete Guide to Power BI for Data Analysts by Microsoft Press*
+  - Start the PL-300 preparation block by inspecting Power Query's applied steps. [2. Importing and Transforming Data Using Power Query Editor][ch-pbi-2] · [Power Query Editor overview][pbi-power-query]
 
 Finish `practice/my_devices.sql` by grouping `submitted_ports` by device. Run `python practice/check_sql.py`. Read both directions of each `EXCEPT ALL` for ports and device summaries. Save the checker result and a short source-to-output trace of `D001-P02`.
 
@@ -77,9 +89,12 @@ Open the PL-300 outline, run the diagnostic and start **Prepare the data**. Star
 
 ## Week 5 · Build a Device dimension and test its key
 
-- *Learning Power BI Desktop* · [Filter, set data types, and replace values][desktop-prepare]
-- *Power BI Data Modeling with DAX* · [Data modeling: The basics][dax-model] · [Check relationships][dax-relationships]
-- *Complete Guide to Power BI for Data Analysts by Microsoft Press* · [Understanding Dimensional Modeling][pbi-dimensional]
+- *Learning Power BI Desktop*
+  - Set consistent key types before building the relationship. [3. Transform Data with the Power Query Editor][ch-desktop-3] · [Filter, set data types, and replace values][desktop-prepare]
+- *Complete Guide to Power BI for Data Analysts by Microsoft Press*
+  - Decide which table holds devices and which holds port observations. [3. Enhancing the Data Model: The Basics][ch-pbi-3] · [Understanding Dimensional Modeling][pbi-dimensional]
+- *Power BI Data Modeling with DAX*
+  - Validate the one-to-many relationship and isolate orphan ports. [1. Set Up the Data Model][ch-dax-1] · [Data modeling: The basics][dax-model] · [Check relationships][dax-relationships]
 
 Build a `device` view with one row per device. Run a duplicate-key check on the dimension and an orphan check from `port_qa` to `device`. Join them and verify the port row count. Rebuild the Device (one) to Port QA (many) relationship in a Power BI practice copy with single-direction filtering.
 
@@ -87,7 +102,10 @@ Expect **64 dimension keys, zero duplicates and zero orphans**. The joined basel
 
 ## Week 6 · Compare DAX measures with SQL
 
-- *Power BI Data Modeling with DAX* · [Create measures with COUNT functions][dax-count] · [Use CALCULATE to create a simple filter][dax-calculate] · [Create a measure with DIVIDE][dax-divide]
+- *Power BI Data Modeling with DAX*
+  - Count all port rows in the current filter context. [2. DAX Aggregate Functions][ch-dax-2] · [Create measures with COUNT functions][dax-count]
+  - Use a zero-safe denominator for match rate. [3. Measures and Calculated Columns][ch-dax-3] · [Create a measure with DIVIDE][dax-divide]
+  - Limit the exact-match count to the matching status and compare DAX with SQL. [4. DAX Logical and Filter Functions][ch-dax-4] · [Use CALCULATE to create a simple filter][dax-calculate]
 
 Use conditional counts in SQL to calculate total ports, exact matches and review rows. Divide matches by total ports with a zero-safe denominator. Test the whole snapshot and `D001`. Build the same four DAX measures and test them in a matrix by device before adding any cards.
 
@@ -95,9 +113,12 @@ Confirm that `D001` gives **8 ports, 3 matches, 5 for review and 37.5%**. The wh
 
 ## Week 7 · Build the page and verify filter scope
 
-- *Learning Power BI Desktop* · [Filter with slicers and report and page filters][desktop-slicers]
-- *Complete Guide to Power BI for Data Analysts by Microsoft Press* · [Create a card visual][pbi-card]
-- *Power BI Challenges*, [4. Design Report Page Filters][filter-chapter] · [Challenge][pbi-filter-challenge] · [Solution][pbi-filter-solution]
+- *Complete Guide to Power BI for Data Analysts by Microsoft Press*
+  - Put the four checked measures on report cards. [7. Building Desktop Visualizations: The Basics][ch-pbi-7] · [Create a card visual][pbi-card]
+- *Learning Power BI Desktop*
+  - Test the device slicer and use a visual filter for the review table. [5. Create a Report with Visualizations][ch-desktop-5] · [Filter with slicers and report and page filters][desktop-slicers]
+- *Power BI Challenges: 15 Skills-Building Analytics Exercises for Data Professionals*
+  - Practise filter scope and compare the report's visible port rows with the SQL result. [4. Design Report Page Filters][filter-chapter] · [Challenge][pbi-filter-challenge] · [Solution][pbi-filter-solution]
 
 Query the five review port IDs for `D001`, sorted by port number. Build four cards, a device slicer and a port review table. Apply the review-only filter to that visual. Use the anonymized `practice/port-qa-browser.csv` for browser visual practice if you have an authoring workspace.
 
@@ -105,7 +126,9 @@ The D001 review table should show `P02`, `P03`, `P05`, `P06` and `P07`. The card
 
 ## Week 8 · Refresh, compare exported rows and study access
 
-- *Complete Guide to Power BI for Data Analysts by Microsoft Press* · [Publish to the Power BI service][pbi-publish] · [Create row-level security (RLS) roles][pbi-rls-create] · [Validate RLS roles using Power BI Desktop][pbi-rls-test] · [Assign and validate roles in the Power BI service][pbi-rls-service]
+- *Complete Guide to Power BI for Data Analysts by Microsoft Press*
+  - Identify the report and semantic model that appear in a practice workspace. [9. Using the Power BI service: Reading View][ch-pbi-9] · [Publish to the Power BI service][pbi-publish]
+  - Test which ports a viewer role can see. Use the separate SQL export check for the underlying data. [11. Implementing Security and Access][ch-pbi-11] · [Create row-level security (RLS) roles][pbi-rls-create] · [Validate RLS roles using Power BI Desktop][pbi-rls-test] · [Assign and validate roles in the Power BI service][pbi-rls-service]
 
 Copy the `data` directory to `vmc-changed`. Append `D001,99,472,1` once to the copy of `device_ports.csv`. With Windows Power BI Desktop, open `power-bi/VMC.pbip` and refresh the embedded baseline. In DAX query view use `power-bi/Export Port QA.dax` to export it. Set `SnapshotFolder` to the absolute path of the copy, refresh twice and export the changed `Port QA` table. Save both exports as UTF-8 CSV with the eight headings from the project guide. Compare each independent export against its SQL snapshot.
 
@@ -118,7 +141,9 @@ SQL gives **625 / 230 / 395** after the change and `D001` gives **9 / 3 / 6 / 33
 
 ## Week 9 · Turn one review row into a decision
 
-- *Business Analysis Foundations: Business Process Modeling* · [Define process modeling][ops-define] · [Cross-functional flow diagram features][ops-cross-features] · [How to create a cross-functional flow diagram][ops-cross-create]
+- *Business Analysis Foundations: Business Process Modeling*
+  - State the trigger, review and closure steps for the VMC exception. [Introduction][ch-ops-intro] · [Define process modeling][ops-define]
+  - Show where the report user hands the incident to the patch lead. [3. Create a Cross-Functional Flow Diagram][ch-ops-3] · [Cross-functional flow diagram features][ops-cross-features] · [How to create a cross-functional flow diagram][ops-cross-create]
 
 Create a `case_candidates` view selecting the port key, coordinate, fixture count and status for every row requiring review. Pull `D001-P02`. Map the review handoff, identify the patch lead and document the first check and closure rule. Reuse Invoicing by reconciling the 12 saved balances and identifying one deliberately changed balance on a copy.
 
@@ -126,8 +151,10 @@ Confirm **394 baseline cases**. A reviewer should be able to trace `D001-P02` to
 
 ## Week 10 · Turn the match rules into acceptance tests
 
-- *Requirements Elicitation and Analysis* · [Decision tables][req-decisions]
-- *International Software Testing Qualifications Board (ISTQB) 4.0+ Foundation Cert Prep* · [Test techniques overview][qa-techniques] · [Black-box test techniques][qa-black-box]
+- *Requirements Elicitation and Analysis*
+  - Set the expected status for each input case. [3. Analysis Techniques][ch-req-3] · [Decision tables][req-decisions]
+- *International Software Testing Qualifications Board (ISTQB) 4.0+ Foundation Cert Prep*
+  - Exercise all four statuses and compare the actual results with the decision table. [4. Test Analysis and Design][ch-qa-4] · [Test techniques overview][qa-techniques] · [Black-box test techniques][qa-black-box]
 
 Create a small `fixture_input` with two starts at `(1, 1)` and one at `(2, 2)`. Stage five physical ports. Point two to `(1, 1)`, one to `(2, 2)`, one to `(2, 4)` and one to a blank universe with address `4`. Run your own SQL and compare expected and actual rows with `EXCEPT ALL` in both directions. Keep the expected statuses as a UAT decision table.
 
@@ -135,7 +162,8 @@ Expect **5 physical rows**, with 1 exact match, 2 ambiguous rows, 1 missing star
 
 ## Week 11 · Replay the queue without duplicating cases
 
-- *Microsoft Power Automate Essential Training* · [Creating effective triggers in Power Automate][flow-triggers] · [Building time-based scheduled flows][flow-schedule] · [Test a scheduled flow][flow-test]
+- *Microsoft Power Automate Essential Training*
+  - Use a timed trigger to test the review queue's replay and failure handling. [2. Create Power Automate Flows from Blank][ch-flow-2] · [Creating effective triggers in Power Automate][flow-triggers] · [Building time-based scheduled flows][flow-schedule] · [Test a scheduled flow][flow-test]
 
 Create a local case table keyed by `(device_id, port_number)`. Insert the review rows using `ON CONFLICT DO NOTHING`. Mark `D001-P02` as investigating, replay the baseline, then load the changed snapshot twice. If you build the scheduled flow in a practice workspace, force a controlled failure and find its run history. Transfer the replay check to HackLab using calendar UID and recurrence ID. [DuckDB INSERT reference][duckdb-insert]
 
@@ -143,8 +171,11 @@ Baseline and replay should each have **394 cases**. Both changed loads should ha
 
 ## Week 12 · Stage an overlapping feed and capture one rejected row
 
-- *ETL in Python and SQL* · [Loading data from different sources][etl-sources]
-- *Learning REST APIs* · [Anatomy of a REST request][api-request] · [HTTP status messages][api-status]
+- *Learning Rest Apis*
+  - Identify the request that retrieves each mock page. [2. Request][ch-api-2] · [Anatomy of a REST request][api-request]
+  - Decide when a rate-limited request should retry or stop. [3. Response][ch-api-3] · [HTTP status messages][api-status]
+- *ETL in Python and SQL*
+  - Reuse the Week 2 staging pattern and record where a row was rejected. [2. Extracting and Transforming Data with Python][ch-etl-2]
 
 Stage the following five records with their page and row number. Use one row for each valid `(device_id, port_number)` and retain an exception row with page, source row and rejection reason for the blank port number. Run the same stage twice. Use `python practice/transfer_checks.py` to apply the idea to the prepared CoinMarketCap and Claude JSON examples, including the simulated 429 and bounded attempts.
 
@@ -160,7 +191,9 @@ Expect **three unique port keys, one overlap and one rejected record** at page 2
 
 ## Week 13 · Show one change from input to action
 
-- *Learning Data Governance* · [Who owns the data and why does that matter?][gov-owner] · [Monitoring and measuring your program][gov-measure]
+- *Learning Data Governance*
+  - Name the owner of the source, refresh and review decision. [2. Data Governance Deployment][ch-gov-2] · [Who owns the data and why does that matter?][gov-owner]
+  - Show the change in the SQL and report counts and attach the evidence. [3. Managing a Data Governance Program][ch-gov-3] · [Monitoring and measuring your program][gov-measure]
 
 Save your `port_qa` result from each `open_snapshot()` connection to a separate scratch Parquet file. Read both into one DuckDB connection and compare them with `EXCEPT ALL` in both directions. Explain the one-row delta and confirm the two changed reruns agree. Save the query, diff, report screenshot or export, refresh evidence when available, case owner and closure rule in one portfolio handover.
 
@@ -218,3 +251,33 @@ Confirm **zero removed rows and one added review row**, `D001-P99`. The two chan
 [api-status]: ../Courses/Web%20Development/Learning%20Rest%20Apis.md#http-status-messages
 [gov-owner]: ../Courses/Data%20Science/Learning%20Data%20Governance.md#who-owns-the-data-and-why-does-that-matter
 [gov-measure]: ../Courses/Data%20Science/Learning%20Data%20Governance.md#monitoring-and-measuring-your-program
+
+<!-- Chapter links -->
+[ch-sql-1]: ../Courses/Data%20Science/SQL%20Essential%20Training.md#1-the-basics-of-database-structures
+[ch-sql-4]: ../Courses/Data%20Science/SQL%20Essential%20Training.md#4-composing-queries
+[ch-sql-7]: ../Courses/Data%20Science/SQL%20Essential%20Training.md#7-sql-functions
+[ch-etl-2]: ../Courses/Data%20Science/ETL%20in%20Python%20and%20SQL.md#2-extracting-and-transforming-data-with-python
+[ch-sql-5]: ../Courses/Data%20Science/SQL%20Essential%20Training.md#5-discovering-insights-in-data
+[ch-sql-6]: ../Courses/Data%20Science/SQL%20Essential%20Training.md#6-accessing-data-from-multiple-tables
+[ch-sql-8]: ../Courses/Data%20Science/SQL%20Essential%20Training.md#8-grouping
+[ch-etl-3]: ../Courses/Data%20Science/ETL%20in%20Python%20and%20SQL.md#3-loading-data-into-target-systems
+[ch-pbi-2]: ../Courses/Data%20Science/Complete%20Guide%20to%20Power%20BI%20for%20Data%20Analysts%20by%20Microsoft%20Press.md#2-importing-and-transforming-data-using-power-query-editor
+[ch-desktop-3]: ../Courses/Data%20Science/Learning%20Power%20BI%20Desktop.md#3-transform-data-with-the-power-query-editor
+[ch-pbi-3]: ../Courses/Data%20Science/Complete%20Guide%20to%20Power%20BI%20for%20Data%20Analysts%20by%20Microsoft%20Press.md#3-enhancing-the-data-model-the-basics
+[ch-dax-1]: ../Courses/Data%20Science/Power%20BI%20Data%20Modeling%20with%20DAX.md#1-set-up-the-data-model
+[ch-dax-2]: ../Courses/Data%20Science/Power%20BI%20Data%20Modeling%20with%20DAX.md#2-dax-aggregate-functions
+[ch-dax-3]: ../Courses/Data%20Science/Power%20BI%20Data%20Modeling%20with%20DAX.md#3-measures-and-calculated-columns
+[ch-dax-4]: ../Courses/Data%20Science/Power%20BI%20Data%20Modeling%20with%20DAX.md#4-dax-logical-and-filter-functions
+[ch-pbi-7]: ../Courses/Data%20Science/Complete%20Guide%20to%20Power%20BI%20for%20Data%20Analysts%20by%20Microsoft%20Press.md#7-building-desktop-visualizations-the-basics
+[ch-desktop-5]: ../Courses/Data%20Science/Learning%20Power%20BI%20Desktop.md#5-create-a-report-with-visualizations
+[ch-pbi-9]: ../Courses/Data%20Science/Complete%20Guide%20to%20Power%20BI%20for%20Data%20Analysts%20by%20Microsoft%20Press.md#9-using-the-power-bi-service-reading-view
+[ch-pbi-11]: ../Courses/Data%20Science/Complete%20Guide%20to%20Power%20BI%20for%20Data%20Analysts%20by%20Microsoft%20Press.md#11-implementing-security-and-access
+[ch-ops-intro]: ../Courses/Data%20Science/Business%20Analysis%20Foundations-%20Business%20Process%20Modeling.md#introduction
+[ch-ops-3]: ../Courses/Data%20Science/Business%20Analysis%20Foundations-%20Business%20Process%20Modeling.md#3-create-a-cross-functional-flow-diagram
+[ch-req-3]: ../Courses/Data%20Science/Requirements%20Elicitation%20and%20Analysis.md#3-analysis-techniques
+[ch-qa-4]: ../Courses/Software%20Development/International%20Software%20Testing%20Qualifications%20Board%20%28ISTQB%29%204.0%2B%20Foundation%20Cert%20Prep.md#4-test-analysis-and-design
+[ch-flow-2]: ../Courses/Other/Microsoft%20Power%20Automate%20Essential%20Training.md#2-create-power-automate-flows-from-blank
+[ch-api-2]: ../Courses/Web%20Development/Learning%20Rest%20Apis.md#2-request
+[ch-api-3]: ../Courses/Web%20Development/Learning%20Rest%20Apis.md#3-response
+[ch-gov-2]: ../Courses/Data%20Science/Learning%20Data%20Governance.md#2-data-governance-deployment
+[ch-gov-3]: ../Courses/Data%20Science/Learning%20Data%20Governance.md#3-managing-a-data-governance-program
