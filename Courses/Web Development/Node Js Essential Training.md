@@ -37,7 +37,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Web%20Development/Node%20Js%20Essential%20Training.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Web%20Development/Node%20Js%20Essential%20Training.md)
 
 ![Node Js Essential Training](https://media.licdn.com/dms/image/v2/C560DAQHctDFCWfBf5Q/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1654187660358?e=2147483647&amp;v=beta&amp;t=poC_kdk8J3POqy2E36qjzgrHnv9UYq9r6VBSmPWCmG8)
 

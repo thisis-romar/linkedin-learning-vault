@@ -23,7 +23,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Artificial%20Intelligence%20(AI)/Strategic%20AI%20Prompting%20for%20Managers-%20Leading%20Smarter%20with%20Generative%20AI.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Artificial%20Intelligence%20%28AI%29/Strategic%20AI%20Prompting%20for%20Managers-%20Leading%20Smarter%20with%20Generative%20AI.md)
 
 ![Strategic AI Prompting for Managers: Leading Smarter with Generative AI](https://media.licdn.com/dms/image/v2/D560DAQEzF5GCS_1iNg/learning-public-crop_675_1200/B56Zg.W9.nHQAY-/0/1753392865964?e=2147483647&amp;v=beta&amp;t=_SZsxTEEruwa8bqPnA9UZd9RfLtu3VTAMt5u-sbVrwI)
 

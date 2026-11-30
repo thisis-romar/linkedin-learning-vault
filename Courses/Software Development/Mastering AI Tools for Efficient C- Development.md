@@ -36,7 +36,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Software%20Development/Mastering%20AI%20Tools%20for%20Efficient%20C-%20Development.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Software%20Development/Mastering%20AI%20Tools%20for%20Efficient%20C-%20Development.md)
 
 ![Mastering AI Tools for Efficient C# Development](https://media.licdn.com/dms/image/v2/D4E0DAQHIUZH6xqAasQ/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1723574020710?e=2147483647&amp;v=beta&amp;t=uLo-GWBvIaN6XA0uJLKV6xhulHXGLrypiz5crArO64c)
 

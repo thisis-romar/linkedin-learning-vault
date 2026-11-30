@@ -35,7 +35,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Software%20Development/Software%20Testing-%20Planning%20Tests%20for%20Mobile.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Software%20Development/Software%20Testing-%20Planning%20Tests%20for%20Mobile.md)
 
 ![Software Testing: Planning Tests for Mobile](https://media.licdn.com/dms/image/v2/C4E0DAQEvwCcfgu5New/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1628887907716?e=2147483647&amp;v=beta&amp;t=zLmXecj1xma3Wsh-6jw5d4C9zUHUSkoytd_EMfkYa5A)
 

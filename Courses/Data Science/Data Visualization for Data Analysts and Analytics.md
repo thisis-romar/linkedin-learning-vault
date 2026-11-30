@@ -40,7 +40,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Data%20Science/Data%20Visualization%20for%20Data%20Analysts%20and%20Analytics.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Data%20Science/Data%20Visualization%20for%20Data%20Analysts%20and%20Analytics.md)
 
 ![Data Visualization for Data Analysts and Analytics](https://media.licdn.com/dms/image/v2/D560DAQFZjD_YqAd38g/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1719009007927?e=2147483647&amp;v=beta&amp;t=5_Z11HxxtZlZAkEassl49FrQLVMx6OmLgcrPumaNTMI)
 

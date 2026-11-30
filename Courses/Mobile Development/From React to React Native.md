@@ -31,7 +31,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Mobile%20Development/From%20React%20to%20React%20Native.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Mobile%20Development/From%20React%20to%20React%20Native.md)
 
 ![From React to React Native](https://media.licdn.com/dms/image/v2/C560DAQFuSEBMUgjwdw/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1634757501924?e=2147483647&amp;v=beta&amp;t=wChNOvCsQCDw26aL5UkSmL_JaSxt1yJr_YWeSWHZ4E8)
 

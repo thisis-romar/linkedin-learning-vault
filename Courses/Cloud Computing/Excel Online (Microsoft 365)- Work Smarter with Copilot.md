@@ -32,7 +32,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Cloud%20Computing/Excel%20Online%20(Microsoft%20365)-%20Work%20Smarter%20with%20Copilot.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Cloud%20Computing/Excel%20Online%20%28Microsoft%20365%29-%20Work%20Smarter%20with%20Copilot.md)
 
 ![Excel Online (Microsoft 365): Work Smarter with Copilot](https://media.licdn.com/dms/image/v2/D4E0DAQE4trVtIS12cQ/learning-public-crop_675_1200/B4EZYCpqvaHUBg-/0/1743801199895?e=2147483647&amp;v=beta&amp;t=qle6BzPzYkGlqj7MWxXc_bGk_GJX-ioQby0NL1hD8QY)
 

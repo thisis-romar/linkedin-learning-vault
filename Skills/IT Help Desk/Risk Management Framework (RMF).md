@@ -14,7 +14,7 @@ tags:
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Skills/IT%20Help%20Desk/Risk%20Management%20Framework%20(RMF).md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Skills/IT%20Help%20Desk/Risk%20Management%20Framework%20%28RMF%29.md)
 
 # Risk Management Framework (RMF)
 

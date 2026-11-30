@@ -28,7 +28,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Cybersecurity/Artificial%20Intelligence%20for%20Cybersecurity.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Cybersecurity/Artificial%20Intelligence%20for%20Cybersecurity.md)
 
 ![Artificial Intelligence for Cybersecurity](https://media.licdn.com/dms/image/v2/D560DAQHoED0v8_aCmg/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1696360956899?e=2147483647&amp;v=beta&amp;t=2yYNwmQIYMj-_OXBoaJZRV3c8f5AMRP8J1aTMk-5188)
 

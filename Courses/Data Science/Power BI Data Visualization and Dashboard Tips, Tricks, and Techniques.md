@@ -30,7 +30,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Data%20Science/Power%20BI%20Data%20Visualization%20and%20Dashboard%20Tips%2C%20Tricks%2C%20and%20Techniques.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Data%20Science/Power%20BI%20Data%20Visualization%20and%20Dashboard%20Tips%2C%20Tricks%2C%20and%20Techniques.md)
 
 ![Power BI Data Visualization and Dashboard Tips, Tricks, and Techniques](https://media.licdn.com/dms/image/v2/D4D0DAQFrKHszZs-r_A/learning-public-crop_675_1200/B4DZYmSnz_HwAc-/0/1744399138717?e=2147483647&amp;v=beta&amp;t=G26QXhYd4rqcIYGuD2aV54vHbtDOIzX1E3J0c4wc9V0)
 

@@ -36,7 +36,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Data%20Science/Tableau%20Essential%20Training.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Data%20Science/Tableau%20Essential%20Training.md)
 
 ![Tableau Essential Training](https://media.licdn.com/dms/image/v2/D4D0DAQEV4RkoH9zuHg/learning-public-crop_675_1200/B4DZaN9fm0G8AY-/0/1746138430499?e=2147483647&amp;v=beta&amp;t=3H5Pnjzkj66ZvWkUY_q8YPaWFiBjZ-pjfHpm-5bEDak)
 

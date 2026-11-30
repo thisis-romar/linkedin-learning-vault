@@ -38,7 +38,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Data%20Science/Generative%20AI%20UX%20Design%20with%20Uizard.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Data%20Science/Generative%20AI%20UX%20Design%20with%20Uizard.md)
 
 ![Generative AI UX Design with Uizard](https://media.licdn.com/dms/image/v2/D4E0DAQEQX6_FncinqQ/learning-public-crop_675_1200/B4EZejAJTUHYAY-/0/1750786414131?e=2147483647&amp;v=beta&amp;t=5ryhvjNmOHYxY4ezoQV6X2nAb1cjkcTNbX7K98Fn1M0)
 

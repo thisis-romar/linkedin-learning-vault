@@ -24,7 +24,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Web%20Development/Designing%20Microinteractions%20with%20Figma.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Web%20Development/Designing%20Microinteractions%20with%20Figma.md)
 
 ![Designing Microinteractions with Figma](https://media.licdn.com/dms/image/v2/D4D0DAQHCpW9FmFDj6Q/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1682360217628?e=2147483647&amp;v=beta&amp;t=mGPYmxVztHq_7NA7bBeRzx1p26P2i5a1e2al1K-CY48)
 

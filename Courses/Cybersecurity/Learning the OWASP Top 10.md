@@ -42,7 +42,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Cybersecurity/Learning%20the%20OWASP%20Top%2010.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Cybersecurity/Learning%20the%20OWASP%20Top%2010.md)
 
 ![Learning the OWASP Top 10](https://media.licdn.com/dms/image/v2/C560DAQGSBppCTJII3g/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1638474196848?e=2147483647&amp;v=beta&amp;t=s3ov-JYKHSr9S8zJMdon91wmNJLa1ski9OqwjTUzwuc)
 

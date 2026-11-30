@@ -25,7 +25,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Cloud%20Computing/Introduction%20to%20IT%20Automation.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Cloud%20Computing/Introduction%20to%20IT%20Automation.md)
 
 ![Introduction to IT Automation](https://media.licdn.com/dms/image/v2/C560DAQEkBoq63ukdZQ/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1626803857289?e=2147483647&amp;v=beta&amp;t=KoeOR7zZ1CfQZYXs5pOIJtPr0u38gPah6lOowUKCG6M)
 

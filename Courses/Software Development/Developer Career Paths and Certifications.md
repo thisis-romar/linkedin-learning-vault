@@ -36,7 +36,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Software%20Development/Developer%20Career%20Paths%20and%20Certifications.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Software%20Development/Developer%20Career%20Paths%20and%20Certifications.md)
 
 ![Developer Career Paths and Certifications](https://media.licdn.com/dms/image/v2/C4D0DAQE1ZA04CqzywQ/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1607554464917?e=2147483647&amp;v=beta&amp;t=ZKLwWo_rmhlFkvCvNffjrjJxzRs93-0dytKmSFX86Ek)
 

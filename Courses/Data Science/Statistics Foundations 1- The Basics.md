@@ -62,7 +62,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Data%20Science/Statistics%20Foundations%201-%20The%20Basics.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Data%20Science/Statistics%20Foundations%201-%20The%20Basics.md)
 
 ![Statistics Foundations 1: The Basics](https://media.licdn.com/dms/image/v2/C4E0DAQGldtWXmq06Cg/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1614797593786?e=2147483647&amp;v=beta&amp;t=qyZKlvlp_rOxupPH3ur3_3ct9sL3tzGSePotVchLLMA)
 

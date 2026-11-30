@@ -36,7 +36,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Artificial%20Intelligence%20(AI)/AI%20Data%20Governance%2C%20Compliance%2C%20and%20Auditing%20for%20Developers.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Artificial%20Intelligence%20%28AI%29/AI%20Data%20Governance%2C%20Compliance%2C%20and%20Auditing%20for%20Developers.md)
 
 ![AI Data Governance, Compliance, and Auditing for Developers](https://media.licdn.com/dms/image/v2/D4E0DAQEWj65SFSLFxg/learning-public-crop_675_1200/B4EZZpsyldHcAc-/0/1745530071787?e=2147483647&amp;v=beta&amp;t=we_NA_AfB0WMb_fZQa3aBYD1i0mkaBFKNxMkGF8UOFc)
 

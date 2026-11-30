@@ -31,7 +31,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Web%20Development/CSS-%20Variables%20and%20Fluid%20Layouts.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Web%20Development/CSS-%20Variables%20and%20Fluid%20Layouts.md)
 
 ![CSS: Variables and Fluid Layouts](https://media.licdn.com/dms/image/v2/D4D0DAQEPyNySxD5aOg/learning-public-crop_675_1200/B4DZYmS.4.GkAY-/0/1744399232878?e=2147483647&amp;v=beta&amp;t=P9YglCxaatDQ99RbpBVjQrcX2gwZq540kv3-b-E8aiY)
 

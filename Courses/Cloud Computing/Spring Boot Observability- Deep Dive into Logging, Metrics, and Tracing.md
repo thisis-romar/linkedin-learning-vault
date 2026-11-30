@@ -34,7 +34,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Cloud%20Computing/Spring%20Boot%20Observability-%20Deep%20Dive%20into%20Logging%2C%20Metrics%2C%20and%20Tracing.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Cloud%20Computing/Spring%20Boot%20Observability-%20Deep%20Dive%20into%20Logging%2C%20Metrics%2C%20and%20Tracing.md)
 
 ![Spring Boot Observability: Deep Dive into Logging, Metrics, and Tracing](https://media.licdn.com/dms/image/v2/C560DAQF3sefPLnRYNQ/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1654619167655?e=2147483647&amp;v=beta&amp;t=ib6U0ernBMnc5kXkOyxRavCgUkZrJzAjFIRFKuUuvCk)
 

@@ -31,7 +31,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Software%20Development/Introduction%20To%20Career%20Skills%20In%20Software%20Development.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Software%20Development/Introduction%20To%20Career%20Skills%20In%20Software%20Development.md)
 
 ![Introduction To Career Skills In Software Development](https://media.licdn.com/dms/image/v2/C560DAQFt0EsmROBMVA/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1660148069110?e=2147483647&amp;v=beta&amp;t=QapDThME8oMJP2qvhga84mr0CHm4BDzAT0Y11hM0TB0)
 

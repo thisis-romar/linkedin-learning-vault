@@ -38,7 +38,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Cloud%20Computing/Cybersecurity%20Careers-%20Become%20a%20Security%20Engineer.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Cloud%20Computing/Cybersecurity%20Careers-%20Become%20a%20Security%20Engineer.md)
 
 ![Cybersecurity Careers: Become a Security Engineer](https://media.licdn.com/dms/image/v2/D560DAQFrHNEVmBHzQA/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1684968237112?e=2147483647&amp;v=beta&amp;t=wnVGabMIbEosBJcOSck7bEqlmbGCufNmHwWmEw32o3U)
 

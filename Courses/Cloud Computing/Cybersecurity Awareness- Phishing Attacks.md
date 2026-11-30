@@ -38,7 +38,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Cloud%20Computing/Cybersecurity%20Awareness-%20Phishing%20Attacks.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Cloud%20Computing/Cybersecurity%20Awareness-%20Phishing%20Attacks.md)
 
 ![Cybersecurity Awareness: Phishing Attacks](https://media.licdn.com/dms/image/v2/D4E0DAQEcxOyUngc96w/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1732642712919?e=2147483647&amp;v=beta&amp;t=w3F8-GEnr4TOCZ1KywlF1dIYfBJO2KsTy7T4TXGGhRs)
 

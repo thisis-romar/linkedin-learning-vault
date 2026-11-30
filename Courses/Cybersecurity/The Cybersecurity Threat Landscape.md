@@ -46,7 +46,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Cybersecurity/The%20Cybersecurity%20Threat%20Landscape.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Cybersecurity/The%20Cybersecurity%20Threat%20Landscape.md)
 
 ![The Cybersecurity Threat Landscape](https://media.licdn.com/dms/image/v2/C4E0DAQGBM14K9ue_wA/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1656438189426?e=2147483647&amp;v=beta&amp;t=3P3ryZMsYuCnXVDbmLBW536_JBs4FpEY--8fdpxcP3c)
 

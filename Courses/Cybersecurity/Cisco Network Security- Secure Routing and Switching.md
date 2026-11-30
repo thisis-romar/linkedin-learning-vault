@@ -36,7 +36,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Cybersecurity/Cisco%20Network%20Security-%20Secure%20Routing%20and%20Switching.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Cybersecurity/Cisco%20Network%20Security-%20Secure%20Routing%20and%20Switching.md)
 
 ![Cisco Network Security: Secure Routing and Switching](https://media.licdn.com/dms/image/v2/D560DAQGBxqvpH0YlUw/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1730136701247?e=2147483647&amp;v=beta&amp;t=I-N__XSEQogsz4aIILaEevrl58BnW2iso6JgqAfQfaE)
 

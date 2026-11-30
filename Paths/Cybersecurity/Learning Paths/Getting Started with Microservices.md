@@ -34,7 +34,7 @@ course_activity:
 created: '2026-05-03'
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Paths/Cybersecurity/Learning%20Paths/Getting%20Started%20with%20Microservices.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Paths/Cybersecurity/Learning%20Paths/Getting%20Started%20with%20Microservices.md)
 
 # Getting Started with Microservices
 

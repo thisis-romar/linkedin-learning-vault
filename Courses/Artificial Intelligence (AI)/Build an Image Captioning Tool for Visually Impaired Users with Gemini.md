@@ -43,7 +43,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Artificial%20Intelligence%20(AI)/Build%20an%20Image%20Captioning%20Tool%20for%20Visually%20Impaired%20Users%20with%20Gemini.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Artificial%20Intelligence%20%28AI%29/Build%20an%20Image%20Captioning%20Tool%20for%20Visually%20Impaired%20Users%20with%20Gemini.md)
 
 ![Build an Image Captioning Tool for Visually Impaired Users with Gemini](https://media.licdn.com/dms/image/v2/D560DAQHvLDVro1C27Q/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1715978287117?e=2147483647&amp;v=beta&amp;t=CBDbKQ4y3RVI9bUIqjBK8D4RrPE71k8YjULhxmfyyPw)
 

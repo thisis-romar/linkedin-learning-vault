@@ -27,7 +27,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Cloud%20Computing/Introduction%20To%20Cloud%20Computing%20For%20It%20Pros.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Cloud%20Computing/Introduction%20To%20Cloud%20Computing%20For%20It%20Pros.md)
 
 ![Introduction To Cloud Computing For It Pros](https://media.licdn.com/dms/image/v2/D560DAQFCgAsCZPtKTg/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1719008984032?e=2147483647&amp;v=beta&amp;t=GtBFso-7g6rhF9fxDAdQBDhcEScv006nwf4uHvRo0Mw)
 

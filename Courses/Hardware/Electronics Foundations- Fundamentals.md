@@ -33,7 +33,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Hardware/Electronics%20Foundations-%20Fundamentals.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Hardware/Electronics%20Foundations-%20Fundamentals.md)
 
 ![Electronics Foundations: Fundamentals](https://media.licdn.com/dms/image/v2/C4E0DAQH-6x5bm0Fl0w/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1568053858039?e=2147483647&amp;v=beta&amp;t=WvekdtJXPNK5ACtEaqDonpbGRKg5ivTlEZwpHc_dQlI)
 

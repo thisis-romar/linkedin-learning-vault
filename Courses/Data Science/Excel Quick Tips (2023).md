@@ -29,7 +29,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Data%20Science/Excel%20Quick%20Tips%20(2023).md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Data%20Science/Excel%20Quick%20Tips%20%282023%29.md)
 
 ![Excel Quick Tips (2023)](https://media.licdn.com/dms/image/v2/D4E0DAQETmCD8-yrd-A/learning-public-crop_675_1200/B4EZZFv0GqHgAY-/0/1744926884512?e=2147483647&amp;v=beta&amp;t=gg3YH8L2jXc1nTQcY2NvyvZ3sBDg8YyXgWF4r_0NFgA)
 

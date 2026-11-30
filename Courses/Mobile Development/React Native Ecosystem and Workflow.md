@@ -33,7 +33,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Mobile%20Development/React%20Native%20Ecosystem%20and%20Workflow.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Mobile%20Development/React%20Native%20Ecosystem%20and%20Workflow.md)
 
 ![React Native Ecosystem and Workflow](https://media.licdn.com/dms/image/v2/C560DAQGEEn--XFsCTQ/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1635785778554?e=2147483647&amp;v=beta&amp;t=fus2y0O4KAA_AtBGz9Tb1uPfGWcoizv_ujBLpQ4WMR8)
 

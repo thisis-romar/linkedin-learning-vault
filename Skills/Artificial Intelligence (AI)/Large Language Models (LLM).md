@@ -14,7 +14,7 @@ tags:
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Skills/Artificial%20Intelligence%20(AI)/Large%20Language%20Models%20(LLM).md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Skills/Artificial%20Intelligence%20%28AI%29/Large%20Language%20Models%20%28LLM%29.md)
 
 # Large Language Models (LLM)
 

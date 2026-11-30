@@ -25,7 +25,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Cloud%20Computing/IoT%20Foundations-%20Standards%20and%20Ecosystems.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Cloud%20Computing/IoT%20Foundations-%20Standards%20and%20Ecosystems.md)
 
 ![IoT Foundations: Standards and Ecosystems](https://media.licdn.com/dms/image/v2/C560DAQGBuSI2uP5gNA/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1638813310048?e=2147483647&amp;v=beta&amp;t=_nUoTFC5xAm7jpKIdKF85FWEoMwi0mPkLIxjJ8q1pbM)
 

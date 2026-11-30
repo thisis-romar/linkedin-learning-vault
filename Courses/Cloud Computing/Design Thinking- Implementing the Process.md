@@ -32,7 +32,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Cloud%20Computing/Design%20Thinking-%20Implementing%20the%20Process.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Cloud%20Computing/Design%20Thinking-%20Implementing%20the%20Process.md)
 
 ![Design Thinking: Implementing the Process](https://media.licdn.com/dms/image/v2/C560DAQH2UfN-L7eP9w/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1602284942347?e=2147483647&amp;v=beta&amp;t=HpeFWNsk97O3034_WEinia560dmhlmlGhtzMW0GHPnw)
 

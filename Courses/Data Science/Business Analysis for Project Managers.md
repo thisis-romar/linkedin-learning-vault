@@ -31,7 +31,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Data%20Science/Business%20Analysis%20for%20Project%20Managers.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Data%20Science/Business%20Analysis%20for%20Project%20Managers.md)
 
 ![Business Analysis for Project Managers](https://media.licdn.com/dms/image/v2/C4E0DAQGkfrZWdy9W5A/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1614972368978?e=2147483647&amp;v=beta&amp;t=NuMtkI3nF7R21RZjbzOpRUMU2nAsstrFlKSu4k5SClM)
 

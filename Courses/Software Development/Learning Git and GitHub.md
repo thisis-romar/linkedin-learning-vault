@@ -48,7 +48,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Software%20Development/Learning%20Git%20and%20GitHub.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Software%20Development/Learning%20Git%20and%20GitHub.md)
 
 ![Learning Git and GitHub](https://media.licdn.com/dms/image/v2/D560DAQG-PWt9Z7vqCA/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1697832655105?e=2147483647&amp;v=beta&amp;t=y4RW4ep4W-ugmPxb52IiKv9s4k8DiOHmlj9DwjG6WmM)
 

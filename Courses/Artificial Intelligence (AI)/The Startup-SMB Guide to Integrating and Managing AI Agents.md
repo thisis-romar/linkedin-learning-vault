@@ -24,7 +24,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Artificial%20Intelligence%20(AI)/The%20Startup-SMB%20Guide%20to%20Integrating%20and%20Managing%20AI%20Agents.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Artificial%20Intelligence%20%28AI%29/The%20Startup-SMB%20Guide%20to%20Integrating%20and%20Managing%20AI%20Agents.md)
 
 ![The Startup/SMB Guide to Integrating and Managing AI Agents](https://media.licdn.com/dms/image/v2/D4E0DAQENrwibTkyuQQ/learning-public-crop_675_1200/B4EZYSD0PAHcAY-/0/1744059713243?e=2147483647&amp;v=beta&amp;t=Ypk_Vbq1dDlSNpYT2jI2ZKaUI3Kk-YMR567h8B0ASjo)
 

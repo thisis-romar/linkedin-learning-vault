@@ -44,7 +44,7 @@ course_activity:
 created: '2026-05-03'
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Paths/DevOps/Professional%20Certificates/Atlassian%20Agile%20Project%20Management%20Professional%20Certificate.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Paths/DevOps/Professional%20Certificates/Atlassian%20Agile%20Project%20Management%20Professional%20Certificate.md)
 
 # Atlassian Agile Project Management Professional Certificate
 

@@ -38,7 +38,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Data%20Science/From%20Excel%20to%20SQL.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Data%20Science/From%20Excel%20to%20SQL.md)
 
 ![From Excel to SQL](https://media.licdn.com/dms/image/v2/D560DAQHOp8dIbBOOQw/learning-public-crop_675_1200/B56ZhCIkwsHUBg-/0/1753456201030?e=2147483647&amp;v=beta&amp;t=PSNhQ6Ydw-SLk9Ur6aE1qFVyEjmxXqTs1Orx9UKyoGs)
 

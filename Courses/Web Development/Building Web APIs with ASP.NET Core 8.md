@@ -31,7 +31,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Web%20Development/Building%20Web%20APIs%20with%20ASP.NET%20Core%208.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Web%20Development/Building%20Web%20APIs%20with%20ASP.NET%20Core%208.md)
 
 ![Building Web APIs with ASP.NET Core 8](https://media.licdn.com/dms/image/v2/D560DAQG-B4jp_AX4mw/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1712683571358?e=2147483647&amp;v=beta&amp;t=q1YLlRgqh9i4UweixEriV1rsyNAodADqm3sN6fhttuc)
 

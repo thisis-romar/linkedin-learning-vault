@@ -33,7 +33,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Cybersecurity/Cybersecurity%20Outsourcing-%20Vendor%20Selection%20and%20Management.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Cybersecurity/Cybersecurity%20Outsourcing-%20Vendor%20Selection%20and%20Management.md)
 
 ![Cybersecurity Outsourcing: Vendor Selection and Management](https://media.licdn.com/dms/image/v2/C4E0DAQEL4Aak8rq8Nw/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1568668578987?e=2147483647&amp;v=beta&amp;t=6Fe1yoRtt-RvyMbaIXofmTMm6ubRbZyrf0SsKMeskk4)
 

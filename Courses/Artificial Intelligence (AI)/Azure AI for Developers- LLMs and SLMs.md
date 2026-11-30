@@ -36,7 +36,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Artificial%20Intelligence%20(AI)/Azure%20AI%20for%20Developers-%20LLMs%20and%20SLMs.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Artificial%20Intelligence%20%28AI%29/Azure%20AI%20for%20Developers-%20LLMs%20and%20SLMs.md)
 
 ![Azure AI for Developers: LLMs and SLMs](https://media.licdn.com/dms/image/v2/D4D0DAQE1aU5utCa-eA/learning-public-crop_675_1200/B4DZYbggMsG8Ac-/0/1744218227808?e=2147483647&amp;v=beta&amp;t=yOdl__3R7xMW9UftObhUtMHgIOLBnJjMUfCSpsaz1J8)
 

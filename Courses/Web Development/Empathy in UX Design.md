@@ -31,7 +31,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Web%20Development/Empathy%20in%20UX%20Design.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Web%20Development/Empathy%20in%20UX%20Design.md)
 
 ![Empathy in UX Design](https://media.licdn.com/dms/image/v2/D4E0DAQHrfj6kO86P6A/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1733504573568?e=2147483647&amp;v=beta&amp;t=pApeDVQQTTH7We-OO3QceFw5sCC8TAUGAvIlHB1HGfw)
 

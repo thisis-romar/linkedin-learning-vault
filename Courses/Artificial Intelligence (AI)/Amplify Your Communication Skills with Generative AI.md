@@ -24,7 +24,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Artificial%20Intelligence%20(AI)/Amplify%20Your%20Communication%20Skills%20with%20Generative%20AI.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Artificial%20Intelligence%20%28AI%29/Amplify%20Your%20Communication%20Skills%20with%20Generative%20AI.md)
 
 ![Amplify Your Communication Skills with Generative AI](https://media.licdn.com/dms/image/v2/D560DAQEbEZmQhrYSWQ/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1709605150351?e=2147483647&amp;v=beta&amp;t=gyiXVt3rtKWGA-moEPVMXEoP-gUkzCXShUr2HHoGyGU)
 

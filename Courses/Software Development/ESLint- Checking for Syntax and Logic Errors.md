@@ -32,7 +32,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Software%20Development/ESLint-%20Checking%20for%20Syntax%20and%20Logic%20Errors.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Software%20Development/ESLint-%20Checking%20for%20Syntax%20and%20Logic%20Errors.md)
 
 ![ESLint: Checking for Syntax and Logic Errors](https://media.licdn.com/dms/image/v2/C4E0DAQHQ7f1pYY_oBw/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1668021378628?e=2147483647&amp;v=beta&amp;t=rrRAexRdmJuLPvhg0KKGoo1WZcueBEEs2tENH_VldlU)
 

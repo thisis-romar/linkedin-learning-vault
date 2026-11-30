@@ -36,7 +36,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Data%20Science/Exploring%20AI%20Workflows%20within%20Figma%20Design.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Data%20Science/Exploring%20AI%20Workflows%20within%20Figma%20Design.md)
 
 ![Exploring AI Workflows within Figma Design](https://media.licdn.com/dms/image/v2/D4E0DAQE0Sb6uLox8sA/learning-public-crop_675_1200/B4EZdqJERzHgAo-/0/1749832451429?e=2147483647&amp;v=beta&amp;t=VuAmt8Ss0W0RxCFxdnPSdFHrT6kKluxFmi2ZQ4F2cT8)
 

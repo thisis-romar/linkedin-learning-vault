@@ -29,7 +29,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Data%20Science/Creating%20a%20High%20Performance%20Culture.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Data%20Science/Creating%20a%20High%20Performance%20Culture.md)
 
 ![Creating a High Performance Culture](https://media.licdn.com/dms/image/v2/D4E0DAQH7til33V_20g/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1686004703649?e=2147483647&amp;v=beta&amp;t=rj34i7smN0lpk_oEdyOZnyQeNfGnMPOTvAFO5KGQ0lA)
 

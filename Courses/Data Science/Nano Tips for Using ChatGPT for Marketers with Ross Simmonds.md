@@ -35,7 +35,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Data%20Science/Nano%20Tips%20for%20Using%20ChatGPT%20for%20Marketers%20with%20Ross%20Simmonds.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Data%20Science/Nano%20Tips%20for%20Using%20ChatGPT%20for%20Marketers%20with%20Ross%20Simmonds.md)
 
 ![Nano Tips for Using ChatGPT for Marketers with Ross Simmonds](https://media.licdn.com/dms/image/v2/D4D0DAQHVpQyMe5jlww/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1707176262296?e=2147483647&amp;v=beta&amp;t=KaS6XyA-2MCaVUB4LqJCHU-7cBc5aHdso57bgURijJc)
 

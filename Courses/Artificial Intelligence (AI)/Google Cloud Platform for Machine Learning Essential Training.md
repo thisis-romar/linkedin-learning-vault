@@ -37,7 +37,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Artificial%20Intelligence%20(AI)/Google%20Cloud%20Platform%20for%20Machine%20Learning%20Essential%20Training.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Artificial%20Intelligence%20%28AI%29/Google%20Cloud%20Platform%20for%20Machine%20Learning%20Essential%20Training.md)
 
 ![Google Cloud Platform for Machine Learning Essential Training](https://media.licdn.com/dms/image/v2/D560DAQFBMEg-zgdgzA/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1708645009439?e=2147483647&amp;v=beta&amp;t=VofyB7kbTxUhSBsX5vcvxtDjPxbCM5BuY-Iy36SWdG8)
 

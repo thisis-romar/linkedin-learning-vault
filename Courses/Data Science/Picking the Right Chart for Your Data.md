@@ -36,7 +36,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Data%20Science/Picking%20the%20Right%20Chart%20for%20Your%20Data.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Data%20Science/Picking%20the%20Right%20Chart%20for%20Your%20Data.md)
 
 ![Picking the Right Chart for Your Data](https://media.licdn.com/dms/image/v2/C4E0DAQEl17oNmUV-2Q/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1568668499236?e=2147483647&amp;v=beta&amp;t=xWq_rFgjerQOlx0ioDiRqC0W0DzB2w7BryVNITTLdA0)
 

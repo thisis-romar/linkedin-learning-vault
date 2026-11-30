@@ -32,7 +32,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/DevOps/Introduction%20to%20IT%20Architecture.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/DevOps/Introduction%20to%20IT%20Architecture.md)
 
 ![Introduction to IT Architecture](https://media.licdn.com/dms/image/v2/D4D0DAQHwwD_EPkpNgQ/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1731958777051?e=2147483647&amp;v=beta&amp;t=LGwx1QQYRs-WV97g470yotwvzI-s64dKDmQhWq26hl0)
 

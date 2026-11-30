@@ -34,7 +34,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/DevOps/Ai%20Agents%20For%20Everyday%20Professionals%20Simple%20Automations%20To%20Speed%20Up%20Your%20Work%20No%20Code%20Required.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/DevOps/Ai%20Agents%20For%20Everyday%20Professionals%20Simple%20Automations%20To%20Speed%20Up%20Your%20Work%20No%20Code%20Required.md)
 
 ![Ai Agents For Everyday Professionals Simple Automations To Speed Up Your Work No Code Required](https://media.licdn.com/dms/image/v2/D4E0DAQEGKf9eXGdrYw/learning-public-crop_675_1200/B4EZtHqTIfGYAg-/0/1766433829690?e=2147483647&amp;v=beta&amp;t=Tc43GZGS6IgGzCua5WLLRn2gJeoE96q2mVO25lq3yQA)
 

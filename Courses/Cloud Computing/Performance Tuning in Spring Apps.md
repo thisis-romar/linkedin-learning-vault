@@ -37,7 +37,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Cloud%20Computing/Performance%20Tuning%20in%20Spring%20Apps.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Cloud%20Computing/Performance%20Tuning%20in%20Spring%20Apps.md)
 
 ![Performance Tuning in Spring Apps](https://media.licdn.com/dms/image/v2/C560DAQFAnne7qoYl0A/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1637107876135?e=2147483647&amp;v=beta&amp;t=89O1e2iFpTdBcYMpzUWDtC7Rp0O_kt60du8VXdWgvW8)
 

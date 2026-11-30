@@ -33,7 +33,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Cloud%20Computing/Google%20Cloud%20Digital%20Leader%20Cert%20Prep-%206%20Scaling%20with%20Google%20Cloud%20Operations.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Cloud%20Computing/Google%20Cloud%20Digital%20Leader%20Cert%20Prep-%206%20Scaling%20with%20Google%20Cloud%20Operations.md)
 
 ![Google Cloud Digital Leader Cert Prep: 6 Scaling with Google Cloud Operations](https://media.licdn.com/dms/image/v2/D4E0DAQGOpLpFgTUegQ/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1711389664359?e=2147483647&amp;v=beta&amp;t=7wyq9D2lo4Cx--7E3LgxT6YrcKLlq2I7Q89dPTOUZ5w)
 

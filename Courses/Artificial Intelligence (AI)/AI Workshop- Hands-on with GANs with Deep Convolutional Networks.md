@@ -38,7 +38,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Artificial%20Intelligence%20(AI)/AI%20Workshop-%20Hands-on%20with%20GANs%20with%20Deep%20Convolutional%20Networks.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Artificial%20Intelligence%20%28AI%29/AI%20Workshop-%20Hands-on%20with%20GANs%20with%20Deep%20Convolutional%20Networks.md)
 
 ![AI Workshop: Hands-on with GANs with Deep Convolutional Networks](https://media.licdn.com/dms/image/v2/D4E0DAQFOR4mPVjCsAQ/learning-public-crop_675_1200/B4EZjoh_NlGYAY-/0/1756247881353?e=2147483647&amp;v=beta&amp;t=5ge7kp0gCjfyApMnE0V13EBKbp2wJMmMK8gSKEJtjS0)
 

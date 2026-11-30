@@ -43,7 +43,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Artificial%20Intelligence%20(AI)/Machine%20Learning%20Foundations-%20Linear%20Algebra.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Artificial%20Intelligence%20%28AI%29/Machine%20Learning%20Foundations-%20Linear%20Algebra.md)
 
 ![Machine Learning Foundations: Linear Algebra](https://media.licdn.com/dms/image/v2/C560DAQFTT_xVgBuw-w/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1661472217519?e=2147483647&amp;v=beta&amp;t=m-S2YAVTbj6RlIqnhtQSwAeuVN8eTLJUyzr8JNL5Gtk)
 

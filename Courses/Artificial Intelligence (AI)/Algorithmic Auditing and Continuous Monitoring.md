@@ -31,7 +31,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Artificial%20Intelligence%20(AI)/Algorithmic%20Auditing%20and%20Continuous%20Monitoring.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Artificial%20Intelligence%20%28AI%29/Algorithmic%20Auditing%20and%20Continuous%20Monitoring.md)
 
 ![Algorithmic Auditing and Continuous Monitoring](https://media.licdn.com/dms/image/v2/D560DAQF-Fcwt-2ewCQ/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1695847845401?e=2147483647&amp;v=beta&amp;t=Dszmz_NYSskcjmG5qMR4ww64lMKfnYyYmt3cnJAIjOk)
 

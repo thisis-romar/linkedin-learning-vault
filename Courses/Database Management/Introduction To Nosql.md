@@ -28,7 +28,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Database%20Management/Introduction%20To%20Nosql.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Database%20Management/Introduction%20To%20Nosql.md)
 
 ![Introduction To Nosql](https://media.licdn.com/dms/image/v2/C4E0DAQFLGH9-sTY3vg/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1663360544743?e=2147483647&amp;v=beta&amp;t=-H4pGudE5RdYcLzCUcnu27NhNd25x8LRIQh5SQnHnVA)
 

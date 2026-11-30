@@ -45,7 +45,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Data%20Science/SQL%20for%20Data%20Analysis.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Data%20Science/SQL%20for%20Data%20Analysis.md)
 
 ![SQL for Data Analysis](https://media.licdn.com/dms/image/v2/D560DAQHW625ALPsQSQ/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1689272470053?e=2147483647&amp;v=beta&amp;t=CZ2IqWXVSN8-jp_yCFfWY-BjIDzkXWYWmWqYreq-RC4)
 

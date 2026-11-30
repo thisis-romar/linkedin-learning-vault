@@ -33,7 +33,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Artificial%20Intelligence%20(AI)/Azure%20AI%20for%20Developers-%20Using%20the%20Azure%20AI%20Model%20Catalog.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Artificial%20Intelligence%20%28AI%29/Azure%20AI%20for%20Developers-%20Using%20the%20Azure%20AI%20Model%20Catalog.md)
 
 ![Azure AI for Developers: Using the Azure AI Model Catalog](https://media.licdn.com/dms/image/v2/D4E0DAQHtG0urzUqfMQ/learning-public-crop_675_1200/B4EZaIpPiPHIAc-/0/1746049235387?e=2147483647&amp;v=beta&amp;t=VtBKmlshNIEQSmla1meb_TddrUTMdek1P4TZfj6EaWI)
 

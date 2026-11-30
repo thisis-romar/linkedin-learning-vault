@@ -48,7 +48,7 @@ course_activity:
 created: '2026-05-03'
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Paths/Data%20Science/Professional%20Certificates/CFI%20Financial%20Analysis%20and%20Modeling%20Professional%20Certificate.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Paths/Data%20Science/Professional%20Certificates/CFI%20Financial%20Analysis%20and%20Modeling%20Professional%20Certificate.md)
 
 # CFI Financial Analysis and Modeling Professional Certificate
 

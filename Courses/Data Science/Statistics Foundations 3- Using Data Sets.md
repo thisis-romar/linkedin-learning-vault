@@ -37,7 +37,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Data%20Science/Statistics%20Foundations%203-%20Using%20Data%20Sets.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Data%20Science/Statistics%20Foundations%203-%20Using%20Data%20Sets.md)
 
 ![Statistics Foundations 3: Using Data Sets](https://media.licdn.com/dms/image/v2/C4D0DAQG3E0vJnJDuKQ/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1657749321399?e=2147483647&amp;v=beta&amp;t=Xreq-QPZ4IX_HQs-8Z0aAdk9Wgo5Hn0sIlj38NbBE9I)
 

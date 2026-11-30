@@ -34,7 +34,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Software%20Development/Practice%20It-%20Python%20Data%20Structures.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Software%20Development/Practice%20It-%20Python%20Data%20Structures.md)
 
 ![Practice It: Python Data Structures](https://media.licdn.com/dms/image/v2/D560DAQErSxSAz69Qaw/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1666989847354?e=2147483647&amp;v=beta&amp;t=SBJ-vJsjZIegL_be-StDxLJAv84KGIHSrFI_yB1ZrSE)
 

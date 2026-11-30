@@ -35,7 +35,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Artificial%20Intelligence%20(AI)/Hands%20On%20Ai%20Build%20Your%20Own%20Gpts.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Artificial%20Intelligence%20%28AI%29/Hands%20On%20Ai%20Build%20Your%20Own%20Gpts.md)
 
 ![Hands On Ai Build Your Own Gpts](https://media.licdn.com/dms/image/v2/D560DAQFCk2DYo3SdLQ/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1708040860998?e=2147483647&amp;v=beta&amp;t=ur7fCNI-LE0VK0j8h1frzGCx-FyRqF8MH-WuBGw9TaA)
 

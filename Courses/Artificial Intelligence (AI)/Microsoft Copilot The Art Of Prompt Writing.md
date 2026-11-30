@@ -26,7 +26,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Artificial%20Intelligence%20(AI)/Microsoft%20Copilot%20The%20Art%20Of%20Prompt%20Writing.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Artificial%20Intelligence%20%28AI%29/Microsoft%20Copilot%20The%20Art%20Of%20Prompt%20Writing.md)
 
 ![Microsoft Copilot The Art Of Prompt Writing](https://media.licdn.com/dms/image/v2/D4D0DAQEljXfFhlcqLw/learning-public-crop_675_1200/B4DZThvKDLHIAc-/0/1738954023899?e=2147483647&amp;v=beta&amp;t=A75XMgs0wOSOwSlif2YuyqvAW7P0Y29o3vJyoIXzgf8)
 

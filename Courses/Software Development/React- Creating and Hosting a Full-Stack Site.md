@@ -37,7 +37,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Software%20Development/React-%20Creating%20and%20Hosting%20a%20Full-Stack%20Site.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Software%20Development/React-%20Creating%20and%20Hosting%20a%20Full-Stack%20Site.md)
 
 ![React: Creating and Hosting a Full-Stack Site](https://media.licdn.com/dms/image/v2/D4E0DAQF0BLWJuFKYYQ/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1731708035316?e=2147483647&amp;v=beta&amp;t=cergr_ZvFSb-MogqOrOpAr9xN1xpI5kjb5Av4uDTk1w)
 

@@ -34,7 +34,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Cloud%20Computing/AI%20Accountability-%20Build%20Responsible%20and%20Transparent%20Systems.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Cloud%20Computing/AI%20Accountability-%20Build%20Responsible%20and%20Transparent%20Systems.md)
 
 ![AI Accountability: Build Responsible and Transparent Systems](https://media.licdn.com/dms/image/v2/D4E0DAQH0zLstpcWx5Q/learning-public-crop_675_1200/B4EZgVgQlhHEAc-/0/1752707435468?e=2147483647&amp;v=beta&amp;t=2qnXEjjUdtL1N4mW7-71jcqh27LVGSICWnsBr9sCqfE)
 

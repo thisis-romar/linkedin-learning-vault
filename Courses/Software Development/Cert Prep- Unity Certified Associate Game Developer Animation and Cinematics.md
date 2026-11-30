@@ -31,7 +31,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Software%20Development/Cert%20Prep-%20Unity%20Certified%20Associate%20Game%20Developer%20Animation%20and%20Cinematics.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Software%20Development/Cert%20Prep-%20Unity%20Certified%20Associate%20Game%20Developer%20Animation%20and%20Cinematics.md)
 
 ![Cert Prep: Unity Certified Associate Game Developer Animation and Cinematics](https://media.licdn.com/dms/image/v2/C4E0DAQHGxWJZR_iLlw/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1611704552553?e=2147483647&amp;v=beta&amp;t=19Yg38xM7IbNqFFZ4CaUhQEyylRg1-Peh0ZDGbQCOTE)
 

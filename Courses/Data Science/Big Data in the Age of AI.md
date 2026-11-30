@@ -37,7 +37,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Data%20Science/Big%20Data%20in%20the%20Age%20of%20AI.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Data%20Science/Big%20Data%20in%20the%20Age%20of%20AI.md)
 
 ![Big Data in the Age of AI](https://media.licdn.com/dms/image/v2/D560DAQGX7n4al0qACA/learning-public-crop_675_1200/B56ZyI1O3AHYAY-/0/1771822182439?e=2147483647&amp;v=beta&amp;t=vOf3EjHPP3B7fhuzuOWtA3l9csnfWE56LV9uZXUYCQ8)
 

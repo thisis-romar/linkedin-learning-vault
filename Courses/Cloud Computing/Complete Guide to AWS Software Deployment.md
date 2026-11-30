@@ -35,7 +35,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Cloud%20Computing/Complete%20Guide%20to%20AWS%20Software%20Deployment.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Cloud%20Computing/Complete%20Guide%20to%20AWS%20Software%20Deployment.md)
 
 ![Complete Guide to AWS Software Deployment](https://media.licdn.com/dms/image/v2/D560DAQFs3FVasJPT7Q/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1719008946435?e=2147483647&amp;v=beta&amp;t=rp_itjuIQnHTNZXxeHb1lae4ifByiNQj05k-32noIDc)
 

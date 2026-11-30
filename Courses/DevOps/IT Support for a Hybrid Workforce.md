@@ -26,7 +26,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/DevOps/IT%20Support%20for%20a%20Hybrid%20Workforce.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/DevOps/IT%20Support%20for%20a%20Hybrid%20Workforce.md)
 
 ![IT Support for a Hybrid Workforce](https://media.licdn.com/dms/image/v2/C560DAQFJS_yVK4ftTg/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1622828485537?e=2147483647&amp;v=beta&amp;t=6m0zPtxaUCo7qwnY8aaY35KbuFgtwX7xBNQuw73V-qI)
 

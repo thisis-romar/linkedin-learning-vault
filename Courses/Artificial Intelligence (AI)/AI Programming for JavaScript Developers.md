@@ -38,7 +38,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Artificial%20Intelligence%20(AI)/AI%20Programming%20for%20JavaScript%20Developers.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Artificial%20Intelligence%20%28AI%29/AI%20Programming%20for%20JavaScript%20Developers.md)
 
 ![AI Programming for JavaScript Developers](https://media.licdn.com/dms/image/v2/D4D0DAQGSqyG8nI7k1g/learning-public-crop_675_1200/B4DZW6Gue_HYAY-/0/1742584080610?e=2147483647&amp;v=beta&amp;t=nFZVzcKHTccanZhwa2WZBn1rLuwDqbPZkLjCuij-kz4)
 

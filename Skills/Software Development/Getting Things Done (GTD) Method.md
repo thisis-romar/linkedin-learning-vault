@@ -14,7 +14,7 @@ tags:
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Skills/Software%20Development/Getting%20Things%20Done%20(GTD)%20Method.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Skills/Software%20Development/Getting%20Things%20Done%20%28GTD%29%20Method.md)
 
 # Getting Things Done (GTD) Method
 

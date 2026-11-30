@@ -36,7 +36,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Cybersecurity/Networking%20Foundations-%20IP%20Addressing.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Cybersecurity/Networking%20Foundations-%20IP%20Addressing.md)
 
 ![Networking Foundations: IP Addressing](https://media.licdn.com/dms/image/v2/C4E0DAQEBmjDcG5jG-Q/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1615489458811?e=2147483647&amp;v=beta&amp;t=J3OLKeP8vzk1rYNNRew4BuCE0hM7K5iCyumpZZVjM04)
 

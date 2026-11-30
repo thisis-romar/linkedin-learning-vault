@@ -19,7 +19,7 @@ course_count: 2
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Glossary/Concept/Interpersonal%20Communication.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Glossary/Concept/Interpersonal%20Communication.md)
 
 # Interpersonal Communication
 

@@ -68,7 +68,7 @@ course_activity:
 created: '2026-05-03'
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Paths/Data%20Science/Learning%20Paths/Strategic%20Execution%20and%20Business%20Impact%20for%20Senior%20Managers%20and%20Senior%20Leaders.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Paths/Data%20Science/Learning%20Paths/Strategic%20Execution%20and%20Business%20Impact%20for%20Senior%20Managers%20and%20Senior%20Leaders.md)
 
 # Strategic Execution and Business Impact for Senior Managers and Senior Leaders
 

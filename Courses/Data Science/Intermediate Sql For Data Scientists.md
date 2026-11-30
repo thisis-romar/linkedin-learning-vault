@@ -32,7 +32,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Data%20Science/Intermediate%20Sql%20For%20Data%20Scientists.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Data%20Science/Intermediate%20Sql%20For%20Data%20Scientists.md)
 
 ![Intermediate Sql For Data Scientists](https://media.licdn.com/dms/image/v2/D4E0DAQG4LvxcWRlOYQ/learning-public-crop_675_1200/B4EZUghCgXG0AY-/0/1740007287506?e=2147483647&amp;v=beta&amp;t=M8ue0_cYqF--_BbExv7im3immNCMf4V04Mvpow2fWoM)
 

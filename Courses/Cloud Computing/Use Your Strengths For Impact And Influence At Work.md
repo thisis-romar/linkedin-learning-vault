@@ -30,7 +30,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Cloud%20Computing/Use%20Your%20Strengths%20For%20Impact%20And%20Influence%20At%20Work.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Cloud%20Computing/Use%20Your%20Strengths%20For%20Impact%20And%20Influence%20At%20Work.md)
 
 ![Use Your Strengths For Impact And Influence At Work](https://media.licdn.com/dms/image/v2/D560DAQFoq6hzM0BbPg/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1684876640638?e=2147483647&amp;v=beta&amp;t=pbUd8A3if3PWNolV9qEqZChZShzcZWDRqEOJNEcbBJM)
 

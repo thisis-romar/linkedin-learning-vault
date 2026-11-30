@@ -35,7 +35,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Artificial%20Intelligence%20(AI)/Learning%20AI%20for%20Business%20Analysis.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Artificial%20Intelligence%20%28AI%29/Learning%20AI%20for%20Business%20Analysis.md)
 
 ![Learning AI for Business Analysis](https://media.licdn.com/dms/image/v2/D4E0DAQE1f-xThIzIZg/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1733504337917?e=2147483647&amp;v=beta&amp;t=eWgwSfD_xqOChseV1mYXY0djzzMPPk57HG91TALAb1M)
 

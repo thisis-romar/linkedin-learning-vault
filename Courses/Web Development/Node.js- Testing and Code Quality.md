@@ -39,7 +39,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Web%20Development/Node.js-%20Testing%20and%20Code%20Quality.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Web%20Development/Node.js-%20Testing%20and%20Code%20Quality.md)
 
 ![Node.js: Testing and Code Quality](https://media.licdn.com/dms/image/v2/C560DAQFbnU_pGsqnsQ/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1622761357976?e=2147483647&amp;v=beta&amp;t=Q9sdZvorjgGXIs4l5Jnb1jCB3sdexSRe4A8KdUZVWes)
 

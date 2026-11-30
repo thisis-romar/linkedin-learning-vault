@@ -27,7 +27,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Artificial%20Intelligence%20(AI)/Integrating%20Generative%20AI%20into%20the%20Creative%20Process.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Artificial%20Intelligence%20%28AI%29/Integrating%20Generative%20AI%20into%20the%20Creative%20Process.md)
 
 ![Integrating Generative AI into the Creative Process](https://media.licdn.com/dms/image/v2/D4D0DAQFe7xyJkJNWMQ/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1699056399160?e=2147483647&amp;v=beta&amp;t=zCwlBKy7veDJmKP9XNPHy_Stij5rbI_3Nla3e88vxnI)
 

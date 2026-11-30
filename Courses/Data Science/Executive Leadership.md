@@ -27,7 +27,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Data%20Science/Executive%20Leadership.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Data%20Science/Executive%20Leadership.md)
 
 ![Executive Leadership](https://media.licdn.com/dms/image/v2/D560DAQF4LHwu04Zt-A/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1722275062045?e=2147483647&amp;v=beta&amp;t=RCF-u8CYPP_za8sn3kwhaOBuWNLpqU2EgVNRG5eHuOI)
 

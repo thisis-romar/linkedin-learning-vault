@@ -31,7 +31,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Data%20Science/Running%20a%20Profitable%20Business-%20Understanding%20Financial%20Ratios.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Data%20Science/Running%20a%20Profitable%20Business-%20Understanding%20Financial%20Ratios.md)
 
 ![Running a Profitable Business: Understanding Financial Ratios](https://media.licdn.com/dms/image/v2/C4D0DAQHSLcJxFmDlkQ/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1578950375903?e=2147483647&amp;v=beta&amp;t=v8n2zKRmg2HLVH3IPLJmEspEO_q1zUJpjiXh-cdVJjs)
 

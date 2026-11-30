@@ -32,7 +32,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Software%20Development/ESLint-%20Customizing%20Styles.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Software%20Development/ESLint-%20Customizing%20Styles.md)
 
 ![ESLint: Customizing Styles](https://media.licdn.com/dms/image/v2/C4E0DAQFwVAvDC1FHrw/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1668021352865?e=2147483647&amp;v=beta&amp;t=9OlJwMeG71YYvKadZjYizeZxzOaoIZ-bd2hbODW4xMQ)
 

@@ -33,7 +33,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Cybersecurity/Measuring%20Business%20Performance.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Cybersecurity/Measuring%20Business%20Performance.md)
 
 ![Measuring Business Performance](https://media.licdn.com/dms/image/v2/C560DAQFHE4HMn_jj-g/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1620659148580?e=2147483647&amp;v=beta&amp;t=hwkgVE-tWBgQ4nbkEBQExmhSw1O0Z45HSJKMH6jw4bo)
 

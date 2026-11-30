@@ -24,7 +24,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Software%20Development/Interaction%20Design-%20Dashboards%20and%20Visualization.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Software%20Development/Interaction%20Design-%20Dashboards%20and%20Visualization.md)
 
 ![Interaction Design: Dashboards and Visualization](https://media.licdn.com/dms/image/v2/C560DAQHTXnj2VZDqug/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1616091714882?e=2147483647&amp;v=beta&amp;t=UE_fyy-WEBPt_Z60CkP_qtmkjH_zgAgVQWefN2tBxyE)
 

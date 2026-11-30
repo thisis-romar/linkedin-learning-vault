@@ -33,7 +33,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/IT%20Help%20Desk/Writing%20Customer%20Service%20Emails.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/IT%20Help%20Desk/Writing%20Customer%20Service%20Emails.md)
 
 ![Writing Customer Service Emails](https://media.licdn.com/dms/image/v2/D560DAQHNhnO1A6_T4Q/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1686353106982?e=2147483647&amp;v=beta&amp;t=9n9TBZFKWjFiFipbWUqJKcIhvuJx9w7yrj42DzspYjU)
 

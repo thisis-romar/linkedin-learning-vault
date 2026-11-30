@@ -34,7 +34,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Artificial%20Intelligence%20(AI)/Machine%20Learning%20and%20AI%20Foundations-%20Prediction%2C%20Causation%2C%20and%20Statistical%20Inference.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Artificial%20Intelligence%20%28AI%29/Machine%20Learning%20and%20AI%20Foundations-%20Prediction%2C%20Causation%2C%20and%20Statistical%20Inference.md)
 
 ![Machine Learning and AI Foundations: Prediction, Causation, and Statistical Inference](https://media.licdn.com/dms/image/v2/C4E0DAQFivN9qt5wTUA/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1647451672526?e=2147483647&amp;v=beta&amp;t=1gJsLL7cUCqa1Nc1gw7iGvkHzf3YyFFS7Q-cFEm-WHo)
 

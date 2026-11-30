@@ -35,7 +35,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Software%20Development/Cert%20Prep-%20Unity%20Certified%20Associate%20Game%20Developer%20Scripting%20with%20C-.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Software%20Development/Cert%20Prep-%20Unity%20Certified%20Associate%20Game%20Developer%20Scripting%20with%20C-.md)
 
 ![Cert Prep: Unity Certified Associate Game Developer Scripting with C#](https://media.licdn.com/dms/image/v2/C4E0DAQEwkYW8nELJUA/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1611698704025?e=2147483647&amp;v=beta&amp;t=WBkdVeZVYNhDxR-sPmJTUyseETSp053FxwpeaWMgjDg)
 

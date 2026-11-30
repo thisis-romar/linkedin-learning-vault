@@ -36,7 +36,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Data%20Science/Excel%20for%20Healthcare-%20Practical%20Applications%20and%20Skills.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Data%20Science/Excel%20for%20Healthcare-%20Practical%20Applications%20and%20Skills.md)
 
 ![Excel for Healthcare: Practical Applications and Skills](https://media.licdn.com/dms/image/v2/D4D0DAQHkIBThz5nj3Q/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1727391844953?e=2147483647&amp;v=beta&amp;t=ZZKgFN5O5owlcSXkuegRg1Kt-WpbOd8edo3P4R6TuJA)
 

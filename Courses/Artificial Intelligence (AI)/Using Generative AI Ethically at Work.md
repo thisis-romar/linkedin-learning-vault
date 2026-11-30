@@ -37,7 +37,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Artificial%20Intelligence%20(AI)/Using%20Generative%20AI%20Ethically%20at%20Work.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Artificial%20Intelligence%20%28AI%29/Using%20Generative%20AI%20Ethically%20at%20Work.md)
 
 ![Using Generative AI Ethically at Work](https://media.licdn.com/dms/image/v2/D4E0DAQErDXqo3Ydpaw/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1736802500961?e=2147483647&amp;v=beta&amp;t=9jodqyXGqC9tNmjSYSMCxABn1fvrOFN9j-D0UzM0QLU)
 

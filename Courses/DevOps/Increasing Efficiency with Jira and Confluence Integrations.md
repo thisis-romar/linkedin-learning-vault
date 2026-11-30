@@ -35,7 +35,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/DevOps/Increasing%20Efficiency%20with%20Jira%20and%20Confluence%20Integrations.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/DevOps/Increasing%20Efficiency%20with%20Jira%20and%20Confluence%20Integrations.md)
 
 ![Increasing Efficiency with Jira and Confluence Integrations](https://media.licdn.com/dms/image/v2/D4D0DAQGZj-Shd3WT5w/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1737506682351?e=2147483647&amp;v=beta&amp;t=qg32WzGnKakfj7uDZiakPx1MQEJ1iBAJCVKIaNkXONI)
 

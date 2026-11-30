@@ -41,7 +41,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Data%20Science/Creating%20Interactive%20Tableau%20Dashboards.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Data%20Science/Creating%20Interactive%20Tableau%20Dashboards.md)
 
 ![Creating Interactive Tableau Dashboards](https://media.licdn.com/dms/image/v2/D4E0DAQEtJoc6PfO21Q/learning-public-crop_675_1200/B4EZaNoHLFHEAY-/0/1746132825739?e=2147483647&amp;v=beta&amp;t=OJiguxsXEWRhIerl8ffwEPYf-XipOYxSqDeEejLxAPc)
 

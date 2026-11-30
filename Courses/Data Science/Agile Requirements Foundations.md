@@ -33,7 +33,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Data%20Science/Agile%20Requirements%20Foundations.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Data%20Science/Agile%20Requirements%20Foundations.md)
 
 ![Agile Requirements Foundations](https://media.licdn.com/dms/image/v2/C4D0DAQFsjlQgvpSPvQ/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1568245272495?e=2147483647&amp;v=beta&amp;t=oPrGyodqjd6FCCRnGRavAxW73v8-meJAE30GOSmDzFY)
 

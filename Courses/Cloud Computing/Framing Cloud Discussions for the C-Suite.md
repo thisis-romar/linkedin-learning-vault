@@ -30,7 +30,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Cloud%20Computing/Framing%20Cloud%20Discussions%20for%20the%20C-Suite.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Cloud%20Computing/Framing%20Cloud%20Discussions%20for%20the%20C-Suite.md)
 
 ![Framing Cloud Discussions for the C-Suite](https://media.licdn.com/dms/image/v2/C560DAQHX6MO5cwhOuw/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1629133124517?e=2147483647&amp;v=beta&amp;t=8ryrVNUYfIXV8A4_2vy2aTJZxQsYSmC_nlyFTG-17JA)
 

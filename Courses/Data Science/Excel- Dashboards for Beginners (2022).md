@@ -31,7 +31,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Data%20Science/Excel-%20Dashboards%20for%20Beginners%20(2022).md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Data%20Science/Excel-%20Dashboards%20for%20Beginners%20%282022%29.md)
 
 ![Excel: Dashboards for Beginners (2022)](https://media.licdn.com/dms/image/v2/C560DAQGTE1xmw56qPA/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1646332884572?e=2147483647&amp;v=beta&amp;t=A_YBiv9b202EKo_aNxKfrvLQ6IrASwJfdoHtDOZi1gg)
 

@@ -38,7 +38,7 @@ course_activity:
 created: '2026-05-03'
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Paths/Artificial%20Intelligence%20(AI)/Learning%20Paths/Building%20AI%20Agents-%20Advanced%20Techniques%20for%20Developers.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Paths/Artificial%20Intelligence%20%28AI%29/Learning%20Paths/Building%20AI%20Agents-%20Advanced%20Techniques%20for%20Developers.md)
 
 # Building AI Agents: Advanced Techniques for Developers
 

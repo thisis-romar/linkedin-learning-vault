@@ -32,7 +32,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Data%20Science/Scala%20Essential%20Training.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Data%20Science/Scala%20Essential%20Training.md)
 
 ![Scala Essential Training](https://media.licdn.com/dms/image/v2/D560DAQFScGwBIa6BMw/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1705536093368?e=2147483647&amp;v=beta&amp;t=fstQayQRs0vRnSiWI7QKfopEFavVeld4S02SxmANd_0)
 

@@ -31,7 +31,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Cybersecurity/Project%20Management%20Foundations-%20Integration.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Cybersecurity/Project%20Management%20Foundations-%20Integration.md)
 
 ![Project Management Foundations: Integration](https://media.licdn.com/dms/image/v2/C560DAQGGWqFe6cl1fw/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1567028999882?e=2147483647&amp;v=beta&amp;t=c-oqQavAdRfrCLSSxCKmOfn3frfNz2_x7sF8r7EUw58)
 

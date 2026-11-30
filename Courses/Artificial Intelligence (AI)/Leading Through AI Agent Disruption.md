@@ -38,7 +38,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Artificial%20Intelligence%20(AI)/Leading%20Through%20AI%20Agent%20Disruption.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Artificial%20Intelligence%20%28AI%29/Leading%20Through%20AI%20Agent%20Disruption.md)
 
 ![Leading Through AI Agent Disruption](https://media.licdn.com/dms/image/v2/D560DAQH-cY-M3We3Ng/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1730472481729?e=2147483647&amp;v=beta&amp;t=98dTCEbr5Wm2-fsEB-VUpsnPq_ZQH3V4Df0bL_FHB0s)
 

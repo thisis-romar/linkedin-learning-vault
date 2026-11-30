@@ -32,7 +32,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Data%20Science/8%20Things%20You%20Must%20Know%20in%20Python.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Data%20Science/8%20Things%20You%20Must%20Know%20in%20Python.md)
 
 ![8 Things You Must Know in Python](https://media.licdn.com/dms/image/v2/D560DAQEuGjrSsMFT2g/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1733774083145?e=2147483647&amp;v=beta&amp;t=ezQ6YUN41b0qQcZt2EGP_7aJjzj0pq6QNuwACNk__EQ)
 

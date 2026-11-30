@@ -36,7 +36,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/IT%20Help%20Desk/Customer%20Service%20Foundations.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/IT%20Help%20Desk/Customer%20Service%20Foundations.md)
 
 ![Customer Service Foundations](https://media.licdn.com/dms/image/v2/C560DAQErGYVPm1g5-A/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1677264776907?e=2147483647&amp;v=beta&amp;t=AiT8JFMFJHAbrX_BIdeYJi3mg5igJk5dGcmkIi2FKB8)
 

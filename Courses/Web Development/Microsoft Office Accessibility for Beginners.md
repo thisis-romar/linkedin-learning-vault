@@ -33,7 +33,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Web%20Development/Microsoft%20Office%20Accessibility%20for%20Beginners.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Web%20Development/Microsoft%20Office%20Accessibility%20for%20Beginners.md)
 
 ![Microsoft Office Accessibility for Beginners](https://media.licdn.com/dms/image/v2/C560DAQHR74o8vDFJww/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1669663363373?e=2147483647&amp;v=beta&amp;t=87qhKOeqv_4mMD_rU2Nm-TydHZUIL4zT6m_KVWUvi-U)
 

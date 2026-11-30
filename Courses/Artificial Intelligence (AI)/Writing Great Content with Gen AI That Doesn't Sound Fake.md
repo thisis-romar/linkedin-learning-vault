@@ -33,7 +33,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Artificial%20Intelligence%20(AI)/Writing%20Great%20Content%20with%20Gen%20AI%20That%20Doesn't%20Sound%20Fake.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Artificial%20Intelligence%20%28AI%29/Writing%20Great%20Content%20with%20Gen%20AI%20That%20Doesn%27t%20Sound%20Fake.md)
 
 ![Writing Great Content with Gen AI That Doesn't Sound Fake](https://media.licdn.com/dms/image/v2/D560DAQG6uJYm1GOg1w/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1715293081133?e=2147483647&amp;v=beta&amp;t=HjipvYHhQLpJv5A7M4v4TBSC82dIjtSm17apUG0hUrs)
 

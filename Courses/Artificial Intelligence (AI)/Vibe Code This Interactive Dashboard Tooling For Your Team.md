@@ -30,7 +30,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Artificial%20Intelligence%20(AI)/Vibe%20Code%20This%20Interactive%20Dashboard%20Tooling%20For%20Your%20Team.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Artificial%20Intelligence%20%28AI%29/Vibe%20Code%20This%20Interactive%20Dashboard%20Tooling%20For%20Your%20Team.md)
 
 ![Vibe Code This Interactive Dashboard Tooling For Your Team](https://media.licdn.com/dms/image/v2/D4E0DAQHB8eZ0p6g68w/learning-public-crop_675_1200/B4EZrwVIeHGcAY-/0/1764968663602?e=2147483647&amp;v=beta&amp;t=nihdZOcf-8zBUdNzw6-ytWSGXj-ptUJA_DoaXuJbJQo)
 

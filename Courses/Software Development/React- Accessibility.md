@@ -36,7 +36,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Software%20Development/React-%20Accessibility.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Software%20Development/React-%20Accessibility.md)
 
 ![React: Accessibility](https://media.licdn.com/dms/image/v2/C4E0DAQGvZdsTgi_Srg/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1608665304497?e=2147483647&amp;v=beta&amp;t=TiWXpu9PMDzy_JO8gRLrc3dEymnfPzXqIAwSfFYZ5ns)
 

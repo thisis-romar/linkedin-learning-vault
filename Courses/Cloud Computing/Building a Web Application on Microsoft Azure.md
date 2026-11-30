@@ -35,7 +35,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Cloud%20Computing/Building%20a%20Web%20Application%20on%20Microsoft%20Azure.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Cloud%20Computing/Building%20a%20Web%20Application%20on%20Microsoft%20Azure.md)
 
 ![Building a Web Application on Microsoft Azure](https://media.licdn.com/dms/image/v2/D560DAQH3FlqFYlaSpQ/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1696444981713?e=2147483647&amp;v=beta&amp;t=1FPowhH8nsHjgbZXKG-cKF2H9SuvuqssLlmlAgfrv8M)
 

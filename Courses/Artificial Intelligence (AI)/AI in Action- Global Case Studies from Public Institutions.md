@@ -30,7 +30,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Artificial%20Intelligence%20(AI)/AI%20in%20Action-%20Global%20Case%20Studies%20from%20Public%20Institutions.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Artificial%20Intelligence%20%28AI%29/AI%20in%20Action-%20Global%20Case%20Studies%20from%20Public%20Institutions.md)
 
 ![AI in Action: Global Case Studies from Public Institutions](https://media.licdn.com/dms/image/v2/D560DAQEeBHU106GVOg/learning-public-crop_675_1200/B56Z1vi3PBHEAY-/0/1775692903651?e=2147483647&amp;v=beta&amp;t=FhXd2Sth3IB42OgSZnM0LPT0UNC9Ywt7QsSu5_1GQhk)
 

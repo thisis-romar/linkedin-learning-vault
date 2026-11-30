@@ -33,7 +33,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Cloud%20Computing/Cloud%20Computing%20Terms%20Every%20Beginner%20Should%20Know.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Cloud%20Computing/Cloud%20Computing%20Terms%20Every%20Beginner%20Should%20Know.md)
 
 ![Cloud Computing Terms Every Beginner Should Know](https://media.licdn.com/dms/image/v2/D560DAQEpniuoUoLPIA/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1721249378537?e=2147483647&amp;v=beta&amp;t=ue2XhL2fGNkgMg8HoOgwkb7wo3Hl4GBiJ-nfnotelNQ)
 

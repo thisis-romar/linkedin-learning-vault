@@ -25,7 +25,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Cloud%20Computing/Accelerating%20Digital%20Transformation%20as%20Offices%20Reopen.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Cloud%20Computing/Accelerating%20Digital%20Transformation%20as%20Offices%20Reopen.md)
 
 ![Accelerating Digital Transformation as Offices Reopen](https://media.licdn.com/dms/image/v2/C560DAQHmG-G0u-q1yA/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1623783763739?e=2147483647&amp;v=beta&amp;t=NKtPXfg127121YAjUwvRU_9Faa3fxaO2MuBTtDm9LQ4)
 

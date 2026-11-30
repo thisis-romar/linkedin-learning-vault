@@ -25,7 +25,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/DevOps/Lean%20Technology%20Strategy-%20Running%20Agile%20at%20Scale.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/DevOps/Lean%20Technology%20Strategy-%20Running%20Agile%20at%20Scale.md)
 
 ![Lean Technology Strategy: Running Agile at Scale](https://media.licdn.com/dms/image/v2/C4E0DAQEIJ8IYR2mCrQ/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1567114357988?e=2147483647&amp;v=beta&amp;t=DANGiQv4iEsyZ6ylrvIQHn4GN1kpAwJuEd2_O995VXQ)
 

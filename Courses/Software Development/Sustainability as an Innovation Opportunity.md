@@ -30,7 +30,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Software%20Development/Sustainability%20as%20an%20Innovation%20Opportunity.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Software%20Development/Sustainability%20as%20an%20Innovation%20Opportunity.md)
 
 ![Sustainability as an Innovation Opportunity](https://media.licdn.com/dms/image/v2/C560DAQGmCO8KYU11-g/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1657656842545?e=2147483647&amp;v=beta&amp;t=cfBzCSb38co-4ASXom_aiURJGl1o9iuRL0YsM7xa-4o)
 

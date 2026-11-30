@@ -31,7 +31,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Software%20Development/International%20Software%20Testing%20Qualifications%20Board%20(ISTQB)%204.0%2B%20Foundation%20Cert%20Prep.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Software%20Development/International%20Software%20Testing%20Qualifications%20Board%20%28ISTQB%29%204.0%2B%20Foundation%20Cert%20Prep.md)
 
 ![International Software Testing Qualifications Board (ISTQB) 4.0+ Foundation Cert Prep](https://media.licdn.com/dms/image/v2/D4D0DAQEMK5sZnmG8gQ/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1735075305568?e=2147483647&amp;v=beta&amp;t=oZxFoKgzXtDSYyEm7O9LiLXCeE33zdZJdi2WF2q5_WE)
 

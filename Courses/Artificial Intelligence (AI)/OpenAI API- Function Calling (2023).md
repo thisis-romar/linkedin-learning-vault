@@ -35,7 +35,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Artificial%20Intelligence%20(AI)/OpenAI%20API-%20Function%20Calling%20(2023).md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Artificial%20Intelligence%20%28AI%29/OpenAI%20API-%20Function%20Calling%20%282023%29.md)
 
 ![OpenAI API: Function Calling (2023)](https://media.licdn.com/dms/image/v2/D560DAQHFJ_NsHrFR1g/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1692400120285?e=2147483647&amp;v=beta&amp;t=6wZOlAg1GG7-zY1hwSa0DEkvgXsVKgFhl2I-JunoONE)
 

@@ -36,7 +36,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Data%20Science/Financial%20Modeling%20and%20Forecasting%20Financial%20Statements%20(2019).md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Data%20Science/Financial%20Modeling%20and%20Forecasting%20Financial%20Statements%20%282019%29.md)
 
 ![Financial Modeling and Forecasting Financial Statements (2019)](https://media.licdn.com/dms/image/v2/C4E0DAQGSjALmrJrMbQ/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1569606972711?e=2147483647&amp;v=beta&amp;t=O6BdrkH8goILCohd8LPDNqyyzL6-Bfl3dgmak68wQ2Y)
 

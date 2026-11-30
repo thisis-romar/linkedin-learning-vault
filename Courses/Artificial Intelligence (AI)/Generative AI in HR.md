@@ -39,7 +39,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Artificial%20Intelligence%20(AI)/Generative%20AI%20in%20HR.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Artificial%20Intelligence%20%28AI%29/Generative%20AI%20in%20HR.md)
 
 ![Generative AI in HR](https://media.licdn.com/dms/image/v2/D560DAQF1xGXvb6Sp1g/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1694203739228?e=2147483647&amp;v=beta&amp;t=RbCfjWanqdcdVJ5pNz2hcIZMFXalOcC7lfdyNiukN1c)
 

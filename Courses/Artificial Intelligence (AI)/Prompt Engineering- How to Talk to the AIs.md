@@ -45,7 +45,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Artificial%20Intelligence%20(AI)/Prompt%20Engineering-%20How%20to%20Talk%20to%20the%20AIs.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Artificial%20Intelligence%20%28AI%29/Prompt%20Engineering-%20How%20to%20Talk%20to%20the%20AIs.md)
 
 ![Prompt Engineering: How to Talk to the AIs](https://media.licdn.com/dms/image/v2/D560DAQFSXS6mzs87pA/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1681413686159?e=2147483647&amp;v=beta&amp;t=6_zr6IaP-j2tvL1Y48FqfUX0wHH0v2uIIhkXnRN9w4s)
 

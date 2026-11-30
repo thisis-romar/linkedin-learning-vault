@@ -38,7 +38,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Artificial%20Intelligence%20(AI)/Azure%20AI%20Engineering-%20Speech%2C%20Language%2C%20and%20Vision%20Solutions.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Artificial%20Intelligence%20%28AI%29/Azure%20AI%20Engineering-%20Speech%2C%20Language%2C%20and%20Vision%20Solutions.md)
 
 ![Azure AI Engineering: Speech, Language, and Vision Solutions](https://media.licdn.com/dms/image/v2/D4D0DAQEFzp92FB3_cg/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1719008951241?e=2147483647&amp;v=beta&amp;t=Jhgi7Fu4Psw02QhuLUccIfJHcU20fi3ljfxIrjJMV9o)
 

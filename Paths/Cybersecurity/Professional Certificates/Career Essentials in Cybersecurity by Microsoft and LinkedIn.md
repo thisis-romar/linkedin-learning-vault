@@ -36,7 +36,7 @@ course_activity:
 created: '2026-05-03'
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Paths/Cybersecurity/Professional%20Certificates/Career%20Essentials%20in%20Cybersecurity%20by%20Microsoft%20and%20LinkedIn.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Paths/Cybersecurity/Professional%20Certificates/Career%20Essentials%20in%20Cybersecurity%20by%20Microsoft%20and%20LinkedIn.md)
 
 # Career Essentials in Cybersecurity by Microsoft and LinkedIn
 

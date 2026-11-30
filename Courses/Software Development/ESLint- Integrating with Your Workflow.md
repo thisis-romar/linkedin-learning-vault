@@ -32,7 +32,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Software%20Development/ESLint-%20Integrating%20with%20Your%20Workflow.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Software%20Development/ESLint-%20Integrating%20with%20Your%20Workflow.md)
 
 ![ESLint: Integrating with Your Workflow](https://media.licdn.com/dms/image/v2/C4E0DAQE3jSbsANgXew/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1668021071471?e=2147483647&amp;v=beta&amp;t=IOz9Xyg7J9QRHZXFAKpdJ72EWRBlAWc403E186y6F0I)
 

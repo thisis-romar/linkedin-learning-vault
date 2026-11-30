@@ -33,7 +33,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Mobile%20Development/Exploring%20Ktor%20with%20Kotlin%20Multiplatform%20and%20Compose.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Mobile%20Development/Exploring%20Ktor%20with%20Kotlin%20Multiplatform%20and%20Compose.md)
 
 ![Exploring Ktor with Kotlin Multiplatform and Compose](https://media.licdn.com/dms/image/v2/D4E0DAQFfngO00MxqnQ/learning-public-crop_675_1200/B4EZjnfDwkIIAo-/0/1756230335761?e=2147483647&amp;v=beta&amp;t=jUfu6S51589bAn2Lh7Z106veCERpp9-E9PbKmSgGS1I)
 

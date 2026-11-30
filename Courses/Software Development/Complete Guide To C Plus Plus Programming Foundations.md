@@ -33,7 +33,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Software%20Development/Complete%20Guide%20To%20C%20Plus%20Plus%20Programming%20Foundations.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Software%20Development/Complete%20Guide%20To%20C%20Plus%20Plus%20Programming%20Foundations.md)
 
 ![Complete Guide To C Plus Plus Programming Foundations](https://media.licdn.com/dms/image/v2/D560DAQH50vvvBb4fjQ/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1728602707442?e=2147483647&amp;v=beta&amp;t=yMWsb5TyfFuhbVxl1cm6CDDW388xu0wRGx5Jr8HtnFw)
 

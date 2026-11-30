@@ -34,7 +34,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/IT%20Help%20Desk/Windows%20Server%202022-%20Installation%20and%20Configuration.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/IT%20Help%20Desk/Windows%20Server%202022-%20Installation%20and%20Configuration.md)
 
 ![Windows Server 2022: Installation and Configuration](https://media.licdn.com/dms/image/v2/C4E0DAQFN4TEX5Pu9kA/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1642101279693?e=2147483647&amp;v=beta&amp;t=s-MsYW1qIibq0qH2jfelTBjNF5gOhe0Z8U8i45ySH3o)
 

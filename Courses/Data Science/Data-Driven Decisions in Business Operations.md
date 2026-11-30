@@ -31,7 +31,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Data%20Science/Data-Driven%20Decisions%20in%20Business%20Operations.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Data%20Science/Data-Driven%20Decisions%20in%20Business%20Operations.md)
 
 ![Data-Driven Decisions in Business Operations](https://media.licdn.com/dms/image/v2/D4E0DAQGm4D3RAXC41w/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1727115055940?e=2147483647&amp;v=beta&amp;t=Azn0b9D87zuIJ3UtOrlnLjqxAj68CySav6WxJJY8dx0)
 

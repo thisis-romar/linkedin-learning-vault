@@ -33,7 +33,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Cybersecurity/Fundamentals%20of%20Sustainable%20Supply%20Chains.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Cybersecurity/Fundamentals%20of%20Sustainable%20Supply%20Chains.md)
 
 ![Fundamentals of Sustainable Supply Chains](https://media.licdn.com/dms/image/v2/C560DAQG6rfEwdAq3bw/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1630436420286?e=2147483647&amp;v=beta&amp;t=s7yi3C_XXs6XRJiEoRF1Melo5NPSnUAdj-7qGxth8uY)
 

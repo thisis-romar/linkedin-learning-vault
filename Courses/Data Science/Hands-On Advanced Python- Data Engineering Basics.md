@@ -34,7 +34,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Data%20Science/Hands-On%20Advanced%20Python-%20Data%20Engineering%20Basics.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Data%20Science/Hands-On%20Advanced%20Python-%20Data%20Engineering%20Basics.md)
 
 ![Hands-On Advanced Python: Data Engineering Basics](https://media.licdn.com/dms/image/v2/D560DAQEeGQr9A1OHHQ/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1692640821642?e=2147483647&amp;v=beta&amp;t=ydIw7jM-9_nheuE8xw2-U2ruB8pz4OZFv5hA7j5dXLw)
 

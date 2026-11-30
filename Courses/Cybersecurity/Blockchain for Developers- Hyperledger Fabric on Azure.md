@@ -34,7 +34,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Cybersecurity/Blockchain%20for%20Developers-%20Hyperledger%20Fabric%20on%20Azure.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Cybersecurity/Blockchain%20for%20Developers-%20Hyperledger%20Fabric%20on%20Azure.md)
 
 ![Blockchain for Developers: Hyperledger Fabric on Azure](https://media.licdn.com/dms/image/v2/C560DAQEMPgq7Nw9Nww/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1623348837256?e=2147483647&amp;v=beta&amp;t=NZWkyJhuHXyfvvmGSgC1qLA6LjZH2puaz50H2F8dUr8)
 

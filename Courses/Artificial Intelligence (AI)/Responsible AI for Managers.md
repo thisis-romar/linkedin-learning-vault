@@ -28,7 +28,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Artificial%20Intelligence%20(AI)/Responsible%20AI%20for%20Managers.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Artificial%20Intelligence%20%28AI%29/Responsible%20AI%20for%20Managers.md)
 
 ![Responsible AI for Managers](https://media.licdn.com/dms/image/v2/D560DAQFwINGwwlD2Dg/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1722359931070?e=2147483647&amp;v=beta&amp;t=Cq8MotQH6EpAlyRm8XR4iyEQOveVS4_Q16knK8IW51M)
 

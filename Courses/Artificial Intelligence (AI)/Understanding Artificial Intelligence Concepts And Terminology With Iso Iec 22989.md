@@ -34,7 +34,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Artificial%20Intelligence%20(AI)/Understanding%20Artificial%20Intelligence%20Concepts%20And%20Terminology%20With%20Iso%20Iec%2022989.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Artificial%20Intelligence%20%28AI%29/Understanding%20Artificial%20Intelligence%20Concepts%20And%20Terminology%20With%20Iso%20Iec%2022989.md)
 
 ![Understanding Artificial Intelligence Concepts And Terminology With Iso Iec 22989](https://media.licdn.com/dms/image/v2/D4E0DAQHhxjeoncIteA/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1737677724846?e=2147483647&amp;v=beta&amp;t=igLAIsTseGbk-Xokwf26PTDyNkrVAZr3cgZe-8izIMQ)
 

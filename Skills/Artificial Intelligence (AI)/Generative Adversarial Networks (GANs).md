@@ -14,7 +14,7 @@ tags:
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Skills/Artificial%20Intelligence%20(AI)/Generative%20Adversarial%20Networks%20(GANs).md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Skills/Artificial%20Intelligence%20%28AI%29/Generative%20Adversarial%20Networks%20%28GANs%29.md)
 
 # Generative Adversarial Networks (GANs)
 

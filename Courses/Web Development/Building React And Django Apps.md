@@ -29,7 +29,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Web%20Development/Building%20React%20And%20Django%20Apps.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Web%20Development/Building%20React%20And%20Django%20Apps.md)
 
 ![Building React And Django Apps](https://media.licdn.com/dms/image/v2/C4E0DAQE3ZPEPGGQhTQ/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1575482817132?e=2147483647&amp;v=beta&amp;t=FxUZUssqRVxIovN5XmfE2NvZQyiQ3PGQONsF0zuuMRk)
 

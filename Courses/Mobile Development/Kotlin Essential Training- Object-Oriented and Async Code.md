@@ -33,7 +33,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Mobile%20Development/Kotlin%20Essential%20Training-%20Object-Oriented%20and%20Async%20Code.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Mobile%20Development/Kotlin%20Essential%20Training-%20Object-Oriented%20and%20Async%20Code.md)
 
 ![Kotlin Essential Training: Object-Oriented and Async Code](https://media.licdn.com/dms/image/v2/C560DAQGxZp_l7DwwKQ/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1655231468711?e=2147483647&amp;v=beta&amp;t=ISf0hBB9rBPf-mAubgtt0tB5KxNqeMowKUlL7dCu9zU)
 

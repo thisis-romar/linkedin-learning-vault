@@ -22,7 +22,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Data%20Science/Leveraging%20Generative%20AI%20in%20Finance%20and%20Accounting.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Data%20Science/Leveraging%20Generative%20AI%20in%20Finance%20and%20Accounting.md)
 
 ![Leveraging Generative AI in Finance and Accounting](https://media.licdn.com/dms/image/v2/D4D0DAQHPrIqvNrsOug/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1700010883148?e=2147483647&amp;v=beta&amp;t=v4NZqD46HCJpYvZ31qzKJz0IPE5iURArAUIA0f5cADA)
 

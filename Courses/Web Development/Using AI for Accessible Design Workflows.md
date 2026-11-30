@@ -22,7 +22,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Web%20Development/Using%20AI%20for%20Accessible%20Design%20Workflows.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Web%20Development/Using%20AI%20for%20Accessible%20Design%20Workflows.md)
 
 ![Using AI for Accessible Design Workflows](https://media.licdn.com/dms/image/v2/D4E0DAQFnkMv4zQvhjA/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1731436655084?e=2147483647&amp;v=beta&amp;t=Qgy0cI6AYYPFY5q60tnwoUkxPZSplRG1A8eKrGtH5HU)
 

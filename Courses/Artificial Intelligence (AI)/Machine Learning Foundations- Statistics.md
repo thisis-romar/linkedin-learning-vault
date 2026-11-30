@@ -40,7 +40,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Artificial%20Intelligence%20(AI)/Machine%20Learning%20Foundations-%20Statistics.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Artificial%20Intelligence%20%28AI%29/Machine%20Learning%20Foundations-%20Statistics.md)
 
 ![Machine Learning Foundations: Statistics](https://media.licdn.com/dms/image/v2/D560DAQEvLkd_AGFL8w/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1697490325267?e=2147483647&amp;v=beta&amp;t=_qRQujbGxYcXucHpeIUOS7qgMgh6zA3Xsos6P7AP9Sk)
 

@@ -35,7 +35,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Cloud%20Computing/Microsoft%20Azure-%20Security%20Concepts.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Cloud%20Computing/Microsoft%20Azure-%20Security%20Concepts.md)
 
 ![Microsoft Azure: Security Concepts](https://media.licdn.com/dms/image/v2/D560DAQERyAhthc0pFA/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1732322429791?e=2147483647&amp;v=beta&amp;t=QzYmbqQ3pbx7I-ZNu1RUvbml9Xwrsplm4Q8upoFf3zA)
 

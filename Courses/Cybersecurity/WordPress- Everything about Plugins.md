@@ -32,7 +32,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Cybersecurity/WordPress-%20Everything%20about%20Plugins.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Cybersecurity/WordPress-%20Everything%20about%20Plugins.md)
 
 ![WordPress: Everything about Plugins](https://media.licdn.com/dms/image/v2/C560DAQFj8wPR8I9Erg/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1671818417007?e=2147483647&amp;v=beta&amp;t=ornzaailb5Pgdp_BoQo01xAy3Yz14d7k6P0Vh1zy3-E)
 

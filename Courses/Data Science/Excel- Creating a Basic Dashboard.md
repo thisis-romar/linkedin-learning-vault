@@ -33,7 +33,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Data%20Science/Excel-%20Creating%20a%20Basic%20Dashboard.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Data%20Science/Excel-%20Creating%20a%20Basic%20Dashboard.md)
 
 ![Excel: Creating a Basic Dashboard](https://media.licdn.com/dms/image/v2/C560DAQHYbdaw-bwG6Q/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1644001786468?e=2147483647&amp;v=beta&amp;t=C7MJtbg02T_--d6ERATRWC9LF0LSk6hjESQ4ZETvf7g)
 

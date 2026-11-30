@@ -64,7 +64,7 @@ course_activity:
 created: '2026-05-03'
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Paths/Data%20Science/Professional%20Certificates/LinkedIn%20Learning%20Professional%20Certificate-%20Impacting%20the%20Business%20as%20a%20Senior%20Manager%20or%20Leader.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Paths/Data%20Science/Professional%20Certificates/LinkedIn%20Learning%20Professional%20Certificate-%20Impacting%20the%20Business%20as%20a%20Senior%20Manager%20or%20Leader.md)
 
 # LinkedIn Learning Professional Certificate: Impacting the Business as a Senior Manager or Leader
 

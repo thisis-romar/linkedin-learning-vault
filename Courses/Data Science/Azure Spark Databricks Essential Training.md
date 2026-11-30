@@ -31,7 +31,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Data%20Science/Azure%20Spark%20Databricks%20Essential%20Training.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Data%20Science/Azure%20Spark%20Databricks%20Essential%20Training.md)
 
 ![Azure Spark Databricks Essential Training](https://media.licdn.com/dms/image/v2/C4E0DAQGTYyVcE-X8RA/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1568060957879?e=2147483647&amp;v=beta&amp;t=YKA7OB2M3WJyNk3QkyMFF2k7f_lkrZwTG7ffxNR2Vb4)
 

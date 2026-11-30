@@ -29,7 +29,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Artificial%20Intelligence%20(AI)/How%20to%20Keep%20Your%20Team%20on%20the%20Bleeding%20Edge%20of%20AI%20Innovation.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Artificial%20Intelligence%20%28AI%29/How%20to%20Keep%20Your%20Team%20on%20the%20Bleeding%20Edge%20of%20AI%20Innovation.md)
 
 ![How to Keep Your Team on the Bleeding Edge of AI Innovation](https://media.licdn.com/dms/image/v2/D560DAQF48GB32fBJDQ/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1714607313742?e=2147483647&amp;v=beta&amp;t=TukmhhU1lSnJ85ko8TgKWDMF5QztGwJY7bE2QhXcl8k)
 

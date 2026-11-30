@@ -38,7 +38,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Data%20Science/Python%20in%20Excel%20for%20Financial%20Professionals.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Data%20Science/Python%20in%20Excel%20for%20Financial%20Professionals.md)
 
 ![Python in Excel for Financial Professionals](https://media.licdn.com/dms/image/v2/D560DAQFrdzeuV1gobA/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1712350718189?e=2147483647&amp;v=beta&amp;t=eF5s1m3cK3jl7KCh87QxTGWrFD_5AW29iXOCeikkVK4)
 

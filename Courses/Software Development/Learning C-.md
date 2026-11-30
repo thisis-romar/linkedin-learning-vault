@@ -34,7 +34,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Software%20Development/Learning%20C-.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Software%20Development/Learning%20C-.md)
 
 ![Learning C#](https://media.licdn.com/dms/image/v2/D560DAQHyukppmcS41g/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1694721037740?e=2147483647&amp;v=beta&amp;t=lYMcOW-aab-eECYL0l_1ssUd1KkAJuO037RYI7LpvVQ)
 

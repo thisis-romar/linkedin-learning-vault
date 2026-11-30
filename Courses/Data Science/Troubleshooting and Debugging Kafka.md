@@ -33,7 +33,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Data%20Science/Troubleshooting%20and%20Debugging%20Kafka.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Data%20Science/Troubleshooting%20and%20Debugging%20Kafka.md)
 
 ![Troubleshooting and Debugging Kafka](https://media.licdn.com/dms/image/v2/D560DAQHCksw3BHDjsA/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1689008871465?e=2147483647&amp;v=beta&amp;t=WU920LlkQbZxfYmr4GmIJy3-uVcOWsB8YVOTmuzFY68)
 

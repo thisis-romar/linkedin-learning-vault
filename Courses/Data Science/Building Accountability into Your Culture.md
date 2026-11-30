@@ -35,7 +35,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Data%20Science/Building%20Accountability%20into%20Your%20Culture.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Data%20Science/Building%20Accountability%20into%20Your%20Culture.md)
 
 ![Building Accountability into Your Culture](https://media.licdn.com/dms/image/v2/C4D0DAQHksvRe_KGclA/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1668040290627?e=2147483647&amp;v=beta&amp;t=ZCB2rO8m8pXQVy6qG8JpoOhYyGlShosMycvjYHCejBc)
 

@@ -31,7 +31,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Network%20and%20System%20Administration/Microsoft%20365%20Teams%20Administrator%20Associate%20Cert%20Prep%20(MS-700)-%20Managing%20Collaboration%20Tools.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Network%20and%20System%20Administration/Microsoft%20365%20Teams%20Administrator%20Associate%20Cert%20Prep%20%28MS-700%29-%20Managing%20Collaboration%20Tools.md)
 
 ![Microsoft 365 Teams Administrator Associate Cert Prep (MS-700): Managing Collaboration Tools](https://media.licdn.com/dms/image/v2/C560DAQE_D5OxdUfo4w/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1637607627437?e=2147483647&amp;v=beta&amp;t=8sI2et89o5niLUvy5lzq198SArezDJUB43mQcqe24nw)
 

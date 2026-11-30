@@ -32,7 +32,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Data%20Science/Visualizing%20Advanced%20Charts%20and%20Graphs.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Data%20Science/Visualizing%20Advanced%20Charts%20and%20Graphs.md)
 
 ![Visualizing Advanced Charts and Graphs](https://media.licdn.com/dms/image/v2/D560DAQGxHN40kA5y4A/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1696358158544?e=2147483647&amp;v=beta&amp;t=dnK8SIIXkU4M_c-wdlIRV9DmN4Lk6wruOlDiCQ1KucY)
 

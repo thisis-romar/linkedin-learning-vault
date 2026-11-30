@@ -34,7 +34,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Web%20Development/Building%20a%20GraphQL%20Project%20with%20React.js.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Web%20Development/Building%20a%20GraphQL%20Project%20with%20React.js.md)
 
 ![Building a GraphQL Project with React.js](https://media.licdn.com/dms/image/v2/C4E0DAQEeQnVkhv1BeA/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1615224399373?e=2147483647&amp;v=beta&amp;t=omfC7AlJchzaaonrEuBif0RWx3OFHrvZ5ReLmn-grlQ)
 

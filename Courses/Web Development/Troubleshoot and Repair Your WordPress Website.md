@@ -29,7 +29,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Web%20Development/Troubleshoot%20and%20Repair%20Your%20WordPress%20Website.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Web%20Development/Troubleshoot%20and%20Repair%20Your%20WordPress%20Website.md)
 
 ![Troubleshoot and Repair Your WordPress Website](https://media.licdn.com/dms/image/v2/C560DAQHkdEfwub_Faw/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1650382200989?e=2147483647&amp;v=beta&amp;t=r2T6KuLmFnaau9HXf3XcDN64iPOgpfR62imJNwjfbj8)
 

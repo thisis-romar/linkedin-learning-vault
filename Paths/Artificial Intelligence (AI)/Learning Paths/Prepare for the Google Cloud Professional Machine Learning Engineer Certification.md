@@ -28,7 +28,7 @@ course_activity:
 created: '2026-05-03'
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Paths/Artificial%20Intelligence%20(AI)/Learning%20Paths/Prepare%20for%20the%20Google%20Cloud%20Professional%20Machine%20Learning%20Engineer%20Certification.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Paths/Artificial%20Intelligence%20%28AI%29/Learning%20Paths/Prepare%20for%20the%20Google%20Cloud%20Professional%20Machine%20Learning%20Engineer%20Certification.md)
 
 # Prepare for the Google Cloud Professional Machine Learning Engineer Certification
 

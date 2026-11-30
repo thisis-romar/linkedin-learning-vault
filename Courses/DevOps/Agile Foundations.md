@@ -39,7 +39,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/DevOps/Agile%20Foundations.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/DevOps/Agile%20Foundations.md)
 
 ![Agile Foundations](https://media.licdn.com/dms/image/v2/C560DAQFeIomnMEqrng/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1567122972439?e=2147483647&amp;v=beta&amp;t=v57Dj3hkjYef94zh2sLkW-xwlPcjrxn1gemANJBz5e4)
 

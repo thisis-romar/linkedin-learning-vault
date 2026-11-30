@@ -32,7 +32,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/DevOps/Putting%20ITIL%C2%AE%20into%20Practice-%20Incident%20Management.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/DevOps/Putting%20ITIL%C2%AE%20into%20Practice-%20Incident%20Management.md)
 
 ![Putting ITIL® into Practice: Incident Management](https://media.licdn.com/dms/image/v2/D4E0DAQHAsNa5abKkUw/learning-public-crop_675_1200/B4EZZtw_IFHQAY-/0/1745598281115?e=2147483647&amp;v=beta&amp;t=CwQhBB1q03FHa9GivEhldsFgDVjwla10G8MbZNiABNM)
 

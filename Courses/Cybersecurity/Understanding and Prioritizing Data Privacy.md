@@ -40,7 +40,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Cybersecurity/Understanding%20and%20Prioritizing%20Data%20Privacy.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Cybersecurity/Understanding%20and%20Prioritizing%20Data%20Privacy.md)
 
 ![Understanding and Prioritizing Data Privacy](https://media.licdn.com/dms/image/v2/D560DAQHm5KkexQ4gig/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1729105321825?e=2147483647&amp;v=beta&amp;t=UZY-E3R3Io2EliR4zKPUHDM5hFD4ekF9YtwWoFPVjyc)
 

@@ -32,7 +32,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Cybersecurity/DevSecOps-%20Building%20a%20Secure%20Continuous%20Delivery%20Pipeline.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Cybersecurity/DevSecOps-%20Building%20a%20Secure%20Continuous%20Delivery%20Pipeline.md)
 
 ![DevSecOps: Building a Secure Continuous Delivery Pipeline](https://media.licdn.com/dms/image/v2/C4E0DAQHRreYyiMwCMg/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1568669242306?e=2147483647&amp;v=beta&amp;t=gqBWb-8bD0XCnPS7WxUfT2TQ7Hdec59TcUVYUAY-7lA)
 

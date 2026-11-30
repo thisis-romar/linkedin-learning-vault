@@ -31,7 +31,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Data%20Science/SEO%20Foundations.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Data%20Science/SEO%20Foundations.md)
 
 ![SEO Foundations](https://media.licdn.com/dms/image/v2/C560DAQFcaT0OrfFkgg/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1651603813925?e=2147483647&amp;v=beta&amp;t=DzhR43s2JaWsBMj857tzPBuHEztpctQt9lZen-U-uH4)
 

@@ -39,7 +39,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Artificial%20Intelligence%20(AI)/OpenAI%20API-%20Speech.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Artificial%20Intelligence%20%28AI%29/OpenAI%20API-%20Speech.md)
 
 ![OpenAI API: Speech](https://media.licdn.com/dms/image/v2/D4E0DAQFQl_W9q21TkA/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1706575739148?e=2147483647&amp;v=beta&amp;t=IUtotIzdaPqmspHH3ty0QufVLF25heN2sAmR4h_hO5A)
 

@@ -35,7 +35,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Cloud%20Computing/How%20to%20Generate%20Marketing%20Leads%20with%20AI.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Cloud%20Computing/How%20to%20Generate%20Marketing%20Leads%20with%20AI.md)
 
 ![How to Generate Marketing Leads with AI](https://media.licdn.com/dms/image/v2/D4E0DAQHQN6Z_24pDRA/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1700092883793?e=2147483647&amp;v=beta&amp;t=TCnqNOWTidadVL97KNfxMXT9wwVIYUbAhQaUTy-oYGI)
 

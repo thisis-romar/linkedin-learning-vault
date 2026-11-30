@@ -41,7 +41,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/IT%20Help%20Desk/Customer%20Service-%20Problem-Solving%20and%20Troubleshooting.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/IT%20Help%20Desk/Customer%20Service-%20Problem-Solving%20and%20Troubleshooting.md)
 
 ![Customer Service: Problem-Solving and Troubleshooting](https://media.licdn.com/dms/image/v2/C560DAQEjBF7BQPTFmA/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1666893705579?e=2147483647&amp;v=beta&amp;t=JNUfWyuH0_jteUgcOfKlFo6vWzQsxTDXDxVTJ2XET5M)
 

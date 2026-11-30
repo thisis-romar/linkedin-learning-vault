@@ -35,7 +35,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Cloud%20Computing/Deploying%20Microsoft%20Entra%20ID.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Cloud%20Computing/Deploying%20Microsoft%20Entra%20ID.md)
 
 ![Deploying Microsoft Entra ID](https://media.licdn.com/dms/image/v2/C4E0DAQGffNRcvs919w/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1609787284260?e=2147483647&amp;v=beta&amp;t=FfNYthjZJ87W06z5OuUZwyQBAppj9YGZhMvQqAvbpOk)
 

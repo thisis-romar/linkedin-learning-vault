@@ -24,7 +24,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Web%20Development/Deploying%20Django%20Apps-%20Make%20Your%20Site%20Go%20Live.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Web%20Development/Deploying%20Django%20Apps-%20Make%20Your%20Site%20Go%20Live.md)
 
 ![Deploying Django Apps: Make Your Site Go Live](https://media.licdn.com/dms/image/v2/C4E0DAQFqmpRfye60_g/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1568669661418?e=2147483647&amp;v=beta&amp;t=47LLGThgzQCU3ktmVDucOL8QWpmc4wNLFSwxQLLmRE4)
 

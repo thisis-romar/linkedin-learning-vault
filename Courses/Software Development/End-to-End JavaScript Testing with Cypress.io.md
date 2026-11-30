@@ -40,7 +40,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Software%20Development/End-to-End%20JavaScript%20Testing%20with%20Cypress.io.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Software%20Development/End-to-End%20JavaScript%20Testing%20with%20Cypress.io.md)
 
 ![End-to-End JavaScript Testing with Cypress.io](https://media.licdn.com/dms/image/v2/D4D0DAQEwSS43LqkZMg/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1732149411297?e=2147483647&amp;v=beta&amp;t=NIDnqTi_E4T7tK1aCMXFecm-Pf606qR71fG-Giv4Pbo)
 

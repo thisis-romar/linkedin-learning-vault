@@ -66,7 +66,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Artificial%20Intelligence%20(AI)/Ethics%20in%20the%20Age%20of%20Generative%20AI.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Artificial%20Intelligence%20%28AI%29/Ethics%20in%20the%20Age%20of%20Generative%20AI.md)
 
 ![Ethics in the Age of Generative AI](https://media.licdn.com/dms/image/v2/D560DAQEnE2mUK2ogWg/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1685035572840?e=2147483647&amp;v=beta&amp;t=UIFrxPJMRKlPl8_uB1LPNttb7HIyCnPgu7MGBafKmuE)
 

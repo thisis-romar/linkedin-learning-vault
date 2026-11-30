@@ -38,7 +38,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Data%20Science/Advanced%20Python%20in%20Excel-%20Machine%20Learning.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Data%20Science/Advanced%20Python%20in%20Excel-%20Machine%20Learning.md)
 
 ![Advanced Python in Excel: Machine Learning](https://media.licdn.com/dms/image/v2/D4E0DAQFSH-YwI4uU_g/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1724356795731?e=2147483647&amp;v=beta&amp;t=mcjggdxqpQ__t-mDfzw8kn77gxRob3yGfAzNSk2DbB8)
 

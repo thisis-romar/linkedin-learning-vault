@@ -33,7 +33,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Data%20Science/Low%20Code-No-Code%20Data%20Literacy%20with%20KNIME-%20From%20Basic%20to%20Advanced.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Data%20Science/Low%20Code-No-Code%20Data%20Literacy%20with%20KNIME-%20From%20Basic%20to%20Advanced.md)
 
 ![Low Code/No-Code Data Literacy with KNIME: From Basic to Advanced](https://media.licdn.com/dms/image/v2/D560DAQHUdP_8C67__Q/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1715125641500?e=2147483647&amp;v=beta&amp;t=DpQebVY-l1om2yZviwVSu-k1O8KiglUNhhWiEnql16E)
 

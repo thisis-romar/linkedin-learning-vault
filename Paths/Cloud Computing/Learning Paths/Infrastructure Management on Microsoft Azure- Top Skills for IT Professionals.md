@@ -56,7 +56,7 @@ course_activity:
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Paths/Cloud%20Computing/Learning%20Paths/Infrastructure%20Management%20on%20Microsoft%20Azure-%20Top%20Skills%20for%20IT%20Professionals.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Paths/Cloud%20Computing/Learning%20Paths/Infrastructure%20Management%20on%20Microsoft%20Azure-%20Top%20Skills%20for%20IT%20Professionals.md)
 
 # Infrastructure Management on Microsoft Azure: Top Skills for IT Professionals
 

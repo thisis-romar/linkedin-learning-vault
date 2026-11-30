@@ -52,7 +52,7 @@ course_activity:
 created: '2026-05-03'
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Paths/Cloud%20Computing/Learning%20Paths/Advancing%20Your%20Azure%20Developer%20Skills-%20Exploring%20Complex%20Application%20Development.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Paths/Cloud%20Computing/Learning%20Paths/Advancing%20Your%20Azure%20Developer%20Skills-%20Exploring%20Complex%20Application%20Development.md)
 
 # Advancing Your Azure Developer Skills: Exploring Complex Application Development
 

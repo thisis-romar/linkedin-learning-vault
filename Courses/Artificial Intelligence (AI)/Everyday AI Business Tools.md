@@ -28,7 +28,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Artificial%20Intelligence%20(AI)/Everyday%20AI%20Business%20Tools.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Artificial%20Intelligence%20%28AI%29/Everyday%20AI%20Business%20Tools.md)
 
 ![Everyday AI Business Tools](https://media.licdn.com/dms/image/v2/D4E0DAQGPYQA_TsFDIw/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1731633331929?e=2147483647&amp;v=beta&amp;t=nbUepgdlyqqHygAAHiTeFEGqNr6GFvKtxRUj9NOo5Dg)
 

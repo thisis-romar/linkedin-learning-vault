@@ -23,7 +23,7 @@ course_count: 32
 created: 2026-05-02
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Glossary/Concept/Figma%20(Software).md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Glossary/Concept/Figma%20%28Software%29.md)
 
 # Figma (Software)
 

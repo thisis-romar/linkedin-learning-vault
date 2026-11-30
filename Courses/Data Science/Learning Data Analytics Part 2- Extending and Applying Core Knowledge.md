@@ -37,7 +37,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Data%20Science/Learning%20Data%20Analytics%20Part%202-%20Extending%20and%20Applying%20Core%20Knowledge.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Data%20Science/Learning%20Data%20Analytics%20Part%202-%20Extending%20and%20Applying%20Core%20Knowledge.md)
 
 ![Learning Data Analytics Part 2: Extending and Applying Core Knowledge](https://media.licdn.com/dms/image/v2/C560DAQG7DLi-4UC99w/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1624559649231?e=2147483647&amp;v=beta&amp;t=iTiduheAj2XDUCXDEmmfde1k8QseOoSEr-fCbWNC3_A)
 

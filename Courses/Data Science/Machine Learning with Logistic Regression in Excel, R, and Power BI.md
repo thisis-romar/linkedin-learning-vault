@@ -41,7 +41,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Data%20Science/Machine%20Learning%20with%20Logistic%20Regression%20in%20Excel%2C%20R%2C%20and%20Power%20BI.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Data%20Science/Machine%20Learning%20with%20Logistic%20Regression%20in%20Excel%2C%20R%2C%20and%20Power%20BI.md)
 
 ![Machine Learning with Logistic Regression in Excel, R, and Power BI](https://media.licdn.com/dms/image/v2/C560DAQF32uee6WTXTA/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1635973062525?e=2147483647&amp;v=beta&amp;t=OfQbNnodDZ0te3kzmywU4sQDH-OGQ3UP1HA2_tdenJ4)
 

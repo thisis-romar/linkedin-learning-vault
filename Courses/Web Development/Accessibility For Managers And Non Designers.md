@@ -20,7 +20,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Web%20Development/Accessibility%20For%20Managers%20And%20Non%20Designers.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Web%20Development/Accessibility%20For%20Managers%20And%20Non%20Designers.md)
 
 ![Accessibility For Managers And Non Designers](https://media.licdn.com/dms/image/v2/D560DAQH7iq_SqUMDxg/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1682106959044?e=2147483647&amp;v=beta&amp;t=pTa6KdFvLAGaYsg-ENpMmkT8p35Odajf9r2PLuYce5U)
 

@@ -31,7 +31,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Cloud%20Computing/Google%20Cloud%20Digital%20Leader%20Cert%20Prep%201%20Digital%20Transformation%20With%20Google%20Cloud.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Cloud%20Computing/Google%20Cloud%20Digital%20Leader%20Cert%20Prep%201%20Digital%20Transformation%20With%20Google%20Cloud.md)
 
 ![Google Cloud Digital Leader Cert Prep 1 Digital Transformation With Google Cloud](https://media.licdn.com/dms/image/v2/D560DAQE9Ojs2ByVmQA/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1686261787285?e=2147483647&amp;v=beta&amp;t=AVa2u5c8A4e53p1zU-u95QxMMJK_G1pw1rHl_VDvGtI)
 

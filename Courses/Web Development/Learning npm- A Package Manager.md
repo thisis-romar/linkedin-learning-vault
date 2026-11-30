@@ -39,7 +39,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Web%20Development/Learning%20npm-%20A%20Package%20Manager.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Web%20Development/Learning%20npm-%20A%20Package%20Manager.md)
 
 ![Learning npm: A Package Manager](https://media.licdn.com/dms/image/v2/C4D0DAQFg7WtswO2x6w/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1679938394111?e=2147483647&amp;v=beta&amp;t=LT14fGNBKJt3K2tLYLBOZn33aw1Qko0tB6FO0fgBkfk)
 

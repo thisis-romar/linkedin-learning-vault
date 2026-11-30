@@ -27,7 +27,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Cloud%20Computing/Developing%20Ci%20Cd%20Solutions%20With%20Azure%20Devops.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Cloud%20Computing/Developing%20Ci%20Cd%20Solutions%20With%20Azure%20Devops.md)
 
 ![Developing Ci Cd Solutions With Azure Devops](https://media.licdn.com/dms/image/v2/D560DAQEyONPb0Cg_rg/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1680204655176?e=2147483647&amp;v=beta&amp;t=yD2ESyqmsN6fzBzSMjnZFYcEO4I2lv0q2kRakWJLA7U)
 

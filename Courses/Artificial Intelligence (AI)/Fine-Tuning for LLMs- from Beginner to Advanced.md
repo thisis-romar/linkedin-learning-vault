@@ -38,7 +38,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Artificial%20Intelligence%20(AI)/Fine-Tuning%20for%20LLMs-%20from%20Beginner%20to%20Advanced.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Artificial%20Intelligence%20%28AI%29/Fine-Tuning%20for%20LLMs-%20from%20Beginner%20to%20Advanced.md)
 
 ![Fine-Tuning for LLMs: from Beginner to Advanced](https://media.licdn.com/dms/image/v2/D4E0DAQHGKr_yNWHbng/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1723585408633?e=2147483647&amp;v=beta&amp;t=npy7fBXsjSspwfQUsf1KWHmIdSohNGQO-AH10Dw-zog)
 

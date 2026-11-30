@@ -32,7 +32,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Data%20Science/Rust%20Essential%20Training.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Data%20Science/Rust%20Essential%20Training.md)
 
 ![Rust Essential Training](https://media.licdn.com/dms/image/v2/C4E0DAQECO8VWMKSUmw/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1616531924739?e=2147483647&amp;v=beta&amp;t=IxzZ4UaL-vkduGDogkqwnNjFGAsInXlDtxfB510lWz0)
 

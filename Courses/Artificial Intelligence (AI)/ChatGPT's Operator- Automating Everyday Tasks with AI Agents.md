@@ -23,7 +23,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Artificial%20Intelligence%20(AI)/ChatGPT's%20Operator-%20Automating%20Everyday%20Tasks%20with%20AI%20Agents.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Artificial%20Intelligence%20%28AI%29/ChatGPT%27s%20Operator-%20Automating%20Everyday%20Tasks%20with%20AI%20Agents.md)
 
 ![ChatGPT's Operator: Automating Everyday Tasks with AI Agents](https://media.licdn.com/dms/image/v2/D4D0DAQFflwJQIq13kA/learning-public-crop_675_1200/B4DZTdUgzhHYAc-/0/1738879929842?e=2147483647&amp;v=beta&amp;t=3JRD-ql75yU-22RlAWvdGRQAbob7WM8LxGItXheP0YM)
 

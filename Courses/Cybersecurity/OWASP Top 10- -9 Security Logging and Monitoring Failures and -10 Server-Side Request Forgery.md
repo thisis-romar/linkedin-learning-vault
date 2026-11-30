@@ -31,7 +31,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Cybersecurity/OWASP%20Top%2010-%20-9%20Security%20Logging%20and%20Monitoring%20Failures%20and%20-10%20Server-Side%20Request%20Forgery.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Cybersecurity/OWASP%20Top%2010-%20-9%20Security%20Logging%20and%20Monitoring%20Failures%20and%20-10%20Server-Side%20Request%20Forgery.md)
 
 ![OWASP Top 10: #9 Security Logging and Monitoring Failures and #10 Server-Side Request Forgery](https://media.licdn.com/dms/image/v2/D4E0DAQE0V039sXCgYg/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1698100979131?e=2147483647&amp;v=beta&amp;t=mZX-fsDwfHm2OQMiVLk09StJxCjBBbTkZkLTvqraFUk)
 

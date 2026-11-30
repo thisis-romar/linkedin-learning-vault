@@ -14,7 +14,7 @@ tags:
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Skills/Cloud%20Computing/Amazon%20Web%20Services%20(AWS).md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Skills/Cloud%20Computing/Amazon%20Web%20Services%20%28AWS%29.md)
 
 # Amazon Web Services (AWS)
 

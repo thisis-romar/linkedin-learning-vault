@@ -40,7 +40,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Artificial%20Intelligence%20(AI)/Introduction%20to%20Large%20Language%20Models.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Artificial%20Intelligence%20%28AI%29/Introduction%20to%20Large%20Language%20Models.md)
 
 ![Introduction to Large Language Models](https://media.licdn.com/dms/image/v2/D4D0DAQGize-99tNZlw/learning-public-crop_675_1200/B4DZWV8iVKGkAY-/0/1741977430144?e=2147483647&amp;v=beta&amp;t=ACLwhEwhziBZOyMSYJ448R9MQ7oBeJgYn7BtMLc0j4c)
 

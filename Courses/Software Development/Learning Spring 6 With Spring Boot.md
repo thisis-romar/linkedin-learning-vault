@@ -37,7 +37,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Software%20Development/Learning%20Spring%206%20With%20Spring%20Boot.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Software%20Development/Learning%20Spring%206%20With%20Spring%20Boot.md)
 
 ![Learning Spring 6 With Spring Boot](https://media.licdn.com/dms/image/v2/D560DAQHIALbX3heJRg/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1700601834997?e=2147483647&amp;v=beta&amp;t=64gJyb_H4q1NbA2LIqRsHPV1ourvE4rZDOSszv9EMMY)
 

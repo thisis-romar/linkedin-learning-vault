@@ -45,7 +45,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Data%20Science/Complete%20Guide%20to%20Python%20for%20Data%20Engineering-%20From%20Beginner%20to%20Advanced.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Data%20Science/Complete%20Guide%20to%20Python%20for%20Data%20Engineering-%20From%20Beginner%20to%20Advanced.md)
 
 ![Complete Guide to Python for Data Engineering: From Beginner to Advanced](https://media.licdn.com/dms/image/v2/D560DAQG4XG_e0J0VZg/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1722276483754?e=2147483647&amp;v=beta&amp;t=eSZDY7JKslVQ7ejDUjE5aFi5hqXXu78rPqCgIDWIoko)
 

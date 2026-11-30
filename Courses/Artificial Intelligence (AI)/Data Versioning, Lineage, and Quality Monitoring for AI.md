@@ -38,7 +38,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Artificial%20Intelligence%20(AI)/Data%20Versioning%2C%20Lineage%2C%20and%20Quality%20Monitoring%20for%20AI.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Artificial%20Intelligence%20%28AI%29/Data%20Versioning%2C%20Lineage%2C%20and%20Quality%20Monitoring%20for%20AI.md)
 
 ![Data Versioning, Lineage, and Quality Monitoring for AI](https://media.licdn.com/dms/image/v2/D4D0DAQHQ8Npt7hsEeA/learning-public-crop_675_1200/B4DZYhuOqeHwAY-/0/1744322489723?e=2147483647&amp;v=beta&amp;t=PJebZah1_PymfmREvJuxv849tcVVIlDpayVnB-l-udk)
 

@@ -66,7 +66,7 @@ course_activity:
 created: '2026-05-03'
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Paths/Data%20Science/Learning%20Paths/The%20Top%2010%20Most%20Popular%20Courses%20among%20Engineering%20Professionals.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Paths/Data%20Science/Learning%20Paths/The%20Top%2010%20Most%20Popular%20Courses%20among%20Engineering%20Professionals.md)
 
 # The Top 10 Most Popular Courses among Engineering Professionals
 

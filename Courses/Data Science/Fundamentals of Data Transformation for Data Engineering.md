@@ -35,7 +35,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Data%20Science/Fundamentals%20of%20Data%20Transformation%20for%20Data%20Engineering.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Data%20Science/Fundamentals%20of%20Data%20Transformation%20for%20Data%20Engineering.md)
 
 ![Fundamentals of Data Transformation for Data Engineering](https://media.licdn.com/dms/image/v2/D560DAQGHrL3djyQWzA/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1718396996140?e=2147483647&amp;v=beta&amp;t=Q5THMwNIRY5I0DIxHzXG6T6rSoqVzn8BpCQkvy_ehHM)
 

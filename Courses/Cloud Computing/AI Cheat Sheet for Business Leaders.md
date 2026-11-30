@@ -32,7 +32,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Cloud%20Computing/AI%20Cheat%20Sheet%20for%20Business%20Leaders.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Cloud%20Computing/AI%20Cheat%20Sheet%20for%20Business%20Leaders.md)
 
 ![AI Cheat Sheet for Business Leaders](https://media.licdn.com/dms/image/v2/D4E0DAQEHsYtpVILu1w/learning-public-crop_675_1200/B4EZXyMEIQHUAc-/0/1743525004079?e=2147483647&amp;v=beta&amp;t=C_vjyiEDajdUefJ5iC_mKtGN3yf1m1R9qSTSs43VhJc)
 

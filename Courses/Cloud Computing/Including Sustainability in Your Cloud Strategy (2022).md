@@ -37,7 +37,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Cloud%20Computing/Including%20Sustainability%20in%20Your%20Cloud%20Strategy%20(2022).md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Cloud%20Computing/Including%20Sustainability%20in%20Your%20Cloud%20Strategy%20%282022%29.md)
 
 ![Including Sustainability in Your Cloud Strategy (2022)](https://media.licdn.com/dms/image/v2/C4E0DAQGwt7j7bSD2xQ/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1664811377633?e=2147483647&amp;v=beta&amp;t=zsxq_9_HXS-FTennvRd8Dl-8VntnWDT6Lo1Aq7umoHo)
 

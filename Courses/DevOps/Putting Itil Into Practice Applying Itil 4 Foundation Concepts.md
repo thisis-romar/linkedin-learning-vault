@@ -28,7 +28,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/DevOps/Putting%20Itil%20Into%20Practice%20Applying%20Itil%204%20Foundation%20Concepts.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/DevOps/Putting%20Itil%20Into%20Practice%20Applying%20Itil%204%20Foundation%20Concepts.md)
 
 ![Putting Itil Into Practice Applying Itil 4 Foundation Concepts](https://media.licdn.com/dms/image/v2/C4E0DAQE9PNZRpDp7Qw/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1571676617507?e=2147483647&amp;v=beta&amp;t=yHfj1a9jwsD5C52A_XL6IosXcsOVpb2Gzj_StH2Suaw)
 

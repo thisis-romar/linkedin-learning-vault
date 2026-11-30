@@ -24,7 +24,7 @@ course_count: 1048
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Glossary/Concept/Representational%20State%20Transfer%20(REST).md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Glossary/Concept/Representational%20State%20Transfer%20%28REST%29.md)
 
 # Representational State Transfer (REST)
 

@@ -19,7 +19,7 @@ course_count: 6
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Glossary/Concept/Geographic%20Information%20Systems%20(GIS).md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Glossary/Concept/Geographic%20Information%20Systems%20%28GIS%29.md)
 
 # Geographic Information Systems (GIS)
 

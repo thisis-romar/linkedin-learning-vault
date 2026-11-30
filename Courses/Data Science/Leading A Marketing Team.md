@@ -29,7 +29,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Data%20Science/Leading%20A%20Marketing%20Team.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Data%20Science/Leading%20A%20Marketing%20Team.md)
 
 ![Leading A Marketing Team](https://media.licdn.com/dms/image/v2/C4E0DAQHFvbiMkPRnpA/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1619542882228?e=2147483647&amp;v=beta&amp;t=lEI1ZCvMA7ZlsIk6pO3dgIqv1pIrn34ZyyqEOxxMlqA)
 

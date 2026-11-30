@@ -33,7 +33,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Artificial%20Intelligence%20(AI)/Getting%20Started%20with%20Autonomous%20Agents%20in%20Copilot%20Studio%20(No%20Code%20Required).md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Artificial%20Intelligence%20%28AI%29/Getting%20Started%20with%20Autonomous%20Agents%20in%20Copilot%20Studio%20%28No%20Code%20Required%29.md)
 
 ![Getting Started with Autonomous Agents in Copilot Studio (No Code Required)](https://media.licdn.com/dms/image/v2/D4D0DAQH7dWmsv4dI0A/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1734134504304?e=2147483647&amp;v=beta&amp;t=pybSTKPq_JtL1JL9s2Wol5V3vq_8B6E4YkQVmMO7Bec)
 

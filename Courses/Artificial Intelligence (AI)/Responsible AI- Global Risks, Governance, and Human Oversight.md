@@ -36,7 +36,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Artificial%20Intelligence%20(AI)/Responsible%20AI-%20Global%20Risks%2C%20Governance%2C%20and%20Human%20Oversight.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Artificial%20Intelligence%20%28AI%29/Responsible%20AI-%20Global%20Risks%2C%20Governance%2C%20and%20Human%20Oversight.md)
 
 ![Responsible AI: Global Risks, Governance, and Human Oversight](https://media.licdn.com/dms/image/v2/D560DAQGGSQMsQIqtMg/learning-public-crop_675_1200/B56ZzpO54vKYAY-/0/1773439524748?e=2147483647&amp;v=beta&amp;t=LsN-eLVmmk3F8BOS4B4qyoTLUUoNajz8Nw_wkd54jwM)
 

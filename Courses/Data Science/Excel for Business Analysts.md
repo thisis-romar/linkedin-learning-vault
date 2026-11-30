@@ -33,7 +33,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Data%20Science/Excel%20for%20Business%20Analysts.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Data%20Science/Excel%20for%20Business%20Analysts.md)
 
 ![Excel for Business Analysts](https://media.licdn.com/dms/image/v2/C4E0DAQHZOkVpSqMovQ/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1609779989950?e=2147483647&amp;v=beta&amp;t=_VBvIy-A3J7JjBCHMA1IZn75fDNGSsRTHQ18rt2Hx_s)
 

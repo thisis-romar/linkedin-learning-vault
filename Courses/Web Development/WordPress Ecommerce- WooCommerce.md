@@ -31,7 +31,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Web%20Development/WordPress%20Ecommerce-%20WooCommerce.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Web%20Development/WordPress%20Ecommerce-%20WooCommerce.md)
 
 ![WordPress Ecommerce: WooCommerce](https://media.licdn.com/dms/image/v2/C4E0DAQGpFxmduNAEPw/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1568064318109?e=2147483647&amp;v=beta&amp;t=uOt8Qd8E_iq92BHTFlEe8L_tKEY6Ckv-WrX0HFWZxOA)
 

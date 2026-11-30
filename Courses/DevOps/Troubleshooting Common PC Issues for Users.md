@@ -26,7 +26,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/DevOps/Troubleshooting%20Common%20PC%20Issues%20for%20Users.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/DevOps/Troubleshooting%20Common%20PC%20Issues%20for%20Users.md)
 
 ![Troubleshooting Common PC Issues for Users](https://media.licdn.com/dms/image/v2/C560DAQFJK35QAWgmsA/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1622144518472?e=2147483647&amp;v=beta&amp;t=cqvyHrYKjK1yOVFdeGRxAt9GArsGvfXdKhsDyZ_Bm1Q)
 

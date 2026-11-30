@@ -29,7 +29,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Web%20Development/Building%20a%20Personal%20Portfolio%20with%20Django.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Web%20Development/Building%20a%20Personal%20Portfolio%20with%20Django.md)
 
 ![Building a Personal Portfolio with Django](https://media.licdn.com/dms/image/v2/C4E0DAQEg0eaCiUdF5g/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1568666236290?e=2147483647&amp;v=beta&amp;t=UoK7lhKPAjG1cMJPBuwNnOS92D6RdhMwzYJiVceO1JQ)
 

@@ -35,7 +35,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Cloud%20Computing/A%20Beginner's%20Guide%20to%20Public%20Cloud%20Options.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Cloud%20Computing/A%20Beginner%27s%20Guide%20to%20Public%20Cloud%20Options.md)
 
 ![A Beginner's Guide to Public Cloud Options](https://media.licdn.com/dms/image/v2/D560DAQE1N56XuZkLkA/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1721255730975?e=2147483647&amp;v=beta&amp;t=QRCokT69Tq0VCl-zB8khFP-WYY0LPLRNdDP9R7H-MUM)
 

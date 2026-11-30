@@ -24,7 +24,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Artificial%20Intelligence%20(AI)/Harnessing%20AI%20for%20Effective%20Interviewing.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Artificial%20Intelligence%20%28AI%29/Harnessing%20AI%20for%20Effective%20Interviewing.md)
 
 ![Harnessing AI for Effective Interviewing](https://media.licdn.com/dms/image/v2/D560DAQE6sEr1erqAUg/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1728077566647?e=2147483647&amp;v=beta&amp;t=UACRqTF8OL8M0a0LesaX-ikHOkGlNlM3-rftncrhJjY)
 

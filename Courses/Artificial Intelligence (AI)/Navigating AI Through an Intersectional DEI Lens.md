@@ -37,7 +37,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Artificial%20Intelligence%20(AI)/Navigating%20AI%20Through%20an%20Intersectional%20DEI%20Lens.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Artificial%20Intelligence%20%28AI%29/Navigating%20AI%20Through%20an%20Intersectional%20DEI%20Lens.md)
 
 ![Navigating AI Through an Intersectional DEI Lens](https://media.licdn.com/dms/image/v2/D4E0DAQFnc-4UNdKncA/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1708651317451?e=2147483647&amp;v=beta&amp;t=eO0zmvrlxrxHuHKy3Amc8bZQtrr1M75RasryZnmwmRI)
 

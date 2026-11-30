@@ -36,7 +36,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Artificial%20Intelligence%20(AI)/Agentic%20AI%20Fundamentals-%20Architectures%2C%20Frameworks%2C%20and%20Applications.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Artificial%20Intelligence%20%28AI%29/Agentic%20AI%20Fundamentals-%20Architectures%2C%20Frameworks%2C%20and%20Applications.md)
 
 ![Agentic AI Fundamentals: Architectures, Frameworks, and Applications](https://media.licdn.com/dms/image/v2/D4E0DAQFeob8hnSjKMQ/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1727131962285?e=2147483647&amp;v=beta&amp;t=wi1Org_76UJ4ULeSdDTWVq95tDEDiPIS0kq3DRqD6O4)
 

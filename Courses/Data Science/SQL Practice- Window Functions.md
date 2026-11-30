@@ -33,7 +33,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Data%20Science/SQL%20Practice-%20Window%20Functions.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Data%20Science/SQL%20Practice-%20Window%20Functions.md)
 
 ![SQL Practice: Window Functions](https://media.licdn.com/dms/image/v2/D560DAQHD2DqQXzb5HQ/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1692901619138?e=2147483647&amp;v=beta&amp;t=V3kzKoN0L9o8eXAtpwF8Kc24vu36UdIu3pU9IdExX9A)
 

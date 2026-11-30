@@ -31,7 +31,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Mobile%20Development/iOS%2017%20Development%20Essential%20Training.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Mobile%20Development/iOS%2017%20Development%20Essential%20Training.md)
 
 ![iOS 17 Development Essential Training](https://media.licdn.com/dms/image/v2/D4E0DAQHmBm_DtpzIWA/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1705098781570?e=2147483647&amp;v=beta&amp;t=0SkoGQ46l_iKfN582TlDwbSYVXnaZ1mFig1uVR1A-9Y)
 

@@ -33,7 +33,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Artificial%20Intelligence%20(AI)/Welcome%20To%20The%20Building%20Ai%20Products%20Security%20Essentials%20Professional%20Certificate.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Artificial%20Intelligence%20%28AI%29/Welcome%20To%20The%20Building%20Ai%20Products%20Security%20Essentials%20Professional%20Certificate.md)
 
 ![Welcome To The Building Ai Products Security Essentials Professional Certificate](https://media.licdn.com/dms/image/v2/D4E0DAQGgAZ7thKphhA/learning-public-crop_675_1200/B4EZWWZlO_GgAY-/0/1741985044109?e=2147483647&amp;v=beta&amp;t=J54Tun_JrKlRAkicU_KS2P-M1THdEBAWZbTlErbwNUY)
 

@@ -27,7 +27,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Web%20Development/Wordpress%20Ecommerce.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Web%20Development/Wordpress%20Ecommerce.md)
 
 ![Wordpress Ecommerce](https://media.licdn.com/dms/image/v2/C4E0DAQHvTQMinejtvA/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1567117836614?e=2147483647&amp;v=beta&amp;t=dOE_DK1oKuNMeK4dpO-YZLYjERfwdrnDHO5G0kHMhgg)
 

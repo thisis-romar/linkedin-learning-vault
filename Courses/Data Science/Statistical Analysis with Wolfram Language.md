@@ -27,7 +27,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Data%20Science/Statistical%20Analysis%20with%20Wolfram%20Language.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Data%20Science/Statistical%20Analysis%20with%20Wolfram%20Language.md)
 
 ![Statistical Analysis with Wolfram Language](https://media.licdn.com/dms/image/v2/D560DAQFHu9hsHaSRRA/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1703195493894?e=2147483647&amp;v=beta&amp;t=yi4rIDEj2FNEADffmEPER1WjsggE1gxEpWNYziqpqvE)
 

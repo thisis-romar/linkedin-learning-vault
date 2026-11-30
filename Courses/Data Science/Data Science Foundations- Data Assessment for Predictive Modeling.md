@@ -45,7 +45,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Data%20Science/Data%20Science%20Foundations-%20Data%20Assessment%20for%20Predictive%20Modeling.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Data%20Science/Data%20Science%20Foundations-%20Data%20Assessment%20for%20Predictive%20Modeling.md)
 
 ![Data Science Foundations: Data Assessment for Predictive Modeling](https://media.licdn.com/dms/image/v2/C4E0DAQFx4WaFvwWKLw/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1599578679605?e=2147483647&amp;v=beta&amp;t=yMdG8xDSxMB15lD6aLA0RoBiy52XL1Y1evSnXP1-dRk)
 

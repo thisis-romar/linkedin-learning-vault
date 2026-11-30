@@ -39,7 +39,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Data%20Science/Building%20an%20Ethereum%20Blockchain%20App-%2010%20Deployment%20and%20Maintenance.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Data%20Science/Building%20an%20Ethereum%20Blockchain%20App-%2010%20Deployment%20and%20Maintenance.md)
 
 ![Building an Ethereum Blockchain App: 10 Deployment and Maintenance](https://media.licdn.com/dms/image/v2/C4D0DAQEMwtGaVZxdqA/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1629737440397?e=2147483647&amp;v=beta&amp;t=rUYNhmFk8KHsqj2J19NKyED83hcXoRsNwAxzRVzBVuo)
 

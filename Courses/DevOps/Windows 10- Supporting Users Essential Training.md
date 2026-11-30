@@ -26,7 +26,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/DevOps/Windows%2010-%20Supporting%20Users%20Essential%20Training.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/DevOps/Windows%2010-%20Supporting%20Users%20Essential%20Training.md)
 
 ![Windows 10: Supporting Users Essential Training](https://media.licdn.com/dms/image/v2/C560DAQGy3xRSp_ts1Q/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1632503520899?e=2147483647&amp;v=beta&amp;t=004SPpdS_RNFR8qKGkNG2B3fCRwXNVn7qhTYWExpwoo)
 

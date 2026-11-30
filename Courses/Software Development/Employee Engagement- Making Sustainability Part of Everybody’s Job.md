@@ -33,7 +33,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Software%20Development/Employee%20Engagement-%20Making%20Sustainability%20Part%20of%20Everybody%E2%80%99s%20Job.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Software%20Development/Employee%20Engagement-%20Making%20Sustainability%20Part%20of%20Everybody%E2%80%99s%20Job.md)
 
 ![Employee Engagement: Making Sustainability Part of Everybody’s Job](https://media.licdn.com/dms/image/v2/D4D0DAQHXX0_TnTIpsw/learning-public-crop_675_1200/B4DZZkcdRXG4Ac-/0/1745441904103?e=2147483647&amp;v=beta&amp;t=Q6gWs8HHYlC5LZSe2-JcUO0Wbhl27iezfnAhReQRS00)
 

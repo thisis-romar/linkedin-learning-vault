@@ -34,7 +34,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/DevOps/AWS%20Essential%20Training%20for%20Architects.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/DevOps/AWS%20Essential%20Training%20for%20Architects.md)
 
 ![AWS Essential Training for Architects](https://media.licdn.com/dms/image/v2/D560DAQEw5TdMKD-QKg/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1712262281510?e=2147483647&amp;v=beta&amp;t=1XXdSjlEWR4b1IiGcayuPEMqk61A_jTm1eW7kQvjg5g)
 

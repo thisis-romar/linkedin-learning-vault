@@ -33,7 +33,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Web%20Development/Building%20Angular%20and%20ASP.NET%20Core%20Applications.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Web%20Development/Building%20Angular%20and%20ASP.NET%20Core%20Applications.md)
 
 ![Building Angular and ASP.NET Core Applications](https://media.licdn.com/dms/image/v2/C4E0DAQHLAL3kLeQiyw/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1574791870697?e=2147483647&amp;v=beta&amp;t=-Gi80_DsezuAgvv88arZ9AWpsvOdzJryFJ_nlG1iVEQ)
 

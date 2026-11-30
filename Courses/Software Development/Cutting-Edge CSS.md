@@ -34,7 +34,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Software%20Development/Cutting-Edge%20CSS.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Software%20Development/Cutting-Edge%20CSS.md)
 
 ![Cutting-Edge CSS](https://media.licdn.com/dms/image/v2/C4E0DAQFYWtT8RGNRSA/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1639417840343?e=2147483647&amp;v=beta&amp;t=Y-op1Zcu2Pu-xY3WKsdipwiBGQLFRMEdQzlgQZzC87I)
 

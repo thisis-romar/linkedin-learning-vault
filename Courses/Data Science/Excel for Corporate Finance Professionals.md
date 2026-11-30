@@ -24,7 +24,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Data%20Science/Excel%20for%20Corporate%20Finance%20Professionals.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Data%20Science/Excel%20for%20Corporate%20Finance%20Professionals.md)
 
 ![Excel for Corporate Finance Professionals](https://media.licdn.com/dms/image/v2/D560DAQFB89D-Ted8qw/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1696279318625?e=2147483647&amp;v=beta&amp;t=TdNJTXhjPvASHBIOxgjauQYjcbHKpcmTXsVkJFTOzmU)
 

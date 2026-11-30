@@ -36,7 +36,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/DevOps/Complete%20Guide%20to%20Parallel%20and%20Concurrent%20Programming%20with%20C%2B%2B.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/DevOps/Complete%20Guide%20to%20Parallel%20and%20Concurrent%20Programming%20with%20C%2B%2B.md)
 
 ![Complete Guide to Parallel and Concurrent Programming with C++](https://media.licdn.com/dms/image/v2/D4D0DAQEnCWmh3NCa-g/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1736554366422?e=2147483647&amp;v=beta&amp;t=xJ9SrMbcj1y53RO3qsBAn07oMF3RpKhjs9n8I3BjH7c)
 

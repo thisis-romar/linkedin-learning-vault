@@ -39,7 +39,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Artificial%20Intelligence%20(AI)/Training%20Neural%20Networks%20in%20Python.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Artificial%20Intelligence%20%28AI%29/Training%20Neural%20Networks%20in%20Python.md)
 
 ![Training Neural Networks in Python](https://media.licdn.com/dms/image/v2/C560DAQHV4j3fIM3c8Q/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1667864483162?e=2147483647&amp;v=beta&amp;t=oqVOtld0_v33uk2RKr6tq51vsio0xD8Bcvrwp7TUW8Y)
 

@@ -33,7 +33,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Web%20Development/React-%20Building%20Styles%20with%20CSS%20Modules.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Web%20Development/React-%20Building%20Styles%20with%20CSS%20Modules.md)
 
 ![React: Building Styles with CSS Modules](https://media.licdn.com/dms/image/v2/C4E0DAQHt6E-zUzRRcA/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1633369796940?e=2147483647&amp;v=beta&amp;t=jV1RKFz3tBJRYWTJ6K7FEf6CWTzk322ZFVViK2rYxmc)
 

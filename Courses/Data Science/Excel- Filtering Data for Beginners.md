@@ -31,7 +31,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Data%20Science/Excel-%20Filtering%20Data%20for%20Beginners.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Data%20Science/Excel-%20Filtering%20Data%20for%20Beginners.md)
 
 ![Excel: Filtering Data for Beginners](https://media.licdn.com/dms/image/v2/D4D0DAQFWHZ3ODbVEmA/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1734651854910?e=2147483647&amp;v=beta&amp;t=0YKPG0jGOYc9rPCvun6tghNXteIIMOk8QTmImpp9j6I)
 

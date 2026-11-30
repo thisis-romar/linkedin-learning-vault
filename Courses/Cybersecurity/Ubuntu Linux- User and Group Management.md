@@ -36,7 +36,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Cybersecurity/Ubuntu%20Linux-%20User%20and%20Group%20Management.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Cybersecurity/Ubuntu%20Linux-%20User%20and%20Group%20Management.md)
 
 ![Ubuntu Linux: User and Group Management](https://media.licdn.com/dms/image/v2/C4E0DAQHWtw6_GGyO_Q/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1568669524687?e=2147483647&amp;v=beta&amp;t=3hDsELRr-8QbZ0aMN2K9AEyJ7vm_7n6VXu6_aiEBc0I)
 

@@ -27,7 +27,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/IT%20Help%20Desk/Learning%20Pc%20Maintenance%20And%20Performance.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/IT%20Help%20Desk/Learning%20Pc%20Maintenance%20And%20Performance.md)
 
 ![Learning Pc Maintenance And Performance](https://media.licdn.com/dms/image/v2/D560DAQG78ioRCWY3-A/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1719601864327?e=2147483647&amp;v=beta&amp;t=HnMaVuqtiv05HKXOpUMMg_hCvjy-elfQgntstP5rqA8)
 

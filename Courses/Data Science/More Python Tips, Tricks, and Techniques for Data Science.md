@@ -34,7 +34,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Data%20Science/More%20Python%20Tips%2C%20Tricks%2C%20and%20Techniques%20for%20Data%20Science.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Data%20Science/More%20Python%20Tips%2C%20Tricks%2C%20and%20Techniques%20for%20Data%20Science.md)
 
 ![More Python Tips, Tricks, and Techniques for Data Science](https://media.licdn.com/dms/image/v2/D560DAQE3cDnAJ16QlQ/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1726086903104?e=2147483647&amp;v=beta&amp;t=0-KWDw7fjT57ZIVgGCqV9Hk66YUrFWar4Ca-s_Qhf_k)
 

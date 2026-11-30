@@ -40,7 +40,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Artificial%20Intelligence%20(AI)/Machine%20Learning%20Foundations-%20Calculus.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Artificial%20Intelligence%20%28AI%29/Machine%20Learning%20Foundations-%20Calculus.md)
 
 ![Machine Learning Foundations: Calculus](https://media.licdn.com/dms/image/v2/C4E0DAQFYJniN5M1Ueg/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1677878851185?e=2147483647&amp;v=beta&amp;t=DPmoUYrLrNeGw8tD3mCqcm5wOrScZewhUpnAiO72B5A)
 

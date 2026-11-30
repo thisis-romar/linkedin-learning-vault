@@ -39,7 +39,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Data%20Science/Building%20an%20Ethereum%20Blockchain%20App-%205%20Your%20Ethereum%20Wallet.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Data%20Science/Building%20an%20Ethereum%20Blockchain%20App-%205%20Your%20Ethereum%20Wallet.md)
 
 ![Building an Ethereum Blockchain App: 5 Your Ethereum Wallet](https://media.licdn.com/dms/image/v2/C560DAQGBvDFwZAIuUw/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1628525289625?e=2147483647&amp;v=beta&amp;t=tGJ9L6KDmUkL2Fayo3NommePGI325C9QvppV_YAfOVA)
 

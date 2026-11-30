@@ -32,7 +32,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Data%20Science/Coding%20Exercises-%20Scala.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Data%20Science/Coding%20Exercises-%20Scala.md)
 
 ![Coding Exercises: Scala](https://media.licdn.com/dms/image/v2/C4D0DAQEq70puHe1nJg/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1661792803936?e=2147483647&amp;v=beta&amp;t=VU227eoLtuNCFDaebiBEQ5PN0UwSQX0P4dJt_MbMQmM)
 

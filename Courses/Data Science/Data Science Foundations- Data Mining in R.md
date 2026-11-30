@@ -35,7 +35,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Data%20Science/Data%20Science%20Foundations-%20Data%20Mining%20in%20R.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Data%20Science/Data%20Science%20Foundations-%20Data%20Mining%20in%20R.md)
 
 ![Data Science Foundations: Data Mining in R](https://media.licdn.com/dms/image/v2/C4E0DAQHjJxJhmYJGMA/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1612992297885?e=2147483647&amp;v=beta&amp;t=ayYTfsmYeq9wAnRjyfpi3yoH3isr6sq6pERT_Salfmg)
 

@@ -42,7 +42,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Software%20Development/Programming%20Foundations-%20Algorithms.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Software%20Development/Programming%20Foundations-%20Algorithms.md)
 
 ![Programming Foundations: Algorithms](https://media.licdn.com/dms/image/v2/D560DAQHrmMscOqmJOw/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1704914636714?e=2147483647&amp;v=beta&amp;t=u221U4Srj9b85W3JgUWJarMYQ_8fpP6l0uvuIPYOH08)
 

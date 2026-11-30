@@ -34,7 +34,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Cybersecurity/Privacy%20in%20the%20New%20World%20of%20Work.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Cybersecurity/Privacy%20in%20the%20New%20World%20of%20Work.md)
 
 ![Privacy in the New World of Work](https://media.licdn.com/dms/image/v2/C4E0DAQE4WnKanzjiBQ/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1593548371327?e=2147483647&amp;v=beta&amp;t=KCO5_GRzgcXTOJdYtnhpa45B558wz3UxCHM70MaY878)
 

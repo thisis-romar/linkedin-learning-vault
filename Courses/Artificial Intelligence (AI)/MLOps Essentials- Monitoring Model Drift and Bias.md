@@ -37,7 +37,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Artificial%20Intelligence%20(AI)/MLOps%20Essentials-%20Monitoring%20Model%20Drift%20and%20Bias.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Artificial%20Intelligence%20%28AI%29/MLOps%20Essentials-%20Monitoring%20Model%20Drift%20and%20Bias.md)
 
 ![MLOps Essentials: Monitoring Model Drift and Bias](https://media.licdn.com/dms/image/v2/D560DAQGeeHwGfnMVDw/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1696443937130?e=2147483647&amp;v=beta&amp;t=mGC8mXrlm7hNClnvS9urtHlv1dkv7UdDwUYkqYuvBFo)
 

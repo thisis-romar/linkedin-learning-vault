@@ -32,7 +32,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Software%20Development/Advanced%20Python-%20Classes%20and%20Functions.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Software%20Development/Advanced%20Python-%20Classes%20and%20Functions.md)
 
 ![Advanced Python: Classes and Functions](https://media.licdn.com/dms/image/v2/D4E0DAQEpM0FMFQ7drw/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1731707897651?e=2147483647&amp;v=beta&amp;t=oSAkOkzdaGrEGI-T9AjPq8IChhfH9_SRA2D0m084va0)
 

@@ -38,7 +38,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Software%20Development/Advanced%20Python-%20Working%20with%20Databases.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Software%20Development/Advanced%20Python-%20Working%20with%20Databases.md)
 
 ![Advanced Python: Working with Databases](https://media.licdn.com/dms/image/v2/D560DAQGxhz_OMvM_mQ/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1683668063867?e=2147483647&amp;v=beta&amp;t=HKWHjSXUO99KgnvNd2yEm5Ys3sbkYjuRVDgY8BXxEWk)
 

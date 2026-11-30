@@ -33,7 +33,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/DevOps/Software%20Design-%20From%20Requirements%20to%20Release.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/DevOps/Software%20Design-%20From%20Requirements%20to%20Release.md)
 
 ![Software Design: From Requirements to Release](https://media.licdn.com/dms/image/v2/C4E0DAQEv-kwYOt-yCQ/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1588091598778?e=2147483647&amp;v=beta&amp;t=bqyw1b48o_PeTvl5aoFowx2362vr0oNguoUtSmTWM6E)
 

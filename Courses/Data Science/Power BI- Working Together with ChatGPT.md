@@ -40,7 +40,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Data%20Science/Power%20BI-%20Working%20Together%20with%20ChatGPT.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Data%20Science/Power%20BI-%20Working%20Together%20with%20ChatGPT.md)
 
 ![Power BI: Working Together with ChatGPT](https://media.licdn.com/dms/image/v2/D560DAQHnubpIAJTZew/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1702591567718?e=2147483647&amp;v=beta&amp;t=EqNB5UpBY8hhritN8v5NcOzRLcCSoS-XFWdIcKaR3Jk)
 

@@ -34,7 +34,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Artificial%20Intelligence%20(AI)/The%20State%20of%20AI%20and%20Copyright.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Artificial%20Intelligence%20%28AI%29/The%20State%20of%20AI%20and%20Copyright.md)
 
 ![The State of AI and Copyright](https://media.licdn.com/dms/image/v2/D560DAQHq35uvDTUZhg/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1696368851549?e=2147483647&amp;v=beta&amp;t=kRcwlPauekAijMh0feyiOayJXtEod_y1C7HVzmwdIBw)
 

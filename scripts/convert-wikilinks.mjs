@@ -11,6 +11,18 @@ import { readdir, readFile, writeFile } from 'node:fs/promises';
 import { join, relative, dirname, extname } from 'node:path';
 
 const ROOT = process.argv[2] || '.';
+const OBSIDIAN_BASE = 'https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse';
+const SOURCE_LINK = /^(> <!-- lle:github-source --> )[^\r\n]*$/gm;
+
+function rewireSourceLink(content, file) {
+  const encoded = relative(ROOT, file).split(/[\\/]/).map(segment =>
+    encodeURIComponent(segment).replace(/[!'()*]/g, char =>
+      '%' + char.charCodeAt(0).toString(16).toUpperCase()),
+  ).join('/');
+  return content.replace(SOURCE_LINK, (_, prefix) =>
+    `${prefix}[View this note for Obsidian](${OBSIDIAN_BASE}/${encoded})`,
+  );
+}
 
 // ── Build note index: title → relative path from ROOT ───────────────
 /** @type {Map<string, string>} lowercase title → path relative to ROOT */
@@ -51,7 +63,7 @@ async function convert(dir) {
       const content = await readFile(full, 'utf-8');
       const fileDir = dirname(full);
 
-      const converted = content.replace(WIKILINK_RE, (match, target, display) => {
+      const converted = rewireSourceLink(content, full).replace(WIKILINK_RE, (match, target, display) => {
         const key = target.toLowerCase();
         const targetPath = noteIndex.get(key);
         if (!targetPath) return match; // leave unresolved links as-is
@@ -76,33 +88,28 @@ async function convert(dir) {
 await convert(ROOT);
 console.log(`Converted ${linksConverted} links across ${filesProcessed} files`);
 
-// ── README context-swap for github-browse ───────────────────────────
-// This script always runs in the github-browse generation pipeline
-// (see .github/workflows/convert-links.yml). Rewrite the "How to Access"
-// section to reflect that the reader is already on the github-browse branch.
+// The hook documentation is outside the wikilink scan but has the same note link.
+const hooksReadme = join(ROOT, '.githooks', 'README.md');
+try {
+  const original = await readFile(hooksReadme, 'utf-8');
+  const updated = rewireSourceLink(original, hooksReadme);
+  if (updated !== original) await writeFile(hooksReadme, updated);
+} catch (err) {
+  if (err.code !== 'ENOENT') throw err;
+}
+
 const readmePath = join(ROOT, 'README.md');
 try {
   const original = await readFile(readmePath, 'utf-8');
-  const githubBrowseBlock =
-    '> **You are viewing the GitHub-browseable mirror of the LinkedIn Learning Vault.**\n' +
-    '> All `[[wikilinks]]` have been auto-converted to relative `.md` links so you can\n' +
-    '> navigate directly in the GitHub web UI.\n' +
-    '>\n' +
+  const browseBanner =
+    '> **You are viewing the GitHub browsing version of the LinkedIn Learning Vault.**\n' +
     '> Start at [000 Map of Content.md](000%20Map%20of%20Content.md).\n' +
-    '>\n' +
-    '> For the full Obsidian experience (graph view, backlinks, tag colors, live wikilinks),\n' +
-    '> switch to the **[main](../../tree/main)** branch and clone locally.\n';
-
-  const rewritten = original.replace(
-    /> \*\*You are on `main`[\s\S]*?(?=## How to Access)/,
-    githubBrowseBlock + '\n',
+    '> Clone [obsidian-browse](../../tree/obsidian-browse) for the full Obsidian experience.\n\n';
+  const updated = original.replace(
+    /^> \*\*(?:You are on `obsidian-browse`|You are on `main`|You are viewing the GitHub-browseable mirror)[\s\S]*?(?=^## How to Access)/m,
+    browseBanner,
   );
-  if (rewritten !== original) {
-    await writeFile(readmePath, rewritten);
-    console.log('Rewrote README.md for github-browse context');
-  } else {
-    console.warn('README context-swap: pattern not found — README.md left unchanged');
-  }
+  if (updated !== original) await writeFile(readmePath, updated);
 } catch (err) {
-  console.error('README context-swap failed:', err.message);
+  if (err.code !== 'ENOENT') throw err;
 }

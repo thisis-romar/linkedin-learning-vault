@@ -44,7 +44,7 @@ course_activity:
 created: '2026-05-03'
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Paths/Data%20Science/Learning%20Paths/Database%20Foundations-%20From%20Concepts%20to%20Applications.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Paths/Data%20Science/Learning%20Paths/Database%20Foundations-%20From%20Concepts%20to%20Applications.md)
 
 # Database Foundations: From Concepts to Applications
 

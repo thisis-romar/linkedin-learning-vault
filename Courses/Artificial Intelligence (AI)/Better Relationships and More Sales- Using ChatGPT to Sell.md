@@ -37,7 +37,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Artificial%20Intelligence%20(AI)/Better%20Relationships%20and%20More%20Sales-%20Using%20ChatGPT%20to%20Sell.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Artificial%20Intelligence%20%28AI%29/Better%20Relationships%20and%20More%20Sales-%20Using%20ChatGPT%20to%20Sell.md)
 
 ![Better Relationships and More Sales: Using ChatGPT to Sell](https://media.licdn.com/dms/image/v2/D560DAQGk_mVunucFHA/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1712352202431?e=2147483647&amp;v=beta&amp;t=O2HOiFLjuRzmWemMWNWP0NRwJz9K62Dc_Uv6Cj5w73E)
 

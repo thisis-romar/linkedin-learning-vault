@@ -31,7 +31,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/DevOps/Learning%20Jira%20Cloud%20Edition.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/DevOps/Learning%20Jira%20Cloud%20Edition.md)
 
 ![Learning Jira Cloud Edition](https://media.licdn.com/dms/image/v2/D4D0DAQE5YQJIs9wiyg/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1702339479063?e=2147483647&amp;v=beta&amp;t=K-QDOgmH0MwjJhr3kfLnMXRrX3xcyCm08yMUM2Y5mps)
 

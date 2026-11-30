@@ -35,7 +35,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Data%20Science/Stakeholder%20Management%20for%20Leaders%20and%20Managers.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Data%20Science/Stakeholder%20Management%20for%20Leaders%20and%20Managers.md)
 
 ![Stakeholder Management for Leaders and Managers](https://media.licdn.com/dms/image/v2/D4D0DAQFu0uoT52A8GQ/learning-public-crop_675_1200/B4DZSQkbz4GkAc-/0/1737592258149?e=2147483647&amp;v=beta&amp;t=5v-g6hkjSGe4RLR1mS7wz85GAYHuIhBGzH_OLKyWvnQ)
 

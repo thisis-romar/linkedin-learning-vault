@@ -35,7 +35,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Artificial%20Intelligence%20(AI)/AI%20Chat%20Prompts%20for%20Business%20Analysis.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Artificial%20Intelligence%20%28AI%29/AI%20Chat%20Prompts%20for%20Business%20Analysis.md)
 
 ![AI Chat Prompts for Business Analysis](https://media.licdn.com/dms/image/v2/D560DAQGpYYPjoX6i8Q/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1722976050850?e=2147483647&amp;v=beta&amp;t=Hc5SxuuCVa6HKdBYG5WE8i2VtRkeTHh9Cj0ECO5k7hM)
 

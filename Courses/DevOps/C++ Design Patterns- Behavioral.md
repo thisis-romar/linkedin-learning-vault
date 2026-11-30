@@ -34,7 +34,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/DevOps/C%2B%2B%20Design%20Patterns-%20Behavioral.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/DevOps/C%2B%2B%20Design%20Patterns-%20Behavioral.md)
 
 ![C++ Design Patterns: Behavioral](https://media.licdn.com/dms/image/v2/C560DAQF-T1GpCdCroQ/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1622849290891?e=2147483647&amp;v=beta&amp;t=XPPas-HZ6qijtjMWsh3ZmwdAnBOCra5dMGd9zPyoPgw)
 

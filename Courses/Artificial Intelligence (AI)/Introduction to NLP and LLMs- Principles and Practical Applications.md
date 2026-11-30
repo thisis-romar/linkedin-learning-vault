@@ -36,7 +36,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Artificial%20Intelligence%20(AI)/Introduction%20to%20NLP%20and%20LLMs-%20Principles%20and%20Practical%20Applications.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Artificial%20Intelligence%20%28AI%29/Introduction%20to%20NLP%20and%20LLMs-%20Principles%20and%20Practical%20Applications.md)
 
 ![Introduction to NLP and LLMs: Principles and Practical Applications](https://media.licdn.com/dms/image/v2/D4E0DAQFEUOH2dE9M3A/learning-public-crop_675_1200/B4EZUAZnk0HgAY-/0/1739468470930?e=2147483647&amp;v=beta&amp;t=OAz5gVG6cgZXXoD9LHT8NppsvlzicwNrbBntaIFa7wE)
 

@@ -39,7 +39,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Data%20Science/Building%20an%20Ethereum%20Blockchain%20App-%209%20Testing%20Ethereum%20Apps.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Data%20Science/Building%20an%20Ethereum%20Blockchain%20App-%209%20Testing%20Ethereum%20Apps.md)
 
 ![Building an Ethereum Blockchain App: 9 Testing Ethereum Apps](https://media.licdn.com/dms/image/v2/C560DAQGoHY4aAXRivA/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1628619895946?e=2147483647&amp;v=beta&amp;t=rjgPq0bYe1tqaRSoDuTvlVNxVH0LioCklBA3W5NP1vw)
 

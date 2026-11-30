@@ -31,7 +31,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Web%20Development/The%20Step-by-Step%20Guide%20to%20Building%20your%20Thought%20Leadership%20on%20LinkedIn.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Web%20Development/The%20Step-by-Step%20Guide%20to%20Building%20your%20Thought%20Leadership%20on%20LinkedIn.md)
 
 ![The Step-by-Step Guide to Building your Thought Leadership on LinkedIn](https://media.licdn.com/dms/image/v2/C4D0DAQEJljqbQq9FbQ/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1641577146008?e=2147483647&amp;v=beta&amp;t=ghrXURzM8qRhgp1RPOjw2bK4PuDTio8JSRJ2LjUrbQM)
 

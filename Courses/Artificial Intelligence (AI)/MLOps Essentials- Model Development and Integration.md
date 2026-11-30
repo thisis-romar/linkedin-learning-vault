@@ -39,7 +39,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Artificial%20Intelligence%20(AI)/MLOps%20Essentials-%20Model%20Development%20and%20Integration.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Artificial%20Intelligence%20%28AI%29/MLOps%20Essentials-%20Model%20Development%20and%20Integration.md)
 
 ![MLOps Essentials: Model Development and Integration](https://media.licdn.com/dms/image/v2/C4D0DAQGUwtitxe_Q0Q/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1663181557273?e=2147483647&amp;v=beta&amp;t=wvtk7ypVH1ofF1EjULhi17S0xJthxAWn2sAzqUre_zs)
 

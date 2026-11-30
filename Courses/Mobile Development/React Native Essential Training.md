@@ -27,7 +27,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Mobile%20Development/React%20Native%20Essential%20Training.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Mobile%20Development/React%20Native%20Essential%20Training.md)
 
 ![React Native Essential Training](https://media.licdn.com/dms/image/v2/C560DAQGKXGNugAV8Ag/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1605024546102?e=2147483647&amp;v=beta&amp;t=sT7pQrM4VbNoMCmTrtyurh_WoGeP76aHq06n5A-S4Vk)
 

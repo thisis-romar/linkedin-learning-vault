@@ -29,7 +29,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/DevOps/Agile%20Software%20Development-%20Transforming%20Your%20Organization.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/DevOps/Agile%20Software%20Development-%20Transforming%20Your%20Organization.md)
 
 ![Agile Software Development: Transforming Your Organization](https://media.licdn.com/dms/image/v2/D560DAQF9Ibbn_mUwUg/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1686759419638?e=2147483647&amp;v=beta&amp;t=k5byCarTkDcLrd--DXWLDYxMs8pm3RpplrQGMRvRaig)
 

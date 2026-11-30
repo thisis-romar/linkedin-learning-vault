@@ -31,7 +31,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Web%20Development/UX%20Research-%20Being%20Flexible.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Web%20Development/UX%20Research-%20Being%20Flexible.md)
 
 ![UX Research: Being Flexible](https://media.licdn.com/dms/image/v2/C560DAQGapjArGK8wug/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1644516915545?e=2147483647&amp;v=beta&amp;t=qNKYd6IdRQafp-pE6VnZOEb4JRVaRv5Vl9qqMbYy98U)
 

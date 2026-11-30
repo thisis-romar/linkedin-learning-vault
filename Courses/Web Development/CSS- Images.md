@@ -32,7 +32,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Web%20Development/CSS-%20Images.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Web%20Development/CSS-%20Images.md)
 
 ![CSS: Images](https://media.licdn.com/dms/image/v2/D4E0DAQH-hIPN1HlewA/learning-public-crop_675_1200/B4EZX9XECPGYAY-/0/1743712436683?e=2147483647&amp;v=beta&amp;t=vELs2qqjFGJPtDjF0qdPS-qL2O42aBUAw1YQ0n57LSE)
 

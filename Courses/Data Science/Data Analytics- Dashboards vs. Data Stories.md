@@ -33,7 +33,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Data%20Science/Data%20Analytics-%20Dashboards%20vs.%20Data%20Stories.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Data%20Science/Data%20Analytics-%20Dashboards%20vs.%20Data%20Stories.md)
 
 ![Data Analytics: Dashboards vs. Data Stories](https://media.licdn.com/dms/image/v2/D560DAQFEUIWEPk1_4g/learning-public-crop_675_1200/B56ZrgbGzvLwAY-/0/1764701793784?e=2147483647&amp;v=beta&amp;t=4mCWAL6BAUDzX5p1beYp01ifWlrQMnSEcayeJ3WnZ3A)
 

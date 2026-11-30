@@ -31,7 +31,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Cloud%20Computing/Learning%20Microsoft%20365.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Cloud%20Computing/Learning%20Microsoft%20365.md)
 
 ![Learning Microsoft 365](https://media.licdn.com/dms/image/v2/D4D0DAQG1Ld5Hu48pZw/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1719008948508?e=2147483647&amp;v=beta&amp;t=-_kDdzDlJdffrAiwgx8yXakcqe_mAxRHiInucTsQctI)
 

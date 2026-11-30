@@ -33,7 +33,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Cybersecurity/IT%20Security%20Foundations-%20Core%20Concepts.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Cybersecurity/IT%20Security%20Foundations-%20Core%20Concepts.md)
 
 ![IT Security Foundations: Core Concepts](https://media.licdn.com/dms/image/v2/C560DAQGtUScLh9G_Vg/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1668806798851?e=2147483647&amp;v=beta&amp;t=C1vgQ4P95KfREJ3X1vxi9uAR6JQ5forLHbjVfoS7Apk)
 

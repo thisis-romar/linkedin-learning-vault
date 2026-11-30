@@ -34,7 +34,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Cloud%20Computing/Office%20365%20for%20Administrators-%20Troubleshooting%20Issues%20for%20Users%20(Office%20365-Microsoft%20365).md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Cloud%20Computing/Office%20365%20for%20Administrators-%20Troubleshooting%20Issues%20for%20Users%20%28Office%20365-Microsoft%20365%29.md)
 
 ![Office 365 for Administrators: Troubleshooting Issues for Users (Office 365/Microsoft 365)](https://media.licdn.com/dms/image/v2/C560DAQEBfXKEa8k_uw/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1584471022701?e=2147483647&amp;v=beta&amp;t=Chvk5_37nGUuRodwzXH9F-FpfXCl-znfcn2A8zt6wBU)
 

@@ -34,7 +34,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Artificial%20Intelligence%20(AI)/GitHub%20Foundations-%20Privacy%2C%20Security%2C%20and%20Administration.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Artificial%20Intelligence%20%28AI%29/GitHub%20Foundations-%20Privacy%2C%20Security%2C%20and%20Administration.md)
 
 ![GitHub Foundations: Privacy, Security, and Administration](https://media.licdn.com/dms/image/v2/D4E0DAQHg0wPhg4lCpQ/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1697155619629?e=2147483647&amp;v=beta&amp;t=O-FTaX-4NRzFTJBUO7DwmPGIy_9gjuOj9dKt0FIOrFU)
 

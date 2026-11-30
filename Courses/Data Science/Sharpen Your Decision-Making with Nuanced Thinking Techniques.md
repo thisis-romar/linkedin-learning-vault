@@ -33,7 +33,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Data%20Science/Sharpen%20Your%20Decision-Making%20with%20Nuanced%20Thinking%20Techniques.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Data%20Science/Sharpen%20Your%20Decision-Making%20with%20Nuanced%20Thinking%20Techniques.md)
 
 ![Sharpen Your Decision-Making with Nuanced Thinking Techniques](https://media.licdn.com/dms/image/v2/D4E0DAQFZs4iy8G0-nA/learning-public-crop_675_1200/B4EZei5HRzHYAY-/0/1750784571188?e=2147483647&amp;v=beta&amp;t=U7NrmqeiUxJrVUw7x0xfDVw5hkSwvYs0_H3kADno7Cg)
 

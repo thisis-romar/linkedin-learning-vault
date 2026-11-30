@@ -39,7 +39,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Artificial%20Intelligence%20(AI)/Scaling%20Generative%20AI-%20Building%20a%20Strategy%20for%20Adoption%20and%20Expansion.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Artificial%20Intelligence%20%28AI%29/Scaling%20Generative%20AI-%20Building%20a%20Strategy%20for%20Adoption%20and%20Expansion.md)
 
 ![Scaling Generative AI: Building a Strategy for Adoption and Expansion](https://media.licdn.com/dms/image/v2/D560DAQGbONvUh6x1eA/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1705538619863?e=2147483647&amp;v=beta&amp;t=Q_U8LzTkV-LHW5yBYu5IZWGKEzwoFahQMkvz6eE0Lw0)
 

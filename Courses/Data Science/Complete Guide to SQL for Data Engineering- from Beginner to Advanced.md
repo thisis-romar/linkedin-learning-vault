@@ -40,7 +40,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Data%20Science/Complete%20Guide%20to%20SQL%20for%20Data%20Engineering-%20from%20Beginner%20to%20Advanced.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Data%20Science/Complete%20Guide%20to%20SQL%20for%20Data%20Engineering-%20from%20Beginner%20to%20Advanced.md)
 
 ![Complete Guide to SQL for Data Engineering: from Beginner to Advanced](https://media.licdn.com/dms/image/v2/D560DAQFg6SQDsanfjA/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1719008940216?e=2147483647&amp;v=beta&amp;t=5uhqANuKdTmalL1zRQxfHPK2hgoYHyCoPU1vhpS2XMc)
 

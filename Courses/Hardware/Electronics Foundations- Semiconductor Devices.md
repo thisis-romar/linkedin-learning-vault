@@ -33,7 +33,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Hardware/Electronics%20Foundations-%20Semiconductor%20Devices.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Hardware/Electronics%20Foundations-%20Semiconductor%20Devices.md)
 
 ![Electronics Foundations: Semiconductor Devices](https://media.licdn.com/dms/image/v2/C4E0DAQHgGnnVi805qQ/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1568665832892?e=2147483647&amp;v=beta&amp;t=Ypw2yjdums5wx5YRSL28QGOJSiofPJYLY61sfxGnHGM)
 

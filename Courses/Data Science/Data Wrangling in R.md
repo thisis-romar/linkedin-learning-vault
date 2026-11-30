@@ -37,7 +37,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Data%20Science/Data%20Wrangling%20in%20R.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Data%20Science/Data%20Wrangling%20in%20R.md)
 
 ![Data Wrangling in R](https://media.licdn.com/dms/image/v2/C560DAQHwhOyy4T_E4g/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1626807009888?e=2147483647&amp;v=beta&amp;t=yQECZR2VKEpjDC2NgOT4PC7xVLoI6VGaJ34hJU4W0So)
 

@@ -34,7 +34,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Data%20Science/Marketing%20Foundations.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Data%20Science/Marketing%20Foundations.md)
 
 ![Marketing Foundations](https://media.licdn.com/dms/image/v2/C560DAQE574b1XkUVmg/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1671043301291?e=2147483647&amp;v=beta&amp;t=S25fcu0m8qAGe2MPbkXweIgJqX44_nki90H5y4BZPxs)
 

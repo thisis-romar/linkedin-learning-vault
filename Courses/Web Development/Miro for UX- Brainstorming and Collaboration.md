@@ -29,7 +29,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Web%20Development/Miro%20for%20UX-%20Brainstorming%20and%20Collaboration.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Web%20Development/Miro%20for%20UX-%20Brainstorming%20and%20Collaboration.md)
 
 ![Miro for UX: Brainstorming and Collaboration](https://media.licdn.com/dms/image/v2/C560DAQFgqeXIp0Ubsw/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1633713305453?e=2147483647&amp;v=beta&amp;t=WHnqW_dNXfmmMy1zwq8d7-obmmvh7Yj_-XvKnAwSHUI)
 

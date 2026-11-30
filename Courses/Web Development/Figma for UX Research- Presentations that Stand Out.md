@@ -34,7 +34,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Web%20Development/Figma%20for%20UX%20Research-%20Presentations%20that%20Stand%20Out.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Web%20Development/Figma%20for%20UX%20Research-%20Presentations%20that%20Stand%20Out.md)
 
 ![Figma for UX Research: Presentations that Stand Out](https://media.licdn.com/dms/image/v2/C560DAQHBvcQRh8SgtQ/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1655314282740?e=2147483647&amp;v=beta&amp;t=RZw3iHHUycW9gz40AIvyX0IntiCIkVWRUb620Gwitls)
 

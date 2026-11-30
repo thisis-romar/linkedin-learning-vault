@@ -33,7 +33,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Artificial%20Intelligence%20(AI)/Using%20AI%20for%20Executive%20Sales%20Presentations.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Artificial%20Intelligence%20%28AI%29/Using%20AI%20for%20Executive%20Sales%20Presentations.md)
 
 ![Using AI for Executive Sales Presentations](https://media.licdn.com/dms/image/v2/D560DAQG6GkkOhJTPig/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1719008912100?e=2147483647&amp;v=beta&amp;t=Y2tldDYAxCFr_fZr3fr3MDJ0MeUZgWtpuzWUpTxqIqU)
 

@@ -33,7 +33,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Network%20and%20System%20Administration/JavaScript-%20Closures.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Network%20and%20System%20Administration/JavaScript-%20Closures.md)
 
 ![JavaScript: Closures](https://media.licdn.com/dms/image/v2/D560DAQFM8NmFGPie5A/learning-public-crop_675_1200/B56ZbF5RbaH4Ac-/0/1747076847988?e=2147483647&amp;v=beta&amp;t=AjaxURIqeODtdOfN9NsylOFZ9k01k8DyLbvbObc0UyE)
 

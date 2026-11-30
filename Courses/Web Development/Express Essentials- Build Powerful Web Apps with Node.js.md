@@ -40,7 +40,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Web%20Development/Express%20Essentials-%20Build%20Powerful%20Web%20Apps%20with%20Node.js.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Web%20Development/Express%20Essentials-%20Build%20Powerful%20Web%20Apps%20with%20Node.js.md)
 
 ![Express Essentials: Build Powerful Web Apps with Node.js](https://media.licdn.com/dms/image/v2/C560DAQGKtfaW13vibA/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1643826197423?e=2147483647&amp;v=beta&amp;t=X81OoNDAWbAW2ZkeAynmerPGMiUmmdbLuq-X-VbDMd0)
 

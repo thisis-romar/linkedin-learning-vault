@@ -33,7 +33,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Software%20Development/Python%20Projects.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Software%20Development/Python%20Projects.md)
 
 ![Python Projects](https://media.licdn.com/dms/image/v2/C560DAQEstYqHCE2X1Q/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1632340359788?e=2147483647&amp;v=beta&amp;t=Ahpn_sTuxSjKMIULt0OFtNq9ykVf0h8FDD7sTiWUCY4)
 

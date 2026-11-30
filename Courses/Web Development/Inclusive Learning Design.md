@@ -22,7 +22,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Web%20Development/Inclusive%20Learning%20Design.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Web%20Development/Inclusive%20Learning%20Design.md)
 
 ![Inclusive Learning Design](https://media.licdn.com/dms/image/v2/C560DAQEh_LWPp26jPw/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1671563366782?e=2147483647&amp;v=beta&amp;t=UntSRS3xQMBCIxx474PtaYxxg3NalygPwpJnbvbnxOw)
 

@@ -36,7 +36,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/DevOps/IT%20Service%20Management%20Foundations-%20Problem%20Management.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/DevOps/IT%20Service%20Management%20Foundations-%20Problem%20Management.md)
 
 ![IT Service Management Foundations: Problem Management](https://media.licdn.com/dms/image/v2/C4E0DAQHiX_CPjdjC1Q/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1603217903420?e=2147483647&amp;v=beta&amp;t=WkJ_z3JS6d-5a09Pr2dbYiBkpQg04t5yw7HQHF1barA)
 

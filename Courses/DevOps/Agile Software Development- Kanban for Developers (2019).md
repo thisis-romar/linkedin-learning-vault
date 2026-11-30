@@ -35,7 +35,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/DevOps/Agile%20Software%20Development-%20Kanban%20for%20Developers%20(2019).md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/DevOps/Agile%20Software%20Development-%20Kanban%20for%20Developers%20%282019%29.md)
 
 ![Agile Software Development: Kanban for Developers (2019)](https://media.licdn.com/dms/image/v2/D4E0DAQGIFD1eQvs-Tg/learning-public-crop_675_1200/B4EZmcwirtHgAc-/0/1759271595082?e=2147483647&amp;v=beta&amp;t=3iNQikqVTBzxDmL8nU-YxrwkCFbtXGTTk7Rgini8DsM)
 

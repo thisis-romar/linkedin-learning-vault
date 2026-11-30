@@ -50,7 +50,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Artificial%20Intelligence%20(AI)/Understanding%20Generative%20AI%20in%20Cloud%20Computing-%20Services%20and%20Use%20Cases.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Artificial%20Intelligence%20%28AI%29/Understanding%20Generative%20AI%20in%20Cloud%20Computing-%20Services%20and%20Use%20Cases.md)
 
 ![Understanding Generative AI in Cloud Computing: Services and Use Cases](https://media.licdn.com/dms/image/v2/D4D0DAQGMR9qu5EjpFQ/learning-public-crop_675_1200/B4DZYmTXyEHwAc-/0/1744399335307?e=2147483647&amp;v=beta&amp;t=D0Zt381zGsw49RYyxQ8HeblKe0aChZD__zv1e_ll9-w)
 

@@ -38,7 +38,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Cloud%20Computing/Programming%20Foundations-%20Conducting%20Code%20Reviews.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Cloud%20Computing/Programming%20Foundations-%20Conducting%20Code%20Reviews.md)
 
 ![Programming Foundations: Conducting Code Reviews](https://media.licdn.com/dms/image/v2/C4E0DAQFg1VRrRPHVLw/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1598983087938?e=2147483647&amp;v=beta&amp;t=QSQljaqSW3I7U85GVUydXmgwRciNsPLbdDGonDk0zCA)
 

@@ -33,7 +33,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Data%20Science/Strategic%20Financial%20Management%20in%20Corporations.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Data%20Science/Strategic%20Financial%20Management%20in%20Corporations.md)
 
 ![Strategic Financial Management in Corporations](https://media.licdn.com/dms/image/v2/D4E0DAQETZHjwWLwH1g/learning-public-crop_675_1200/B4EZahU80XHcAY-/0/1746463346645?e=2147483647&amp;v=beta&amp;t=vhlmmPlA1QidgBTLDo4zfBk-HWe5DAzvvoaETsOBNnw)
 

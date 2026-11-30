@@ -36,7 +36,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Artificial%20Intelligence%20(AI)/Preparing%20Your%20Organization%20For%20Ai%20Agents.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Artificial%20Intelligence%20%28AI%29/Preparing%20Your%20Organization%20For%20Ai%20Agents.md)
 
 ![Preparing Your Organization For Ai Agents](https://media.licdn.com/dms/image/v2/D560DAQGfBniDoj9Rrw/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1729786631991?e=2147483647&amp;v=beta&amp;t=ve29VFiS3XMdQZlehVOGQ8aQu49nQahVfH3DMATky04)
 

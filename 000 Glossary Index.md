@@ -9,7 +9,7 @@ glossary_entries: 779
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/000%20Glossary%20Index.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/000%20Glossary%20Index.md)
 
 # Glossary Index
 

@@ -35,7 +35,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Artificial%20Intelligence%20(AI)/Delivering%20and%20Analyzing%20a%20Software%20Pilot-%20GitHub%20Copilot.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Artificial%20Intelligence%20%28AI%29/Delivering%20and%20Analyzing%20a%20Software%20Pilot-%20GitHub%20Copilot.md)
 
 ![Delivering and Analyzing a Software Pilot: GitHub Copilot](https://media.licdn.com/dms/image/v2/D4D0DAQH257Ak0HzYQQ/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1729632133892?e=2147483647&amp;v=beta&amp;t=6SjIfwx5wQAR2dJVS_X1NjiMHdEuj11HURTH8Flcbvg)
 

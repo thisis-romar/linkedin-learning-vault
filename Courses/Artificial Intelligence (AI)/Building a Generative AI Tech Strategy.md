@@ -39,7 +39,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Artificial%20Intelligence%20(AI)/Building%20a%20Generative%20AI%20Tech%20Strategy.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Artificial%20Intelligence%20%28AI%29/Building%20a%20Generative%20AI%20Tech%20Strategy.md)
 
 ![Building a Generative AI Tech Strategy](https://media.licdn.com/dms/image/v2/D560DAQHNS5GWoP1-dg/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1714603187708?e=2147483647&amp;v=beta&amp;t=tmvr1lhJiHYb43ugCCqUPzA2mE3jyv6USwid7eKoGxA)
 

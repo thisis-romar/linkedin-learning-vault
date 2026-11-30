@@ -25,7 +25,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Cloud%20Computing/Agile%20Development%20in%20the%20New%20World%20of%20Work.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Cloud%20Computing/Agile%20Development%20in%20the%20New%20World%20of%20Work.md)
 
 ![Agile Development in the New World of Work](https://media.licdn.com/dms/image/v2/C560DAQESAUiWwlw0vA/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1623693022244?e=2147483647&amp;v=beta&amp;t=VMx34Qgs6r52Q1HzpVrXY_H9B_pEsV45tCuDLUUOxMQ)
 

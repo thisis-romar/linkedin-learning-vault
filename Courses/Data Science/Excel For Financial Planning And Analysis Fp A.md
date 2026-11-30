@@ -31,7 +31,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Data%20Science/Excel%20For%20Financial%20Planning%20And%20Analysis%20Fp%20A.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Data%20Science/Excel%20For%20Financial%20Planning%20And%20Analysis%20Fp%20A.md)
 
 ![Excel For Financial Planning And Analysis Fp A](https://media.licdn.com/dms/image/v2/D560DAQHDzs3b5vAKwQ/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1705707646991?e=2147483647&amp;v=beta&amp;t=BU7MzCE9nZVRgWPylFH_PWU3mOxVHW0U_BdJIeFb0o4)
 

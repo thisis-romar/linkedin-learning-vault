@@ -31,7 +31,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Web%20Development/Conducting%20Remote%20UX%20Research%20Interviews.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Web%20Development/Conducting%20Remote%20UX%20Research%20Interviews.md)
 
 ![Conducting Remote UX Research Interviews](https://media.licdn.com/dms/image/v2/C4E0DAQHL7vLStBTkKA/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1656348274146?e=2147483647&amp;v=beta&amp;t=UMO5UOo_3dNvHflzeef4WTE3AzO236MsB99pel4hI2w)
 

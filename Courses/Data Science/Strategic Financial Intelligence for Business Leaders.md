@@ -31,7 +31,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Data%20Science/Strategic%20Financial%20Intelligence%20for%20Business%20Leaders.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Data%20Science/Strategic%20Financial%20Intelligence%20for%20Business%20Leaders.md)
 
 ![Strategic Financial Intelligence for Business Leaders](https://media.licdn.com/dms/image/v2/D4E0DAQEgEKHEEaJizg/learning-public-crop_675_1200/B4EZle_l9DHIAc-/0/1758235353237?e=2147483647&amp;v=beta&amp;t=3CmSU-tNs52_jY6Bh3Ee_SEfDHTp9tjqSil0LJnZiFw)
 

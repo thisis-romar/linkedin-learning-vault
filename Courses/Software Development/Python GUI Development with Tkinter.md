@@ -33,7 +33,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Software%20Development/Python%20GUI%20Development%20with%20Tkinter.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Software%20Development/Python%20GUI%20Development%20with%20Tkinter.md)
 
 ![Python GUI Development with Tkinter](https://media.licdn.com/dms/image/v2/C4E0DAQFxbZbVAeKrYQ/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1568669861459?e=2147483647&amp;v=beta&amp;t=7wpokv5Km5RV3bO2RGrFjE6RV-qExMtzWUyESxiR1H4)
 

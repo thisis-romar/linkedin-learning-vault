@@ -31,7 +31,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Data%20Science/Nano%20Tips%20for%20Getting%20Unstuck%20as%20an%20Entrepreneur%20with%20Terry%20Rice.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Data%20Science/Nano%20Tips%20for%20Getting%20Unstuck%20as%20an%20Entrepreneur%20with%20Terry%20Rice.md)
 
 ![Nano Tips for Getting Unstuck as an Entrepreneur with Terry Rice](https://media.licdn.com/dms/image/v2/D560DAQHFx6_W9_4pNg/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1702931726284?e=2147483647&amp;v=beta&amp;t=F1M_HuFQefUF639a9vUNXwoPBE44_QzV5Wdym95B-h4)
 

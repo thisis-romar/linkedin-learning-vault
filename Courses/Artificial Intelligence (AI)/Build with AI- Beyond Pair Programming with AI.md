@@ -32,7 +32,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Artificial%20Intelligence%20(AI)/Build%20with%20AI-%20Beyond%20Pair%20Programming%20with%20AI.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Artificial%20Intelligence%20%28AI%29/Build%20with%20AI-%20Beyond%20Pair%20Programming%20with%20AI.md)
 
 ![Build with AI: Beyond Pair Programming with AI](https://media.licdn.com/dms/image/v2/D4D0DAQFnn88AnL99Bg/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1734482641915?e=2147483647&amp;v=beta&amp;t=PyGUMR541aabul9_VvxlLwGNxpbWWuF6U0-aDJ7Fp6M)
 

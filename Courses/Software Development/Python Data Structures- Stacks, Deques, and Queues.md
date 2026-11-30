@@ -37,7 +37,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Software%20Development/Python%20Data%20Structures-%20Stacks%2C%20Deques%2C%20and%20Queues.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Software%20Development/Python%20Data%20Structures-%20Stacks%2C%20Deques%2C%20and%20Queues.md)
 
 ![Python Data Structures: Stacks, Deques, and Queues](https://media.licdn.com/dms/image/v2/D560DAQHBAYvTGZam4Q/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1708448527135?e=2147483647&amp;v=beta&amp;t=BFa40309T7Lem7HBsJ5zq7ct_4F5TnSwC7P3X5fM8FY)
 

@@ -26,7 +26,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Cloud%20Computing/Microsoft%20Azure%20Synapse%20for%20Developers.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Cloud%20Computing/Microsoft%20Azure%20Synapse%20for%20Developers.md)
 
 ![Microsoft Azure Synapse for Developers](https://media.licdn.com/dms/image/v2/C560DAQH85I5g6phxDA/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1631124878063?e=2147483647&amp;v=beta&amp;t=ijazxkum8t-FPJ4xmByFLblBNLTe_GZnYw8Ownhu49s)
 

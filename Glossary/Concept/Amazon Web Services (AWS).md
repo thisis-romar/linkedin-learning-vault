@@ -24,7 +24,7 @@ course_count: 115
 created: 2026-05-02
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Glossary/Concept/Amazon%20Web%20Services%20(AWS).md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Glossary/Concept/Amazon%20Web%20Services%20%28AWS%29.md)
 
 # Amazon Web Services (AWS)
 

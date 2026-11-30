@@ -42,7 +42,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Artificial%20Intelligence%20(AI)/Leading%20with%20Innovation%20in%20the%20Age%20of%20AI.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Artificial%20Intelligence%20%28AI%29/Leading%20with%20Innovation%20in%20the%20Age%20of%20AI.md)
 
 ![Leading with Innovation in the Age of AI](https://media.licdn.com/dms/image/v2/D560DAQEQ2YSgHz5K0w/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1721248100559?e=2147483647&amp;v=beta&amp;t=2Ssz55RTD1ZL0aUH4zKLmqybu4Ao8GMrTgcGTPh8Mqk)
 

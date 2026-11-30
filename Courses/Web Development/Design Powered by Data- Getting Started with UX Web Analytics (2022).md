@@ -31,7 +31,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Web%20Development/Design%20Powered%20by%20Data-%20Getting%20Started%20with%20UX%20Web%20Analytics%20(2022).md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Web%20Development/Design%20Powered%20by%20Data-%20Getting%20Started%20with%20UX%20Web%20Analytics%20%282022%29.md)
 
 ![Design Powered by Data: Getting Started with UX Web Analytics (2022)](https://media.licdn.com/dms/image/v2/C560DAQHLkuZoIdyDqA/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1643737471867?e=2147483647&amp;v=beta&amp;t=WaTVDvjTXij7Hru5kMEsE5teQm46uzLZ_ZKWoowXA5U)
 

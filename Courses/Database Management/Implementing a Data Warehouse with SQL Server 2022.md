@@ -34,7 +34,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Database%20Management/Implementing%20a%20Data%20Warehouse%20with%20SQL%20Server%202022.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Database%20Management/Implementing%20a%20Data%20Warehouse%20with%20SQL%20Server%202022.md)
 
 ![Implementing a Data Warehouse with SQL Server 2022](https://media.licdn.com/dms/image/v2/C560DAQEKNZbYkmoE3g/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1674858013001?e=2147483647&amp;v=beta&amp;t=t1u8rAppdpLFLynfnbo3776a2HS6bYrKIgMZJOtC1lE)
 

@@ -36,7 +36,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Data%20Science/Learning%20Data%20Visualization.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Data%20Science/Learning%20Data%20Visualization.md)
 
 ![Learning Data Visualization](https://media.licdn.com/dms/image/v2/C560DAQHUKjyvLhzVPg/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1670004565373?e=2147483647&amp;v=beta&amp;t=6iAZrnS6kNYgmTr10X-hdU-8gSsRSVND4J4vOMA0SAM)
 

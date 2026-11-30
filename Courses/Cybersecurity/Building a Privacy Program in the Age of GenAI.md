@@ -39,7 +39,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Cybersecurity/Building%20a%20Privacy%20Program%20in%20the%20Age%20of%20GenAI.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Cybersecurity/Building%20a%20Privacy%20Program%20in%20the%20Age%20of%20GenAI.md)
 
 ![Building a Privacy Program in the Age of GenAI](https://media.licdn.com/dms/image/v2/D4E0DAQGJbeH8CObhAw/learning-public-crop_675_1200/B4EZTXHm7gHMAc-/0/1738775883722?e=2147483647&amp;v=beta&amp;t=mwwf-O2dSOaRVCZsbWVqMhfeoMyJ9Zpu-qVrYm4owWY)
 

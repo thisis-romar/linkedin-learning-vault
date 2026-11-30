@@ -39,7 +39,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Data%20Science/Corporate%20Financial%20Statement%20Analysis%20(2023).md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Data%20Science/Corporate%20Financial%20Statement%20Analysis%20%282023%29.md)
 
 ![Corporate Financial Statement Analysis (2023)](https://media.licdn.com/dms/image/v2/D4E0DAQEHmPby0ue4RQ/learning-public-crop_675_1200/B4EZua0lPrHcAY-/0/1767829034282?e=2147483647&amp;v=beta&amp;t=au2rSN4wCGNOCGCRpsKcou4r5Ndoq-zmYGUdt904720)
 

@@ -33,7 +33,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Cybersecurity/Cybersecurity-%20Key%20Policies%20and%20Resources.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Cybersecurity/Cybersecurity-%20Key%20Policies%20and%20Resources.md)
 
 ![Cybersecurity: Key Policies and Resources](https://media.licdn.com/dms/image/v2/D560DAQFMcqNqsFKM7A/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1690576869037?e=2147483647&amp;v=beta&amp;t=ewuWwHoEtE9koi70bwG71vYGGDNzzmc4LmCu8zBQzXE)
 

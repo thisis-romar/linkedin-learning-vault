@@ -32,7 +32,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/DevOps/Agile%20Software%20Development-%20Dealing%20with%20Legacy%20Code%20and%20Technical%20Debt.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/DevOps/Agile%20Software%20Development-%20Dealing%20with%20Legacy%20Code%20and%20Technical%20Debt.md)
 
 ![Agile Software Development: Dealing with Legacy Code and Technical Debt](https://media.licdn.com/dms/image/v2/C4E0DAQGQ1fUouicSpg/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1572474974966?e=2147483647&amp;v=beta&amp;t=L40ED0kqNMkWbIgzx7VqyITB0tEul2pBNbJmxcwaFIY)
 

@@ -36,7 +36,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Data%20Science/Business%20Analyst%20and%20Project%20Manager%20Collaboration%20(2018).md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Data%20Science/Business%20Analyst%20and%20Project%20Manager%20Collaboration%20%282018%29.md)
 
 ![Business Analyst and Project Manager Collaboration (2018)](https://media.licdn.com/dms/image/v2/C4E0DAQHqgTJEhPZf5w/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1619542953405?e=2147483647&amp;v=beta&amp;t=ibmKSc1Ulh9zarrQnYYLm657m1l3BVpOEq9h9_eGY7k)
 

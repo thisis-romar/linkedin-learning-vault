@@ -39,7 +39,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Artificial%20Intelligence%20(AI)/OpenAI%20API-%20Code%20Interpreter%20and%20Advanced%20Data%20Analysis.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Artificial%20Intelligence%20%28AI%29/OpenAI%20API-%20Code%20Interpreter%20and%20Advanced%20Data%20Analysis.md)
 
 ![OpenAI API: Code Interpreter and Advanced Data Analysis](https://media.licdn.com/dms/image/v2/D560DAQGU7FDolKX0xA/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1707435191976?e=2147483647&amp;v=beta&amp;t=nHNaLRO8Jw4KGD3WH_4WlKRxgntCe9YqGMZJNInt2P4)
 

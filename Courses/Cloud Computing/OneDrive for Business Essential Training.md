@@ -32,7 +32,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Cloud%20Computing/OneDrive%20for%20Business%20Essential%20Training.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Cloud%20Computing/OneDrive%20for%20Business%20Essential%20Training.md)
 
 ![OneDrive for Business Essential Training](https://media.licdn.com/dms/image/v2/D4D0DAQGtdPqJpSRTuw/learning-public-crop_675_1200/B4DZZkd4U9H4AY-/0/1745442276988?e=2147483647&amp;v=beta&amp;t=idtf2LkqHiIAAiS0gRLyR8JHqnY_pRTGauE-KYOOMC4)
 

@@ -29,7 +29,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Cybersecurity/Cybersecurity%20Foundations%20Application%20Security.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Cybersecurity/Cybersecurity%20Foundations%20Application%20Security.md)
 
 ![Cybersecurity Foundations Application Security](https://media.licdn.com/dms/image/v2/D560DAQGrScfI1TRbQQ/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1687297743417?e=2147483647&amp;v=beta&amp;t=YiOsK9XA-HeDW9xluX6AGmIF1VM7w_syhNvLLF7vnBk)
 

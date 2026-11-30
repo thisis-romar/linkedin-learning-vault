@@ -33,7 +33,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Artificial%20Intelligence%20(AI)/AI%20Agents%20Made%20Simple-%20Your%20Zero-to-Hero%20Guide%20to%20Prompting%20for%20Work%20Automation.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Artificial%20Intelligence%20%28AI%29/AI%20Agents%20Made%20Simple-%20Your%20Zero-to-Hero%20Guide%20to%20Prompting%20for%20Work%20Automation.md)
 
 ![AI Agents Made Simple: Your Zero-to-Hero Guide to Prompting for Work Automation](https://media.licdn.com/dms/image/v2/D4E0DAQFIEl2B5OjDYQ/learning-public-crop_675_1200/B4EZk1xLmcIsAY-/0/1757543709747?e=2147483647&amp;v=beta&amp;t=yRG8R57XEt4t2zI0JY3dMNXuSVrZZ34fRUhg5cQEAu0)
 

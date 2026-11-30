@@ -56,7 +56,7 @@ course_activity:
 created: '2026-05-03'
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Paths/Data%20Science/Learning%20Paths/Advance%20as%20a%20Digital%20Marketing%20Specialist.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Paths/Data%20Science/Learning%20Paths/Advance%20as%20a%20Digital%20Marketing%20Specialist.md)
 
 # Advance as a Digital Marketing Specialist
 

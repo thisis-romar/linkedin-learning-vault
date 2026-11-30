@@ -30,7 +30,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Cloud%20Computing/Time%20Management%20Working%20From%20Home.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Cloud%20Computing/Time%20Management%20Working%20From%20Home.md)
 
 ![Time Management Working From Home](https://media.licdn.com/dms/image/v2/C4D0DAQEz0gn8a-yEXw/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1651077495981?e=2147483647&amp;v=beta&amp;t=xzwkgF8jGEjTghrCIkzlJNMCNQ_6H3KX6-WsmuuB_pE)
 

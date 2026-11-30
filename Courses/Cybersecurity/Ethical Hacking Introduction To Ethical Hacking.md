@@ -28,7 +28,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Cybersecurity/Ethical%20Hacking%20Introduction%20To%20Ethical%20Hacking.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Cybersecurity/Ethical%20Hacking%20Introduction%20To%20Ethical%20Hacking.md)
 
 ![Ethical Hacking Introduction To Ethical Hacking](https://media.licdn.com/dms/image/v2/D560DAQH9NesLAe2Q7Q/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1691004358172?e=2147483647&amp;v=beta&amp;t=2tgM7ogG7lGx8cWxlIzujuUfcnO-sHvdcDEQa247REQ)
 

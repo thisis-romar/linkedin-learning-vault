@@ -33,7 +33,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Artificial%20Intelligence%20(AI)/LinkedIn%20AI%20Academy%20AI-100-%203%20Scaling%20AI%20at%20LinkedIn.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Artificial%20Intelligence%20%28AI%29/LinkedIn%20AI%20Academy%20AI-100-%203%20Scaling%20AI%20at%20LinkedIn.md)
 
 ![LinkedIn AI Academy AI-100: 3 Scaling AI at LinkedIn](https://media.licdn.com/dms/image/v2/D560DAQGenHT5ValXOw/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1683048551650?e=2147483647&amp;v=beta&amp;t=JFwg4fDRHgPsYRBR2FyWL8I_M6FLH_Zn-CyszE8UiCQ)
 

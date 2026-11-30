@@ -37,7 +37,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Data%20Science/Automated%20Data%20Governance%20in%20Practice.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Data%20Science/Automated%20Data%20Governance%20in%20Practice.md)
 
 ![Automated Data Governance in Practice](https://media.licdn.com/dms/image/v2/D4E0DAQFjDkSmENS-5A/learning-public-crop_675_1200/B4EZS4dWeGGgAc-/0/1738261489820?e=2147483647&amp;v=beta&amp;t=Yr9Codr5DJoQPeUXkYKhBnP9gJ9UzuDbZz222jrDW0k)
 

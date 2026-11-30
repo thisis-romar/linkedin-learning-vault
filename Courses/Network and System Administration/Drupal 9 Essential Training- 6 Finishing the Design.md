@@ -30,7 +30,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Network%20and%20System%20Administration/Drupal%209%20Essential%20Training-%206%20Finishing%20the%20Design.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Network%20and%20System%20Administration/Drupal%209%20Essential%20Training-%206%20Finishing%20the%20Design.md)
 
 ![Drupal 9 Essential Training: 6 Finishing the Design](https://media.licdn.com/dms/image/v2/C4E0DAQGn9n_iwCQ4RQ/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1615495297567?e=2147483647&amp;v=beta&amp;t=3jgd97K1pXzkVjL4badLi0LnYLvatf024JVcOGuZNvA)
 

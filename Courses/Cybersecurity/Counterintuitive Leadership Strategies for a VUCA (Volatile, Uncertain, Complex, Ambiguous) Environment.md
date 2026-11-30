@@ -31,7 +31,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Cybersecurity/Counterintuitive%20Leadership%20Strategies%20for%20a%20VUCA%20(Volatile%2C%20Uncertain%2C%20Complex%2C%20Ambiguous)%20Environment.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Cybersecurity/Counterintuitive%20Leadership%20Strategies%20for%20a%20VUCA%20%28Volatile%2C%20Uncertain%2C%20Complex%2C%20Ambiguous%29%20Environment.md)
 
 ![Counterintuitive Leadership Strategies for a VUCA (Volatile, Uncertain, Complex, Ambiguous) Environment](https://media.licdn.com/dms/image/v2/C4E0DAQGtU20-giimEw/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1628887883903?e=2147483647&amp;v=beta&amp;t=10R6XmGQTPOF36Q8RfoAwoMbLnSsV7_mbKgxXQnVka4)
 

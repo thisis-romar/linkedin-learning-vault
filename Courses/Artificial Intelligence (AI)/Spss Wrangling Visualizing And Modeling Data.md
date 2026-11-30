@@ -32,7 +32,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Artificial%20Intelligence%20(AI)/Spss%20Wrangling%20Visualizing%20And%20Modeling%20Data.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Artificial%20Intelligence%20%28AI%29/Spss%20Wrangling%20Visualizing%20And%20Modeling%20Data.md)
 
 ![Spss Wrangling Visualizing And Modeling Data](https://media.licdn.com/dms/image/v2/D4E0DAQFy_MxOkb2MUA/learning-public-crop_675_1200/B4EZesjtdFGcAY-/0/1750946732094?e=2147483647&amp;v=beta&amp;t=VAUW_WHFgCwQ25tNN10Q7r0JTJUebglctH_DSGDVOqc)
 

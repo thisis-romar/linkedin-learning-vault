@@ -34,7 +34,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Data%20Science/The%20Ai%20Driven%20Product%20Designer.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Data%20Science/The%20Ai%20Driven%20Product%20Designer.md)
 
 ![The Ai Driven Product Designer](https://media.licdn.com/dms/image/v2/D4E0DAQFxxlGVXhyRcw/learning-public-crop_675_1200/B4EZXd1Yk7H0AY-/0/1743183514630?e=2147483647&amp;v=beta&amp;t=sxrWgVuwhP6Q-gfWrWFKwXQ2OwbyFW7rsWzLhxwfPxc)
 

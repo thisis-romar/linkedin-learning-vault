@@ -36,7 +36,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Cloud%20Computing/Learning%20Design%20Thinking-%20Lead%20Change%20in%20Your%20Organization.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Cloud%20Computing/Learning%20Design%20Thinking-%20Lead%20Change%20in%20Your%20Organization.md)
 
 ![Learning Design Thinking: Lead Change in Your Organization](https://media.licdn.com/dms/image/v2/D4D0DAQH6qMgEZmMaBw/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1734556201647?e=2147483647&amp;v=beta&amp;t=u7UhVCyswBrZezY6_Yf1YQolO38XuATjf6mK15EOAXM)
 

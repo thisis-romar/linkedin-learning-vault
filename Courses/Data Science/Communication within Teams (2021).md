@@ -31,7 +31,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Data%20Science/Communication%20within%20Teams%20(2021).md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Data%20Science/Communication%20within%20Teams%20%282021%29.md)
 
 ![Communication within Teams (2021)](https://media.licdn.com/dms/image/v2/D560DAQGkd4XSc8lEuA/learning-public-crop_675_1200/B56ZsjzZQ9JsAY-/0/1765832234767?e=2147483647&amp;v=beta&amp;t=1VEiUC4YrzdkopgulpBvylkXJGNj-NAEhjDmCLr3Sic)
 

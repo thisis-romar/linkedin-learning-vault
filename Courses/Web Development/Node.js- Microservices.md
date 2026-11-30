@@ -37,7 +37,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Web%20Development/Node.js-%20Microservices.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Web%20Development/Node.js-%20Microservices.md)
 
 ![Node.js: Microservices](https://media.licdn.com/dms/image/v2/D560DAQGNhXwSHfVTTg/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1691165894653?e=2147483647&amp;v=beta&amp;t=ThnvpyREcLCGAomRfWZlgFSbTPHmqCrdrD-9g9rvjC4)
 

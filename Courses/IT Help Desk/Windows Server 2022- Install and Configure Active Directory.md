@@ -34,7 +34,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/IT%20Help%20Desk/Windows%20Server%202022-%20Install%20and%20Configure%20Active%20Directory.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/IT%20Help%20Desk/Windows%20Server%202022-%20Install%20and%20Configure%20Active%20Directory.md)
 
 ![Windows Server 2022: Install and Configure Active Directory](https://media.licdn.com/dms/image/v2/C560DAQHS95VNF_sS6Q/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1645812957022?e=2147483647&amp;v=beta&amp;t=9_R5PDYqDBuFaEKNi8h3T406eyycDLd8t0hoSMm-UBE)
 

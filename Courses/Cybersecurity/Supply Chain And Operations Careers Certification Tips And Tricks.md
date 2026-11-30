@@ -29,7 +29,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Cybersecurity/Supply%20Chain%20And%20Operations%20Careers%20Certification%20Tips%20And%20Tricks.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Cybersecurity/Supply%20Chain%20And%20Operations%20Careers%20Certification%20Tips%20And%20Tricks.md)
 
 ![Supply Chain And Operations Careers Certification Tips And Tricks](https://media.licdn.com/dms/image/v2/D560DAQEzD82BcxKqIg/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1707529774021?e=2147483647&amp;v=beta&amp;t=d_haMI8WqmYuIvSki9LnBjI_Aj-ZEpvpnLFSK252yts)
 

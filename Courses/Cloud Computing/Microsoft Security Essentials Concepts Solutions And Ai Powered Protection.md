@@ -30,7 +30,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Cloud%20Computing/Microsoft%20Security%20Essentials%20Concepts%20Solutions%20And%20Ai%20Powered%20Protection.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Cloud%20Computing/Microsoft%20Security%20Essentials%20Concepts%20Solutions%20And%20Ai%20Powered%20Protection.md)
 
 ![Microsoft Security Essentials Concepts Solutions And Ai Powered Protection](https://media.licdn.com/dms/image/v2/D4E0DAQGX31PuKYN17g/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1733343014640?e=2147483647&amp;v=beta&amp;t=gTX8GVRQt6L7GsJ6HhDOt613m5l7KSv-J8XO9cPDio8)
 

@@ -26,7 +26,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Software%20Development/Ux%20Foundations%20Interaction%20Design.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Software%20Development/Ux%20Foundations%20Interaction%20Design.md)
 
 ![Ux Foundations Interaction Design](https://media.licdn.com/dms/image/v2/C4E0DAQH1Qv7gLQA72g/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1629497577555?e=2147483647&amp;v=beta&amp;t=YJFTy1hB76mO1ocVwbLW6WL6S59o3Vp67KeVBa8LANQ)
 

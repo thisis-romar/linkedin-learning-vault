@@ -29,7 +29,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Artificial%20Intelligence%20(AI)/Linkedin%20Ai%20Academy%20Ai%20100%201%20Demystifying%20Ai.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Artificial%20Intelligence%20%28AI%29/Linkedin%20Ai%20Academy%20Ai%20100%201%20Demystifying%20Ai.md)
 
 ![Linkedin Ai Academy Ai 100 1 Demystifying Ai](https://media.licdn.com/dms/image/v2/D4D0DAQEa6pQza9mxrA/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1683072588848?e=2147483647&amp;v=beta&amp;t=DzVl8fz-lgBYke8LdDuUBY205-8YHT89bQSW_EoWCvI)
 

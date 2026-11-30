@@ -31,7 +31,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/IT%20Help%20Desk/Windows%2010-%20Manage%20and%20Maintain%20Windows%2010.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/IT%20Help%20Desk/Windows%2010-%20Manage%20and%20Maintain%20Windows%2010.md)
 
 ![Windows 10: Manage and Maintain Windows 10](https://media.licdn.com/dms/image/v2/C4E0DAQHwdHRPswHQiA/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1567185863433?e=2147483647&amp;v=beta&amp;t=hUu4PM6qHFfNLt9ghEmayyF5eaBIFw-CqrW5ii2uUg4)
 

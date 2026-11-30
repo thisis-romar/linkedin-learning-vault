@@ -33,7 +33,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Cloud%20Computing/Cloud%20Computing-%20Understanding%20Private%20Cloud%20Options.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Cloud%20Computing/Cloud%20Computing-%20Understanding%20Private%20Cloud%20Options.md)
 
 ![Cloud Computing: Understanding Private Cloud Options](https://media.licdn.com/dms/image/v2/D560DAQEKkyVHVPALVw/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1704746853666?e=2147483647&amp;v=beta&amp;t=hRX_zWYneCGfA3gHWcPhFndHP9cf5xNVYahG9OmOyTM)
 

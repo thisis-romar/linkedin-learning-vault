@@ -31,7 +31,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Cloud%20Computing/Microsoft%20Azure-%20Networking%20Concepts.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Cloud%20Computing/Microsoft%20Azure-%20Networking%20Concepts.md)
 
 ![Microsoft Azure: Networking Concepts](https://media.licdn.com/dms/image/v2/D4D0DAQELE3potnsyLw/learning-public-crop_675_1200/B4DZUG8kfyHAAY-/0/1739578297037?e=2147483647&amp;v=beta&amp;t=y-8pL_5JxCsyBK2ldz6GOnUL3h-7m1qXrQD8ktYPNcQ)
 

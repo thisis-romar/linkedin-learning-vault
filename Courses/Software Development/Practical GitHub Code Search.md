@@ -29,7 +29,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Software%20Development/Practical%20GitHub%20Code%20Search.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Software%20Development/Practical%20GitHub%20Code%20Search.md)
 
 ![Practical GitHub Code Search](https://media.licdn.com/dms/image/v2/D560DAQGVJmvT3cIOXg/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1684514017465?e=2147483647&amp;v=beta&amp;t=HeqmlkUlfTYVfy0lj9t6HQDFbnb_4Zuemu-fVdxy3S0)
 

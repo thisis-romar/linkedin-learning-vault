@@ -33,7 +33,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Artificial%20Intelligence%20(AI)/Using%20AI%20for%20Data-Driven%20Insights.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Artificial%20Intelligence%20%28AI%29/Using%20AI%20for%20Data-Driven%20Insights.md)
 
 ![Using AI for Data-Driven Insights](https://media.licdn.com/dms/image/v2/D4E0DAQFCHtm8r09Iqg/learning-public-crop_675_1200/B4EZUkeJdcGYAc-/0/1740073638469?e=2147483647&amp;v=beta&amp;t=uCM36FWZaAspdJrBPMQ8odaVC1U62jaItfTBltG7vtA)
 

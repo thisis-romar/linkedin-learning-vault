@@ -66,7 +66,7 @@ course_activity:
 created: '2026-05-03'
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Paths/DevOps/Learning%20Paths/Develop%20Your%20Skills%20as%20a%20Software%20Project%20Manager.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Paths/DevOps/Learning%20Paths/Develop%20Your%20Skills%20as%20a%20Software%20Project%20Manager.md)
 
 # Develop Your Skills as a Software Project Manager
 

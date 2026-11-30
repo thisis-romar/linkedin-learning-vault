@@ -32,7 +32,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Software%20Development/Advanced%20C-%20Language%20Features.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Software%20Development/Advanced%20C-%20Language%20Features.md)
 
 ![Advanced C#: Language Features](https://media.licdn.com/dms/image/v2/C4E0DAQGZRKLVLjW08A/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1661448132171?e=2147483647&amp;v=beta&amp;t=ohKgw-T9t0eODNybZqySudQaC5NRnE207Di0-UpJqdw)
 

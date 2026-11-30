@@ -36,7 +36,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Database%20Management/Building%20a%20Website%20with%20Node.js%20and%20Express.js.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Database%20Management/Building%20a%20Website%20with%20Node.js%20and%20Express.js.md)
 
 ![Building a Website with Node.js and Express.js](https://media.licdn.com/dms/image/v2/C560DAQHNu_2nM0E_OA/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1578674895854?e=2147483647&amp;v=beta&amp;t=iO17C7utFWESU09K9yMep2zfuYV8o3OVaaBJIGMHIBY)
 

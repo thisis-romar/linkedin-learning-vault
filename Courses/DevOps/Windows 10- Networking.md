@@ -26,7 +26,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/DevOps/Windows%2010-%20Networking.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/DevOps/Windows%2010-%20Networking.md)
 
 ![Windows 10: Networking](https://media.licdn.com/dms/image/v2/D560DAQG_rHbE8mg1-A/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1687392262501?e=2147483647&amp;v=beta&amp;t=OT3G-Lelt6QAGcvzRwovRqebCT_u0MRSFLLGoWikm2Q)
 

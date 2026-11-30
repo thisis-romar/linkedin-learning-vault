@@ -40,7 +40,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Data%20Science/Decision%20Intelligence.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Data%20Science/Decision%20Intelligence.md)
 
 ![Decision Intelligence](https://media.licdn.com/dms/image/v2/D560DAQHm5OeeZN1I6Q/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1693509050887?e=2147483647&amp;v=beta&amp;t=r6eUf8rJNh98Yv7OyU0wM9caTqxJ5_Q2HNg9nzzlsKs)
 

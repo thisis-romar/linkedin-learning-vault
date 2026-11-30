@@ -40,7 +40,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Data%20Science/Introduction%20to%20Data%20Warehouses.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Data%20Science/Introduction%20to%20Data%20Warehouses.md)
 
 ![Introduction to Data Warehouses](https://media.licdn.com/dms/image/v2/D560DAQEFPcdVUWRPlw/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1687299300554?e=2147483647&amp;v=beta&amp;t=2VHEbZZtyLZUhAgU_e8_SDFKsH78sYOJM2cFgpzlC74)
 

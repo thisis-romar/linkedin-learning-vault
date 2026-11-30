@@ -34,7 +34,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Artificial%20Intelligence%20(AI)/AI%20Pricing%20and%20ROI-%20A%20Technical%20Breakdown.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Artificial%20Intelligence%20%28AI%29/AI%20Pricing%20and%20ROI-%20A%20Technical%20Breakdown.md)
 
 ![AI Pricing and ROI: A Technical Breakdown](https://media.licdn.com/dms/image/v2/D560DAQHSc-vsuiJYPQ/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1713559196213?e=2147483647&amp;v=beta&amp;t=jrQ_pSoJFLYwKslcPPX7LN4VshrKsRPwXLVnk5X9TbE)
 

@@ -30,7 +30,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Artificial%20Intelligence%20(AI)/Data-Driven%20Decision-Making%20for%20Business%20Professionals.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Artificial%20Intelligence%20%28AI%29/Data-Driven%20Decision-Making%20for%20Business%20Professionals.md)
 
 ![Data-Driven Decision-Making for Business Professionals](https://media.licdn.com/dms/image/v2/C560DAQGvUxVuRicCfA/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1608048760194?e=2147483647&amp;v=beta&amp;t=zWIi1ii3M2oPnxEW5OAof8YIX7x7joYXf-dIMGg3U7g)
 

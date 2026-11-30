@@ -45,7 +45,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Cloud%20Computing/Cloud%20Computing%20Understanding%20Core%20Concepts.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Cloud%20Computing/Cloud%20Computing%20Understanding%20Core%20Concepts.md)
 
 ![Cloud Computing Understanding Core Concepts](https://media.licdn.com/dms/image/v2/D4D0DAQEwFKbg0l36uQ/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1709333281748?e=2147483647&amp;v=beta&amp;t=tsCvyq3rM_NwZPcd_67QInyeTsLjp8gEuaHbnYtIpF0)
 

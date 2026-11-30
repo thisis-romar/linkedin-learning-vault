@@ -43,7 +43,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Cloud%20Computing/Inclusive%20Tech-%20Conducting%20Humane%20Code%20Reviews.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Cloud%20Computing/Inclusive%20Tech-%20Conducting%20Humane%20Code%20Reviews.md)
 
 ![Inclusive Tech: Conducting Humane Code Reviews](https://media.licdn.com/dms/image/v2/C4E0DAQEXt2Yqz9B8XA/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1608238138221?e=2147483647&amp;v=beta&amp;t=BTj21OoXOSt-qTEiQU06d_XpOcKhoFR3SkfsN1XE-24)
 

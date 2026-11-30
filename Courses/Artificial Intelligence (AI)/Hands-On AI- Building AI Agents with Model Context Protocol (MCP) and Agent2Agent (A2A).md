@@ -33,7 +33,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Artificial%20Intelligence%20(AI)/Hands-On%20AI-%20Building%20AI%20Agents%20with%20Model%20Context%20Protocol%20(MCP)%20and%20Agent2Agent%20(A2A).md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Artificial%20Intelligence%20%28AI%29/Hands-On%20AI-%20Building%20AI%20Agents%20with%20Model%20Context%20Protocol%20%28MCP%29%20and%20Agent2Agent%20%28A2A%29.md)
 
 ![Hands-On AI: Building AI Agents with Model Context Protocol (MCP) and Agent2Agent (A2A)](https://media.licdn.com/dms/image/v2/D4E0DAQEk9eDDyM1BhA/learning-public-crop_675_1200/B4EZh7TqMEGoAY-/0/1754415408708?e=2147483647&amp;v=beta&amp;t=0dIpyFdMLLo4p4eAU1B14BV_ODp9xNq3_9Urb76tFBQ)
 

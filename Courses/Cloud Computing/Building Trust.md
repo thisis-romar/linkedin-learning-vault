@@ -27,7 +27,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Cloud%20Computing/Building%20Trust.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Cloud%20Computing/Building%20Trust.md)
 
 ![Building Trust](https://media.licdn.com/dms/image/v2/C560DAQE5r4OF5kAUqA/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1652379348816?e=2147483647&amp;v=beta&amp;t=6g5u8XgaGZhr0TAqeD0yEuT4Lg4T0y-LkHe_hgBZ7zc)
 

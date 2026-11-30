@@ -36,7 +36,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Cloud%20Computing/Advanced%20Data%20Engineering%20with%20Snowflake.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Cloud%20Computing/Advanced%20Data%20Engineering%20with%20Snowflake.md)
 
 ![Advanced Data Engineering with Snowflake](https://media.licdn.com/dms/image/v2/D4E0DAQHcUL6mia0odQ/learning-public-crop_675_1200/B4EZb0xBWkGUAY-/0/1747863214273?e=2147483647&amp;v=beta&amp;t=tpFwKtdR2I78724chmVsw5I26MTCH4ftslVpsZEJ844)
 

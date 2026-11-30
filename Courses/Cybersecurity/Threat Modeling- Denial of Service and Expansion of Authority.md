@@ -31,7 +31,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Cybersecurity/Threat%20Modeling-%20Denial%20of%20Service%20and%20Expansion%20of%20Authority.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Cybersecurity/Threat%20Modeling-%20Denial%20of%20Service%20and%20Expansion%20of%20Authority.md)
 
 ![Threat Modeling: Denial of Service and Expansion of Authority](https://media.licdn.com/dms/image/v2/C4E0DAQFIr3vQY5CyvA/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1613586528983?e=2147483647&amp;v=beta&amp;t=DRkj9GWD9ye8CT3SO9V4w75-Ynl6wFCy6PYluwknOhA)
 

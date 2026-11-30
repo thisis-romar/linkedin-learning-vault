@@ -35,7 +35,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Artificial%20Intelligence%20(AI)/GitHub%20Issues%20and%20Projects%20for%20Teams.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Artificial%20Intelligence%20%28AI%29/GitHub%20Issues%20and%20Projects%20for%20Teams.md)
 
 ![GitHub Issues and Projects for Teams](https://media.licdn.com/dms/image/v2/D560DAQEElWFICQNCyQ/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1666992103588?e=2147483647&amp;v=beta&amp;t=ePSrIK7-WfM0DlcgSucs0tLBH_MM58ORwNy6XV0Z4G4)
 

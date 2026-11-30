@@ -42,7 +42,7 @@ course_activity:
 created: '2026-05-03'
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Paths/Cloud%20Computing/Learning%20Paths/Infrastructure%20Management%20on%20AWS-%20Skills%20for%20Administrators.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Paths/Cloud%20Computing/Learning%20Paths/Infrastructure%20Management%20on%20AWS-%20Skills%20for%20Administrators.md)
 
 # Infrastructure Management on AWS: Skills for Administrators
 

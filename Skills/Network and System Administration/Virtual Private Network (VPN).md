@@ -14,7 +14,7 @@ tags:
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Skills/Network%20and%20System%20Administration/Virtual%20Private%20Network%20(VPN).md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Skills/Network%20and%20System%20Administration/Virtual%20Private%20Network%20%28VPN%29.md)
 
 # Virtual Private Network (VPN)
 

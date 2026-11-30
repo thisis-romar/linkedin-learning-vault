@@ -38,7 +38,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Cloud%20Computing/15%20Tips%20for%20Landing%20a%20Data%20Science%20Job.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Cloud%20Computing/15%20Tips%20for%20Landing%20a%20Data%20Science%20Job.md)
 
 ![15 Tips for Landing a Data Science Job](https://media.licdn.com/dms/image/v2/D560DAQFnP97nRX4AYA/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1703205476130?e=2147483647&amp;v=beta&amp;t=xnfD16OWf92TaIaeX1R8HOzhnDGOkIJk2cJcM_glu_k)
 

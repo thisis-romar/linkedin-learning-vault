@@ -34,7 +34,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/DevOps/How%20to%20Be%20an%20Agent%20Boss-%20Leading%20AI%20Agents%20at%20Work.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/DevOps/How%20to%20Be%20an%20Agent%20Boss-%20Leading%20AI%20Agents%20at%20Work.md)
 
 ![How to Be an Agent Boss: Leading AI Agents at Work](https://media.licdn.com/dms/image/v2/D4E0DAQEjaLbQibQykQ/learning-public-crop_675_1200/B4EZspW6tNHMAY-/0/1765925432505?e=2147483647&amp;v=beta&amp;t=OTmDX4mG7nfOaXYJtRgc__pj8FIXqHCxGDpq0hTHt8E)
 

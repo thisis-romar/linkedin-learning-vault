@@ -32,7 +32,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Database%20Management/Elasticsearch%20Essential%20Training%20(2023).md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Database%20Management/Elasticsearch%20Essential%20Training%20%282023%29.md)
 
 ![Elasticsearch Essential Training (2023)](https://media.licdn.com/dms/image/v2/D4D0DAQFQJGb3OwvKEQ/learning-public-crop_675_1200/B4DZX8rOjyHAAc-/0/1743700945448?e=2147483647&amp;v=beta&amp;t=hEAQ0rkVxHmzs45U1iyjYQAYvmfpLwxsmgc--r7z7mY)
 

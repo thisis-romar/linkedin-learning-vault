@@ -24,7 +24,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Data%20Science/Business%20Analysis%20Foundations-%20Strategy%20Analysis.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Data%20Science/Business%20Analysis%20Foundations-%20Strategy%20Analysis.md)
 
 ![Business Analysis Foundations: Strategy Analysis](https://media.licdn.com/dms/image/v2/C4D0DAQGzz1pbqyRJvw/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1648152857090?e=2147483647&amp;v=beta&amp;t=Xti_PpWnI7uQflbnH8UmjsrmPUi4Hy6ZtffzS52s1EI)
 

@@ -33,7 +33,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Data%20Science/Excel-%20Financial%20Functions%20in%20Depth.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Data%20Science/Excel-%20Financial%20Functions%20in%20Depth.md)
 
 ![Excel: Financial Functions in Depth](https://media.licdn.com/dms/image/v2/D4D0DAQGwreXlLP0Krg/learning-public-crop_675_1200/B4DZYXiDMdG4AY-/0/1744151524792?e=2147483647&amp;v=beta&amp;t=7McD0MndjNmoVh1FeFRBLt9hB3_YdDFf1fy1192Ng8Q)
 

@@ -40,7 +40,7 @@ course_activity:
 created: '2026-05-03'
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Paths/Artificial%20Intelligence%20(AI)/Professional%20Certificates/Career%20Essentials%20in%20Generative%20AI%20by%20Microsoft%20and%20LinkedIn.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Paths/Artificial%20Intelligence%20%28AI%29/Professional%20Certificates/Career%20Essentials%20in%20Generative%20AI%20by%20Microsoft%20and%20LinkedIn.md)
 
 # Career Essentials in Generative AI by Microsoft and LinkedIn
 

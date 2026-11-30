@@ -33,7 +33,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Data%20Science/Excel-%20PivotTables%20in%20Depth.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Data%20Science/Excel-%20PivotTables%20in%20Depth.md)
 
 ![Excel: PivotTables in Depth](https://media.licdn.com/dms/image/v2/D560DAQFP0D-6RPMJ7g/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1713474902781?e=2147483647&amp;v=beta&amp;t=qS1JZr7X_vXRTMrWoGnUlDKg8Z7GqiWNH80wCeiAHJs)
 

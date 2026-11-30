@@ -38,7 +38,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Artificial%20Intelligence%20(AI)/AI%20Orchestration-%20Validation%20and%20User%20Feedback%20and%20Performance%20Metrics.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Artificial%20Intelligence%20%28AI%29/AI%20Orchestration-%20Validation%20and%20User%20Feedback%20and%20Performance%20Metrics.md)
 
 ![AI Orchestration: Validation and User Feedback and Performance Metrics](https://media.licdn.com/dms/image/v2/D4E0DAQHyS4nS85rA4g/learning-public-crop_675_1200/B4EZXYz8qNHgAc-/0/1743099252030?e=2147483647&amp;v=beta&amp;t=YxTJxwwg6wJZztD81ut9mtz07Pv609aCBQfU7V_wvbQ)
 

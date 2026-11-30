@@ -23,7 +23,7 @@ course_count: 38
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Glossary/Concept/Local%20Area%20Network%20(LAN).md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Glossary/Concept/Local%20Area%20Network%20%28LAN%29.md)
 
 # Local Area Network (LAN)
 

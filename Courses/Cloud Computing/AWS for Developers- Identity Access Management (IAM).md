@@ -34,7 +34,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Cloud%20Computing/AWS%20for%20Developers-%20Identity%20Access%20Management%20(IAM).md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Cloud%20Computing/AWS%20for%20Developers-%20Identity%20Access%20Management%20%28IAM%29.md)
 
 ![AWS for Developers: Identity Access Management (IAM)](https://media.licdn.com/dms/image/v2/C4E0DAQE3sS7Ro4Oy5g/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1572024654940?e=2147483647&amp;v=beta&amp;t=9yFj2wOC1028BMaP7wDdf5lFrzzlprNEricjouOc4os)
 

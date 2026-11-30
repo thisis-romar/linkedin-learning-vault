@@ -31,7 +31,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Cybersecurity/Creating%20A%20Culture%20Of%20Privacy.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Cybersecurity/Creating%20A%20Culture%20Of%20Privacy.md)
 
 ![Creating A Culture Of Privacy](https://media.licdn.com/dms/image/v2/C4E0DAQHwCbFZsfziTA/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1567112429138?e=2147483647&amp;v=beta&amp;t=YQujamArcO0YmtVs6Uf-oVu_zBWH7xsh7WOF0QhJMfU)
 

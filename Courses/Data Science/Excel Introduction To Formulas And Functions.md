@@ -34,7 +34,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Data%20Science/Excel%20Introduction%20To%20Formulas%20And%20Functions.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Data%20Science/Excel%20Introduction%20To%20Formulas%20And%20Functions.md)
 
 ![Excel Introduction To Formulas And Functions](https://media.licdn.com/dms/image/v2/D4E0DAQEfshAM47JHag/learning-public-crop_675_1200/B4EZka3zGaIQAY-/0/1757092459593?e=2147483647&amp;v=beta&amp;t=hItNh8pzjXChkzLwar3_KVO6p1qm0rU-bZoPH-UMQxo)
 

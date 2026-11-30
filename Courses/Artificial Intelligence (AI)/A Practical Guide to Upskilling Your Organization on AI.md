@@ -33,7 +33,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Artificial%20Intelligence%20(AI)/A%20Practical%20Guide%20to%20Upskilling%20Your%20Organization%20on%20AI.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Artificial%20Intelligence%20%28AI%29/A%20Practical%20Guide%20to%20Upskilling%20Your%20Organization%20on%20AI.md)
 
 ![A Practical Guide to Upskilling Your Organization on AI](https://media.licdn.com/dms/image/v2/D4D0DAQHf7b_qQ2iYNg/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1714681644931?e=2147483647&amp;v=beta&amp;t=ST-SgJnVWuIDjjpVmrYYspSCRdGqlP8kLoa-n7-2Hd4)
 

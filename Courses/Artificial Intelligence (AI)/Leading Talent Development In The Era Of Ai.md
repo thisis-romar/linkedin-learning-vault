@@ -31,7 +31,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Artificial%20Intelligence%20(AI)/Leading%20Talent%20Development%20In%20The%20Era%20Of%20Ai.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Artificial%20Intelligence%20%28AI%29/Leading%20Talent%20Development%20In%20The%20Era%20Of%20Ai.md)
 
 ![Leading Talent Development In The Era Of Ai](https://media.licdn.com/dms/image/v2/D4D0DAQG5c6ZrXIiTJw/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1736201005211?e=2147483647&amp;v=beta&amp;t=1Cu2Q3eP1DTYS_KrknA9Qyd6A7EM1w_n8v7kyfrQH6Y)
 

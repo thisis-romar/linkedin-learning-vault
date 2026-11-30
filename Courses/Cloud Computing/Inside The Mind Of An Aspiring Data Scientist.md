@@ -32,7 +32,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Cloud%20Computing/Inside%20The%20Mind%20Of%20An%20Aspiring%20Data%20Scientist.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Cloud%20Computing/Inside%20The%20Mind%20Of%20An%20Aspiring%20Data%20Scientist.md)
 
 ![Inside The Mind Of An Aspiring Data Scientist](https://media.licdn.com/dms/image/v2/C560DAQHEzwxGNN3Ltw/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1640287454194?e=2147483647&amp;v=beta&amp;t=O0tERLWf6g8rSWUUPkffXgkRQ-Jy_M1x6g5-6fybiKA)
 

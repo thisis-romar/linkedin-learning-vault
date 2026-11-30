@@ -33,7 +33,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Web%20Development/Advanced%20Responsive%20Layouts%20with%20CSS%20Flexbox.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Web%20Development/Advanced%20Responsive%20Layouts%20with%20CSS%20Flexbox.md)
 
 ![Advanced Responsive Layouts with CSS Flexbox](https://media.licdn.com/dms/image/v2/C4E0DAQHCgk8qhAKWLQ/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1567117960994?e=2147483647&amp;v=beta&amp;t=xnZd_KNUpkZnUpNnG_V4fZRpJiYTSW3rZeV0-2pNDrE)
 

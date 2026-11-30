@@ -23,7 +23,7 @@ course_count: 108
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Glossary/Concept/Human%20Resources%20(HR).md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Glossary/Concept/Human%20Resources%20%28HR%29.md)
 
 # Human Resources (HR)
 

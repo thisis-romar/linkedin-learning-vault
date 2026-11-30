@@ -35,7 +35,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Software%20Development/Microsoft%20Cloud%20for%20Sustainability-%20ESG%20and%20the%20Future%20of%20Business.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Software%20Development/Microsoft%20Cloud%20for%20Sustainability-%20ESG%20and%20the%20Future%20of%20Business.md)
 
 ![Microsoft Cloud for Sustainability: ESG and the Future of Business](https://media.licdn.com/dms/image/v2/D4D0DAQF8fXDgvGM_3w/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1698355914512?e=2147483647&amp;v=beta&amp;t=cwci9BGop_m47ngJI-X4I8Lb6DpI86EdWeDtbE2KuaE)
 

@@ -31,7 +31,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Data%20Science/Business%20Benefits%20Realization%20Foundations.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Data%20Science/Business%20Benefits%20Realization%20Foundations.md)
 
 ![Business Benefits Realization Foundations](https://media.licdn.com/dms/image/v2/C560DAQEftwhpC1Dlaw/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1627665194602?e=2147483647&amp;v=beta&amp;t=XWRiVdzQYGU5HRbUKxgwhI58zVgVCxhx2eMyS-u8srE)
 

@@ -39,7 +39,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Network%20and%20System%20Administration/Windows%2010%20for%20IT%20Support-%20Troubleshooting%20Basics.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Network%20and%20System%20Administration/Windows%2010%20for%20IT%20Support-%20Troubleshooting%20Basics.md)
 
 ![Windows 10 for IT Support: Troubleshooting Basics](https://media.licdn.com/dms/image/v2/C560DAQE7k6yBQxLEgA/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1662757917918?e=2147483647&amp;v=beta&amp;t=zUn6uY6Sr5rEU6X8nrwZJbBd-vVzfdQK10L8nzneUPU)
 

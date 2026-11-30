@@ -37,7 +37,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Artificial%20Intelligence%20(AI)/Artificial%20Intelligence%20Foundations%20Thinking%20Machines.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Artificial%20Intelligence%20%28AI%29/Artificial%20Intelligence%20Foundations%20Thinking%20Machines.md)
 
 ![Artificial Intelligence Foundations Thinking Machines](https://media.licdn.com/dms/image/v2/C4E0DAQH_lvOT-IOyUg/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1567117532637?e=2147483647&amp;v=beta&amp;t=ue4Lke0c1Q2rHgb0V-8cXg6NxUvRdk5_MYQ6qUIAVKI)
 

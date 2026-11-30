@@ -34,7 +34,7 @@ course_activity:
 created: '2026-05-03'
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Paths/Data%20Science/Professional%20Certificates/C%2B%2B%20Programming%20Professional%20Certificate%20by%20OpenEDG%20C%2B%2B%20Institute.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Paths/Data%20Science/Professional%20Certificates/C%2B%2B%20Programming%20Professional%20Certificate%20by%20OpenEDG%20C%2B%2B%20Institute.md)
 
 # C++ Programming Professional Certificate by OpenEDG C++ Institute
 

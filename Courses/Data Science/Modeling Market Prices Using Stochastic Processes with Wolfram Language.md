@@ -33,7 +33,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Data%20Science/Modeling%20Market%20Prices%20Using%20Stochastic%20Processes%20with%20Wolfram%20Language.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Data%20Science/Modeling%20Market%20Prices%20Using%20Stochastic%20Processes%20with%20Wolfram%20Language.md)
 
 ![Modeling Market Prices Using Stochastic Processes with Wolfram Language](https://media.licdn.com/dms/image/v2/D560DAQFTrSYvOvR1oQ/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1704408406387?e=2147483647&amp;v=beta&amp;t=nqR14K2P2k35YMPJjzY2M6DR8P7iYTKLlsz9JS50pWE)
 

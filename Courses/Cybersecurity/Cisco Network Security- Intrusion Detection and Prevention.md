@@ -34,7 +34,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Cybersecurity/Cisco%20Network%20Security-%20Intrusion%20Detection%20and%20Prevention.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Cybersecurity/Cisco%20Network%20Security-%20Intrusion%20Detection%20and%20Prevention.md)
 
 ![Cisco Network Security: Intrusion Detection and Prevention](https://media.licdn.com/dms/image/v2/D560DAQG1vtyyLeTG2A/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1729286464784?e=2147483647&amp;v=beta&amp;t=4VAHjGihDDel4T21azKtoLMbUF6FTYg_n2-ftVBdCpU)
 

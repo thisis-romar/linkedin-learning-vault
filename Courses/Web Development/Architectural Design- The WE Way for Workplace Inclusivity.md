@@ -24,7 +24,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Web%20Development/Architectural%20Design-%20The%20WE%20Way%20for%20Workplace%20Inclusivity.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Web%20Development/Architectural%20Design-%20The%20WE%20Way%20for%20Workplace%20Inclusivity.md)
 
 ![Architectural Design: The WE Way for Workplace Inclusivity](https://media.licdn.com/dms/image/v2/C4E0DAQH37xomOSGTdA/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1628537873516?e=2147483647&amp;v=beta&amp;t=gUgZL9L07c6aMiF2wH-CtRXlqOn3yFX-bAn2qJzbdyg)
 

@@ -42,7 +42,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Data%20Science/Complete%20Guide%20to%20Data%20Lakes%20and%20Lakehouses.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Data%20Science/Complete%20Guide%20to%20Data%20Lakes%20and%20Lakehouses.md)
 
 ![Complete Guide to Data Lakes and Lakehouses](https://media.licdn.com/dms/image/v2/D4E0DAQElOqYYEDkjrA/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1723753479181?e=2147483647&amp;v=beta&amp;t=wBOLtenTAKhLM4I2eXPz02P3sfkYp8m3Z_q6folBx0g)
 

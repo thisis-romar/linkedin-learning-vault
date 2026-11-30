@@ -31,7 +31,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Data%20Science/Nano%20Tips%20for%20Using%20Generative%20AI%20Tools%20for%20Better%20Marketing%20Outcomes%20with%20Joanna%20Yung.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Data%20Science/Nano%20Tips%20for%20Using%20Generative%20AI%20Tools%20for%20Better%20Marketing%20Outcomes%20with%20Joanna%20Yung.md)
 
 ![Nano Tips for Using Generative AI Tools for Better Marketing Outcomes with Joanna Yung](https://media.licdn.com/dms/image/v2/C4E0DAQEpDMQdfqEIWw/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1677531910541?e=2147483647&amp;v=beta&amp;t=D4_99Kv1L_lx_mfc_eyHxQUV9aX7OzRaZrFcrjLSxQ4)
 

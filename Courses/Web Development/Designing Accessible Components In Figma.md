@@ -33,7 +33,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Web%20Development/Designing%20Accessible%20Components%20In%20Figma.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Web%20Development/Designing%20Accessible%20Components%20In%20Figma.md)
 
 ![Designing Accessible Components In Figma](https://media.licdn.com/dms/image/v2/C560DAQFwb1J1h7dTIA/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1668634087377?e=2147483647&amp;v=beta&amp;t=zc0jEsWGPGCatR_URS6J0b1H1X_ubBn6p0I8imSzZQ0)
 

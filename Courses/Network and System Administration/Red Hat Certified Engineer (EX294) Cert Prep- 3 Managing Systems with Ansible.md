@@ -31,7 +31,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Network%20and%20System%20Administration/Red%20Hat%20Certified%20Engineer%20(EX294)%20Cert%20Prep-%203%20Managing%20Systems%20with%20Ansible.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Network%20and%20System%20Administration/Red%20Hat%20Certified%20Engineer%20%28EX294%29%20Cert%20Prep-%203%20Managing%20Systems%20with%20Ansible.md)
 
 ![Red Hat Certified Engineer (EX294) Cert Prep: 3 Managing Systems with Ansible](https://media.licdn.com/dms/image/v2/C4E0DAQGuseBEfggfSQ/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1599103236612?e=2147483647&amp;v=beta&amp;t=YZdUxVefTZZS9vAHEjL8giaWWsaeRMwN6bk3XdU7wok)
 

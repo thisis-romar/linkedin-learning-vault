@@ -31,7 +31,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Artificial%20Intelligence%20(AI)/Developing%20A%20Learning%20Mindset%20In%20The%20Age%20Of%20Ai.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Artificial%20Intelligence%20%28AI%29/Developing%20A%20Learning%20Mindset%20In%20The%20Age%20Of%20Ai.md)
 
 ![Developing A Learning Mindset In The Age Of Ai](https://media.licdn.com/dms/image/v2/D4D0DAQHOd4vNIFfMGA/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1734990669720?e=2147483647&amp;v=beta&amp;t=lFCP7V6EtHWT6xelZFY9Zv_VMQCQm_G-d4SgAn3JSRk)
 

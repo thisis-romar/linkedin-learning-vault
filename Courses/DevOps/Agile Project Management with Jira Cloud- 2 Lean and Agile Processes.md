@@ -33,7 +33,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/DevOps/Agile%20Project%20Management%20with%20Jira%20Cloud-%202%20Lean%20and%20Agile%20Processes.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/DevOps/Agile%20Project%20Management%20with%20Jira%20Cloud-%202%20Lean%20and%20Agile%20Processes.md)
 
 ![Agile Project Management with Jira Cloud: 2 Lean and Agile Processes](https://media.licdn.com/dms/image/v2/C560DAQGGdkDCjLEj2g/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1633625073088?e=2147483647&amp;v=beta&amp;t=bDnjhfMJIalKjrKy7KK_TiIkbIA3u_PMqiZVxoQpqz0)
 

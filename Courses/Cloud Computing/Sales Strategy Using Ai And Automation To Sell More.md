@@ -33,7 +33,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Cloud%20Computing/Sales%20Strategy%20Using%20Ai%20And%20Automation%20To%20Sell%20More.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Cloud%20Computing/Sales%20Strategy%20Using%20Ai%20And%20Automation%20To%20Sell%20More.md)
 
 ![Sales Strategy Using Ai And Automation To Sell More](https://media.licdn.com/dms/image/v2/C560DAQE-9rqSlk6GjQ/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1668541619167?e=2147483647&amp;v=beta&amp;t=7XMO7GxaaMdkJs24QE9SqnurVDjVpnqCX9RnCnsOtck)
 

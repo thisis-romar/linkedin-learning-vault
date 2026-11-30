@@ -32,7 +32,7 @@ course_activity:
 created: '2026-05-03'
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Paths/Artificial%20Intelligence%20(AI)/Professional%20Certificates/Vector%20Databases%20Professional%20Certificate%20by%20Weaviate.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Paths/Artificial%20Intelligence%20%28AI%29/Professional%20Certificates/Vector%20Databases%20Professional%20Certificate%20by%20Weaviate.md)
 
 # Vector Databases Professional Certificate by Weaviate
 

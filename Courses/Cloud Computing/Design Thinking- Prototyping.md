@@ -30,7 +30,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Cloud%20Computing/Design%20Thinking-%20Prototyping.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Cloud%20Computing/Design%20Thinking-%20Prototyping.md)
 
 ![Design Thinking: Prototyping](https://media.licdn.com/dms/image/v2/D4E0DAQFnmWEQxA_7lQ/learning-public-crop_675_1200/B4EZXY1Q0aHcAc-/0/1743099596403?e=2147483647&amp;v=beta&amp;t=nahos6MPhSjcXKEEn6QKxFdPjxTN8iWeAqnT2JIhaPg)
 

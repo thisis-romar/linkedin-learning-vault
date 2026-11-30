@@ -36,7 +36,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Artificial%20Intelligence%20(AI)/Generative%20AI%20and%20Workplace%20Transformation.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Artificial%20Intelligence%20%28AI%29/Generative%20AI%20and%20Workplace%20Transformation.md)
 
 ![Generative AI and Workplace Transformation](https://media.licdn.com/dms/image/v2/D560DAQHvr9oHzs2ycA/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1694210060904?e=2147483647&amp;v=beta&amp;t=_B1m1PyegaOAZZNNhPO-B-6sYltHkiVnOWCkZeuCFQg)
 

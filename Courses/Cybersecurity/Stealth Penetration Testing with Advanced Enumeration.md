@@ -31,7 +31,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Cybersecurity/Stealth%20Penetration%20Testing%20with%20Advanced%20Enumeration.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Cybersecurity/Stealth%20Penetration%20Testing%20with%20Advanced%20Enumeration.md)
 
 ![Stealth Penetration Testing with Advanced Enumeration](https://media.licdn.com/dms/image/v2/C560DAQF--sp2TBlPVg/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1659468133021?e=2147483647&amp;v=beta&amp;t=5YHXjp08o_mpfV5X4-FzNlPgmEJg5aEKwJaPflgQZK0)
 

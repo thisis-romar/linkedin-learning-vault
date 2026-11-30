@@ -34,7 +34,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Cloud%20Computing/Azure%20Quick%20Tips%20for%20Developers.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Cloud%20Computing/Azure%20Quick%20Tips%20for%20Developers.md)
 
 ![Azure Quick Tips for Developers](https://media.licdn.com/dms/image/v2/C4E0DAQFm71t-4Ap50w/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1662051741994?e=2147483647&amp;v=beta&amp;t=b3v-XlYbIf5HQSqlQRTch4H6z-nwkkRr924kGBXs74s)
 

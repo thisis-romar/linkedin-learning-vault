@@ -38,7 +38,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Artificial%20Intelligence%20(AI)/Gpt%20Foundations%20Building%20Ai%20Powered%20Apps.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Artificial%20Intelligence%20%28AI%29/Gpt%20Foundations%20Building%20Ai%20Powered%20Apps.md)
 
 ![Gpt Foundations Building Ai Powered Apps](https://media.licdn.com/dms/image/v2/D4E0DAQF8Rldj7AptpA/learning-public-crop_675_1200/B4EZfwRMnOHgAY-/0/1752082730236?e=2147483647&amp;v=beta&amp;t=6pv0Tr99EIJLxxqzeyE-RiTN2Timz4oj1teISKQl-Vw)
 

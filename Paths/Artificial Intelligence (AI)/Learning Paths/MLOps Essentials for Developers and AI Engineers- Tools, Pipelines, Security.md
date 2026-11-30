@@ -62,7 +62,7 @@ course_activity:
 created: '2026-05-03'
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Paths/Artificial%20Intelligence%20(AI)/Learning%20Paths/MLOps%20Essentials%20for%20Developers%20and%20AI%20Engineers-%20Tools%2C%20Pipelines%2C%20Security.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Paths/Artificial%20Intelligence%20%28AI%29/Learning%20Paths/MLOps%20Essentials%20for%20Developers%20and%20AI%20Engineers-%20Tools%2C%20Pipelines%2C%20Security.md)
 
 # MLOps Essentials for Developers and AI Engineers: Tools, Pipelines, Security
 

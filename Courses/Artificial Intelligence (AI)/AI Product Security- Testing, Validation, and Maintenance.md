@@ -35,7 +35,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Artificial%20Intelligence%20(AI)/AI%20Product%20Security-%20Testing%2C%20Validation%2C%20and%20Maintenance.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Artificial%20Intelligence%20%28AI%29/AI%20Product%20Security-%20Testing%2C%20Validation%2C%20and%20Maintenance.md)
 
 ![AI Product Security: Testing, Validation, and Maintenance](https://media.licdn.com/dms/image/v2/D4E0DAQGu4bPC5fagBQ/learning-public-crop_675_1200/B4EZUFbQZaGgAY-/0/1739552786889?e=2147483647&amp;v=beta&amp;t=raI-sRcW-tcuij59L1dLZ4_BOO9GxEuru25rWkW44r0)
 

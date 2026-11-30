@@ -42,7 +42,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Artificial%20Intelligence%20(AI)/Generative%20AI%20and%20Predictive%20AI%20in%20the%20Cloud-%20Foundational%20Concepts%20and%20Scenarios.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Artificial%20Intelligence%20%28AI%29/Generative%20AI%20and%20Predictive%20AI%20in%20the%20Cloud-%20Foundational%20Concepts%20and%20Scenarios.md)
 
 ![Generative AI and Predictive AI in the Cloud: Foundational Concepts and Scenarios](https://media.licdn.com/dms/image/v2/D4E0DAQG8SRKy6oi9eA/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1710365347968?e=2147483647&amp;v=beta&amp;t=4BOniFSQUgwfdkxKUHrRDvYWUeAKBlVP5nMZDqm7yN0)
 

@@ -32,7 +32,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Cybersecurity/Ethical%20Hacking-%20Social%20Engineering.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Cybersecurity/Ethical%20Hacking-%20Social%20Engineering.md)
 
 ![Ethical Hacking: Social Engineering](https://media.licdn.com/dms/image/v2/C4E0DAQHdtwBvHAVNRQ/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1576191498892?e=2147483647&amp;v=beta&amp;t=XxAiyGRjlC0IB4NYHn-HRjfkuU_Mn0QO6ZNsprUnFlM)
 

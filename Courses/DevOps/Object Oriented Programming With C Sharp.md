@@ -32,7 +32,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/DevOps/Object%20Oriented%20Programming%20With%20C%20Sharp.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/DevOps/Object%20Oriented%20Programming%20With%20C%20Sharp.md)
 
 ![Object Oriented Programming With C Sharp](https://media.licdn.com/dms/image/v2/C4D0DAQGKWU3GX_YEGA/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1670017170734?e=2147483647&amp;v=beta&amp;t=b8FGcliiH_m3b1RKNbS_mTA7QoOETpP4ws0LWmlyyNs)
 

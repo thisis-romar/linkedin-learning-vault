@@ -30,7 +30,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Artificial%20Intelligence%20(AI)/How%20to%20Research%20and%20Write%20Using%20Generative%20AI%20Tools%20(2023).md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Artificial%20Intelligence%20%28AI%29/How%20to%20Research%20and%20Write%20Using%20Generative%20AI%20Tools%20%282023%29.md)
 
 ![How to Research and Write Using Generative AI Tools (2023)](https://media.licdn.com/dms/image/v2/D4D0DAQGRVgFGz6l45Q/learning-public-crop_675_1200/B4DZetChgfGYAo-/0/1750954809893?e=2147483647&amp;v=beta&amp;t=TJ6sPVbcoQaa8GJ6bcsyVHAYnXoRimZjxndD2O3CR3U)
 

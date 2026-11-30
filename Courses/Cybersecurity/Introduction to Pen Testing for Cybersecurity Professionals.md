@@ -31,7 +31,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Cybersecurity/Introduction%20to%20Pen%20Testing%20for%20Cybersecurity%20Professionals.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Cybersecurity/Introduction%20to%20Pen%20Testing%20for%20Cybersecurity%20Professionals.md)
 
 ![Introduction to Pen Testing for Cybersecurity Professionals](https://media.licdn.com/dms/image/v2/C4E0DAQEga5DedSCCqA/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1675979486651?e=2147483647&amp;v=beta&amp;t=_3DOw3h4aRFdaPOGdhjd1Xm4fVL03-WFlyps9eXi904)
 

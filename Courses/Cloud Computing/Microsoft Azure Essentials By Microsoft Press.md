@@ -25,7 +25,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Cloud%20Computing/Microsoft%20Azure%20Essentials%20By%20Microsoft%20Press.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Cloud%20Computing/Microsoft%20Azure%20Essentials%20By%20Microsoft%20Press.md)
 
 ![Microsoft Azure Essentials By Microsoft Press](https://media.licdn.com/dms/image/v2/D560DAQGSgnRij8uY0g/learning-public-crop_675_1200/B56ZwvIMJAGUAY-/0/1770317202367?e=2147483647&amp;v=beta&amp;t=4dySCTQZ-MpS6K1Pyhf8S18SdPP1mpx6nS4xCYdoT84)
 

@@ -34,7 +34,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Software%20Development/Advanced%20Python-%20Practical%20Database%20Examples.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Software%20Development/Advanced%20Python-%20Practical%20Database%20Examples.md)
 
 ![Advanced Python: Practical Database Examples](https://media.licdn.com/dms/image/v2/D560DAQGTOqAc5WFE5g/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1683311050722?e=2147483647&amp;v=beta&amp;t=gDIBPsu4C6-ge6rqmOrATTut_YekAZGbkQiCxpWChZg)
 

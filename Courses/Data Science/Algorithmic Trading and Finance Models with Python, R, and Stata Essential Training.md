@@ -38,7 +38,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Data%20Science/Algorithmic%20Trading%20and%20Finance%20Models%20with%20Python%2C%20R%2C%20and%20Stata%20Essential%20Training.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Data%20Science/Algorithmic%20Trading%20and%20Finance%20Models%20with%20Python%2C%20R%2C%20and%20Stata%20Essential%20Training.md)
 
 ![Algorithmic Trading and Finance Models with Python, R, and Stata Essential Training](https://media.licdn.com/dms/image/v2/D4D0DAQFJgcd_nDs-ZA/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1734050016906?e=2147483647&amp;v=beta&amp;t=79J1t0-36oNhMLV5sYIdY-ekFsjwXACDBe2WuasezcQ)
 

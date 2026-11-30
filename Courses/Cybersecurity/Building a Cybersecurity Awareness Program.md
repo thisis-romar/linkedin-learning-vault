@@ -33,7 +33,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Cybersecurity/Building%20a%20Cybersecurity%20Awareness%20Program.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Cybersecurity/Building%20a%20Cybersecurity%20Awareness%20Program.md)
 
 ![Building a Cybersecurity Awareness Program](https://media.licdn.com/dms/image/v2/D560DAQGm5ZqP9Mh3Eg/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1703199238629?e=2147483647&amp;v=beta&amp;t=of5PDyD901Ye3RrFUoxVTTIC_Jcy7cLIpHLcEGIRDnM)
 

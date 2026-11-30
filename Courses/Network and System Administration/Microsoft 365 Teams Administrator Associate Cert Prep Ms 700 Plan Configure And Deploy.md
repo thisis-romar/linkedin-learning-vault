@@ -29,7 +29,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Network%20and%20System%20Administration/Microsoft%20365%20Teams%20Administrator%20Associate%20Cert%20Prep%20Ms%20700%20Plan%20Configure%20And%20Deploy.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Network%20and%20System%20Administration/Microsoft%20365%20Teams%20Administrator%20Associate%20Cert%20Prep%20Ms%20700%20Plan%20Configure%20And%20Deploy.md)
 
 ![Microsoft 365 Teams Administrator Associate Cert Prep Ms 700 Plan Configure And Deploy](https://media.licdn.com/dms/image/v2/C560DAQGd0LwOE0tQbw/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1636570299215?e=2147483647&amp;v=beta&amp;t=QI9RYwyqdsuKcscTsADd_Sq7YMolFN55PMM8iEntHh4)
 

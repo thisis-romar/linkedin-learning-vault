@@ -39,7 +39,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Cloud%20Computing/Accelerate%20Your%20Developer%20Career.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Cloud%20Computing/Accelerate%20Your%20Developer%20Career.md)
 
 ![Accelerate Your Developer Career](https://media.licdn.com/dms/image/v2/C560DAQGhircV8uPN0g/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1631036965360?e=2147483647&amp;v=beta&amp;t=DE-VA5L7ato_zqgW0Ch-ncELVNI_Uis2O092EKdFjGs)
 

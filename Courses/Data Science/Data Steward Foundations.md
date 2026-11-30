@@ -37,7 +37,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Data%20Science/Data%20Steward%20Foundations.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Data%20Science/Data%20Steward%20Foundations.md)
 
 ![Data Steward Foundations](https://media.licdn.com/dms/image/v2/C560DAQE6ppB-UXs8LA/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1626889867307?e=2147483647&amp;v=beta&amp;t=WX-_UU79GUX6cycjtM-RDzGBuP28LzGfUENADzKQQMI)
 

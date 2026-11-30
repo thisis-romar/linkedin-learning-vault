@@ -31,7 +31,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Data%20Science/Marketing%20Analytics-%20Setting%20and%20Measuring%20KPIs.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Data%20Science/Marketing%20Analytics-%20Setting%20and%20Measuring%20KPIs.md)
 
 ![Marketing Analytics: Setting and Measuring KPIs](https://media.licdn.com/dms/image/v2/D4D0DAQFXCwcmJUsy3A/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1731546873347?e=2147483647&amp;v=beta&amp;t=kJVc6Q_Cbk_i_g6g5OY5_kRFURdSZy85fGhDCpcNjw4)
 

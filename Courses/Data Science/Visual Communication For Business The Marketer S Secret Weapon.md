@@ -25,7 +25,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Data%20Science/Visual%20Communication%20For%20Business%20The%20Marketer%20S%20Secret%20Weapon.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Data%20Science/Visual%20Communication%20For%20Business%20The%20Marketer%20S%20Secret%20Weapon.md)
 
 ![Visual Communication For Business The Marketer S Secret Weapon](https://media.licdn.com/dms/image/v2/C4E0DAQEQmHk42Mg1XQ/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1568066589245?e=2147483647&amp;v=beta&amp;t=WmfKX3z0fZgJMqmPNgnUSdDQ3bOOd97ZM19H9E6aZFI)
 

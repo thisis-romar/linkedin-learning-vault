@@ -35,7 +35,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/DevOps/Creating%20Your%20IT%20Strategy.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/DevOps/Creating%20Your%20IT%20Strategy.md)
 
 ![Creating Your IT Strategy](https://media.licdn.com/dms/image/v2/C4D0DAQF-ya9njt1iAg/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1589403154535?e=2147483647&amp;v=beta&amp;t=gpL-56UnJeWPsueTMhulpwIDTWMUZhLULVmw2yd5kC8)
 

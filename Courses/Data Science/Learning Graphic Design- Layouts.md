@@ -31,7 +31,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Data%20Science/Learning%20Graphic%20Design-%20Layouts.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Data%20Science/Learning%20Graphic%20Design-%20Layouts.md)
 
 ![Learning Graphic Design: Layouts](https://media.licdn.com/dms/image/v2/C4E0DAQFSyLvxM3X1JA/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1568665588911?e=2147483647&amp;v=beta&amp;t=2jQMSsESaQYw-ic8uBRZ61imxXMSSev3RqHY6xLsN6A)
 

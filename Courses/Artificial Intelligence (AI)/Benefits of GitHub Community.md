@@ -30,7 +30,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Artificial%20Intelligence%20(AI)/Benefits%20of%20GitHub%20Community.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Artificial%20Intelligence%20%28AI%29/Benefits%20of%20GitHub%20Community.md)
 
 ![Benefits of GitHub Community](https://media.licdn.com/dms/image/v2/D4D0DAQF9w67FF89rCQ/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1696284079755?e=2147483647&amp;v=beta&amp;t=9882xBlULltpeTV7Lbj0kARTmwruz41rq94XAUzzYCE)
 

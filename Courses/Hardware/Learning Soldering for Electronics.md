@@ -31,7 +31,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Hardware/Learning%20Soldering%20for%20Electronics.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Hardware/Learning%20Soldering%20for%20Electronics.md)
 
 ![Learning Soldering for Electronics](https://media.licdn.com/dms/image/v2/C560DAQH4mqsGPqM91w/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1604516665249?e=2147483647&amp;v=beta&amp;t=vk0pgvdYEROrHm4u27O4yXWrgPmvR9UAofkrULRafdA)
 

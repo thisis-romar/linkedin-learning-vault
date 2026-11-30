@@ -58,7 +58,7 @@ course_activity:
 created: '2026-05-03'
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Paths/Database%20Management/Learning%20Paths/Advance%20Your%20MS%20SQL%20Server%20Skills.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Paths/Database%20Management/Learning%20Paths/Advance%20Your%20MS%20SQL%20Server%20Skills.md)
 
 # Advance Your MS SQL Server Skills
 

@@ -31,7 +31,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Data%20Science/Reading%20Corporate%20Financial%20Statements.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Data%20Science/Reading%20Corporate%20Financial%20Statements.md)
 
 ![Reading Corporate Financial Statements](https://media.licdn.com/dms/image/v2/C4E0DAQGppR-5xOfs1Q/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1616615611487?e=2147483647&amp;v=beta&amp;t=J1MJf3v_FV49f2mKjYb6TZ95wpYDR6AkRQIVy32lRYk)
 

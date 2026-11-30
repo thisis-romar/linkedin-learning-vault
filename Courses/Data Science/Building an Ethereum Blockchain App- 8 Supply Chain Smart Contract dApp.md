@@ -40,7 +40,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Data%20Science/Building%20an%20Ethereum%20Blockchain%20App-%208%20Supply%20Chain%20Smart%20Contract%20dApp.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Data%20Science/Building%20an%20Ethereum%20Blockchain%20App-%208%20Supply%20Chain%20Smart%20Contract%20dApp.md)
 
 ![Building an Ethereum Blockchain App: 8 Supply Chain Smart Contract dApp](https://media.licdn.com/dms/image/v2/C560DAQE34s60FsVeqg/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1628618716507?e=2147483647&amp;v=beta&amp;t=ObzevZXavx_3f3MTXDIh5ip-Y8IMuGeOZZUqJNVwf5s)
 

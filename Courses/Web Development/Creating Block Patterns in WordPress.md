@@ -31,7 +31,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Web%20Development/Creating%20Block%20Patterns%20in%20WordPress.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Web%20Development/Creating%20Block%20Patterns%20in%20WordPress.md)
 
 ![Creating Block Patterns in WordPress](https://media.licdn.com/dms/image/v2/C560DAQFrRk553AGgPQ/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1634752427940?e=2147483647&amp;v=beta&amp;t=WKd07130_YEU3-0xbrfcsYRfWMOFLp0Vws6XIPq7Fpg)
 

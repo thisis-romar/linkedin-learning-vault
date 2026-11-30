@@ -34,7 +34,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Data%20Science/Data%20Engineering%20Pipeline%20Management%20with%20Apache%20Airflow.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Data%20Science/Data%20Engineering%20Pipeline%20Management%20with%20Apache%20Airflow.md)
 
 ![Data Engineering Pipeline Management with Apache Airflow](https://media.licdn.com/dms/image/v2/D560DAQG7SBssjwtndA/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1691793089558?e=2147483647&amp;v=beta&amp;t=WKMJso1PneCLSMMIWO0udZLnnkV6quElzBCF9oJy4to)
 

@@ -29,7 +29,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Software%20Development/Spring%206%20Design%20Patterns.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Software%20Development/Spring%206%20Design%20Patterns.md)
 
 ![Spring 6 Design Patterns](https://media.licdn.com/dms/image/v2/D560DAQFQGdUkZfO8Sw/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1721237079626?e=2147483647&amp;v=beta&amp;t=5bFB8l8VgY96VOcp-GZE8Vfc02dvwRodZtp70LUU00k)
 

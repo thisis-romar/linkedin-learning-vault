@@ -33,7 +33,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Artificial%20Intelligence%20(AI)/Top%20Ten%20AI%20Prompts.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Artificial%20Intelligence%20%28AI%29/Top%20Ten%20AI%20Prompts.md)
 
 ![Top Ten AI Prompts](https://media.licdn.com/dms/image/v2/D4E0DAQH1WNdNUCL2iQ/learning-public-crop_675_1200/B4EZUaI0DHGYAc-/0/1739900273240?e=2147483647&amp;v=beta&amp;t=w-4LWtPUBBYiFWQdNoPL9fxA6IEAkfpdr8MhMhtXMjc)
 

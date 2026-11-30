@@ -34,7 +34,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Data%20Science/Rust%20for%20Data%20Engineering.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Data%20Science/Rust%20for%20Data%20Engineering.md)
 
 ![Rust for Data Engineering](https://media.licdn.com/dms/image/v2/D560DAQH_NwxyHmZEPA/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1697135500744?e=2147483647&amp;v=beta&amp;t=zvdfcU9vhqSn3AfHHTuHk_ZY8cpWjogM8YXdQduDdB0)
 

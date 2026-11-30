@@ -29,7 +29,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Data%20Science/Running%20a%20Profitable%20Business-%20Understanding%20Cash%20Flow.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Data%20Science/Running%20a%20Profitable%20Business-%20Understanding%20Cash%20Flow.md)
 
 ![Running a Profitable Business: Understanding Cash Flow](https://media.licdn.com/dms/image/v2/C4D0DAQE9CkI9LOMc5A/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1568251056267?e=2147483647&amp;v=beta&amp;t=-GUSdsLomcMZnO4K_Cf1RqTgTcCgCAC5oOh4d1PuI9w)
 

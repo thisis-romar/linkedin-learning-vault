@@ -33,7 +33,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Web%20Development/React-%20Components%2C%20Context%2C%20and%20Accessibility.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Web%20Development/React-%20Components%2C%20Context%2C%20and%20Accessibility.md)
 
 ![React: Components, Context, and Accessibility](https://media.licdn.com/dms/image/v2/D560DAQGZpDB3TmKYsA/learning-public-crop_675_1200/B56ZbF5SkzGgAY-/0/1747076852693?e=2147483647&amp;v=beta&amp;t=a2mR-X04ae0V5iUmry6EIX13ITVQmPN_QgoBvxlk3XI)
 

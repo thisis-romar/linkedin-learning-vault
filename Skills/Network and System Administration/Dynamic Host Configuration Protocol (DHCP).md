@@ -14,7 +14,7 @@ tags:
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Skills/Network%20and%20System%20Administration/Dynamic%20Host%20Configuration%20Protocol%20(DHCP).md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Skills/Network%20and%20System%20Administration/Dynamic%20Host%20Configuration%20Protocol%20%28DHCP%29.md)
 
 # Dynamic Host Configuration Protocol (DHCP)
 

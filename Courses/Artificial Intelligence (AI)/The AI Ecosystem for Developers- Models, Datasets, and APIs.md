@@ -38,7 +38,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Artificial%20Intelligence%20(AI)/The%20AI%20Ecosystem%20for%20Developers-%20Models%2C%20Datasets%2C%20and%20APIs.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Artificial%20Intelligence%20%28AI%29/The%20AI%20Ecosystem%20for%20Developers-%20Models%2C%20Datasets%2C%20and%20APIs.md)
 
 ![The AI Ecosystem for Developers: Models, Datasets, and APIs](https://media.licdn.com/dms/image/v2/D560DAQEw6KZOrrGgrQ/learning-public-crop_675_1200/B56Zdb3fa0GQAo-/0/1749592963181?e=2147483647&amp;v=beta&amp;t=h-Sbj4VTQiM-5G8S0AOCmaSYatVAO_nh34l7bR6ZQt0)
 

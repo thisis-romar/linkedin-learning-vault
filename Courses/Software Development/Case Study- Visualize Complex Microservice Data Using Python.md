@@ -37,7 +37,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Software%20Development/Case%20Study-%20Visualize%20Complex%20Microservice%20Data%20Using%20Python.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Software%20Development/Case%20Study-%20Visualize%20Complex%20Microservice%20Data%20Using%20Python.md)
 
 ![Case Study: Visualize Complex Microservice Data Using Python](https://media.licdn.com/dms/image/v2/D4E0DAQHW6oJSW_gA6Q/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1694730089192?e=2147483647&amp;v=beta&amp;t=I3Mq81s-VQVXPkz21wG9r1pUodQ8EG0k3Q_EjcJ2Jtc)
 

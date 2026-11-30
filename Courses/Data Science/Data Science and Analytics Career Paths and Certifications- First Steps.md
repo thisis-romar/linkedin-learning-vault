@@ -43,7 +43,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Data%20Science/Data%20Science%20and%20Analytics%20Career%20Paths%20and%20Certifications-%20First%20Steps.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Data%20Science/Data%20Science%20and%20Analytics%20Career%20Paths%20and%20Certifications-%20First%20Steps.md)
 
 ![Data Science and Analytics Career Paths and Certifications: First Steps](https://media.licdn.com/dms/image/v2/C560DAQFZ8ZDyna79_w/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1644343935339?e=2147483647&amp;v=beta&amp;t=JXfjeKtjDqnTZ1Fj--0z6eo1pIXJluHFiefYL8znht0)
 

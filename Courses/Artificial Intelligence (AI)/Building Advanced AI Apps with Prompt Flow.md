@@ -33,7 +33,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Artificial%20Intelligence%20(AI)/Building%20Advanced%20AI%20Apps%20with%20Prompt%20Flow.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Artificial%20Intelligence%20%28AI%29/Building%20Advanced%20AI%20Apps%20with%20Prompt%20Flow.md)
 
 ![Building Advanced AI Apps with Prompt Flow](https://media.licdn.com/dms/image/v2/D4E0DAQGceaZfBEf0RQ/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1727119277799?e=2147483647&amp;v=beta&amp;t=vsY5-vz_9t0DjMsgJYuG9avYM7-LmJxPRe1aq-d6xwg)
 

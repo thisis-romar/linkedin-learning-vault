@@ -28,7 +28,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Artificial%20Intelligence%20(AI)/Welcome%20To%20The%20Building%20Ai%20Products%20Understanding%20The%20Workflow%20Professional%20Certificate.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Artificial%20Intelligence%20%28AI%29/Welcome%20To%20The%20Building%20Ai%20Products%20Understanding%20The%20Workflow%20Professional%20Certificate.md)
 
 ![Welcome To The Building Ai Products Understanding The Workflow Professional Certificate](https://media.licdn.com/dms/image/v2/D4E0DAQH4k-wIndPwQA/learning-public-crop_675_1200/B4EZThkF_qGwAY-/0/1738951123550?e=2147483647&amp;v=beta&amp;t=3ghxqyQe5cQc3fLuzxWZdkEjt9nU7RxQUsom6Zt0LjM)
 

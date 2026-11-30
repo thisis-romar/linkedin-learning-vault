@@ -28,7 +28,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Cybersecurity/Red%20Teaming%20for%20Generative%20AI-%20Building%20Robust%20and%20Responsible%20Solutions.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Cybersecurity/Red%20Teaming%20for%20Generative%20AI-%20Building%20Robust%20and%20Responsible%20Solutions.md)
 
 ![Red Teaming for Generative AI: Building Robust and Responsible Solutions](https://media.licdn.com/dms/image/v2/D4D0DAQF6ANEhXr2qsg/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1724092842352?e=2147483647&amp;v=beta&amp;t=FSiG4Q_b-Vl7sLRaMqyeWQhUZXiqZl36zs6BlEgC7MA)
 

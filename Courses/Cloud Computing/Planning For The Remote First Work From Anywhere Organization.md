@@ -26,7 +26,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Cloud%20Computing/Planning%20For%20The%20Remote%20First%20Work%20From%20Anywhere%20Organization.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Cloud%20Computing/Planning%20For%20The%20Remote%20First%20Work%20From%20Anywhere%20Organization.md)
 
 ![Planning For The Remote First Work From Anywhere Organization](https://media.licdn.com/dms/image/v2/C560DAQFPi97WWETmYg/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1624289037283?e=2147483647&amp;v=beta&amp;t=p063kq5YRwETYtlBqCE_l9Fv_qeiZoutjZXBsL4ZJ6A)
 

@@ -44,7 +44,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Cybersecurity/Land%20Your%20First%20Cybersecurity%20Job.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Cybersecurity/Land%20Your%20First%20Cybersecurity%20Job.md)
 
 ![Land Your First Cybersecurity Job](https://media.licdn.com/dms/image/v2/C560DAQH9V0JrrJyMjw/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1653327986176?e=2147483647&amp;v=beta&amp;t=BzbsD1P4lXMVUbzZGd5vM3bKQjB-WcEcFMUoDhixMdQ)
 

@@ -24,7 +24,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Data%20Science/Complete%20Guide%20to%20Power%20BI%20for%20Data%20Analysts%20by%20Microsoft%20Press.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Data%20Science/Complete%20Guide%20to%20Power%20BI%20for%20Data%20Analysts%20by%20Microsoft%20Press.md)
 
 ![Complete Guide to Power BI for Data Analysts by Microsoft Press](https://media.licdn.com/dms/image/v2/D4D0DAQFsKBwggqdoog/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1707847933583?e=2147483647&amp;v=beta&amp;t=pnf6tQ0e8LmJu5Iq0aYfUPIxjDXSddH7EJHbRRYe7YA)
 

@@ -35,7 +35,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Artificial%20Intelligence%20(AI)/Copilot%20Agents-%20Build%20Your%20Own%20AI%20Assistant%20in%20Copilot%20and%20Teams%20(No%20Code%20Required)%20(February%202025).md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Artificial%20Intelligence%20%28AI%29/Copilot%20Agents-%20Build%20Your%20Own%20AI%20Assistant%20in%20Copilot%20and%20Teams%20%28No%20Code%20Required%29%20%28February%202025%29.md)
 
 ![Copilot Agents: Build Your Own AI Assistant in Copilot and Teams (No Code Required) (February 2025)](https://media.licdn.com/dms/image/v2/D560DAQE3KpoFnoJ4Pg/learning-public-crop_675_1200/B56ZosRzIMHAAY-/0/1761679455466?e=2147483647&amp;v=beta&amp;t=_tGj_1GeOK9eKNkEDNFIez1JQ273hCPiw6DOA9r_O1g)
 

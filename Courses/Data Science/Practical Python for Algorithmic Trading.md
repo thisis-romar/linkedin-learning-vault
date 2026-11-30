@@ -35,7 +35,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Data%20Science/Practical%20Python%20for%20Algorithmic%20Trading.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Data%20Science/Practical%20Python%20for%20Algorithmic%20Trading.md)
 
 ![Practical Python for Algorithmic Trading](https://media.licdn.com/dms/image/v2/D560DAQGJu6wunUGBDg/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1690825887820?e=2147483647&amp;v=beta&amp;t=WzT3lm10MFL6SpZcfh5Z_kj4-4m5x4Z5hIo62L4-nB8)
 

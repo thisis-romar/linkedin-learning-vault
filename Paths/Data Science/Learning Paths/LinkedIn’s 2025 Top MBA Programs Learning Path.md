@@ -60,7 +60,7 @@ course_activity:
 created: '2026-05-03'
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Paths/Data%20Science/Learning%20Paths/LinkedIn%E2%80%99s%202025%20Top%20MBA%20Programs%20Learning%20Path.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Paths/Data%20Science/Learning%20Paths/LinkedIn%E2%80%99s%202025%20Top%20MBA%20Programs%20Learning%20Path.md)
 
 # LinkedIn’s 2025 Top MBA Programs Learning Path
 

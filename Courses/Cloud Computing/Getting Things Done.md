@@ -36,7 +36,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Cloud%20Computing/Getting%20Things%20Done.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Cloud%20Computing/Getting%20Things%20Done.md)
 
 ![Getting Things Done](https://media.licdn.com/dms/image/v2/C4E0DAQHhhIIr03eUtw/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1568666412658?e=2147483647&amp;v=beta&amp;t=nyOor8nI8Z7lwZ6NIvskodm3ivtb_nSnbMU2-3uUY4k)
 

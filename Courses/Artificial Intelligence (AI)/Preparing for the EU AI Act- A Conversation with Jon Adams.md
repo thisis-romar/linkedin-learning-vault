@@ -42,7 +42,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Artificial%20Intelligence%20(AI)/Preparing%20for%20the%20EU%20AI%20Act-%20A%20Conversation%20with%20Jon%20Adams.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Artificial%20Intelligence%20%28AI%29/Preparing%20for%20the%20EU%20AI%20Act-%20A%20Conversation%20with%20Jon%20Adams.md)
 
 ![Preparing for the EU AI Act: A Conversation with Jon Adams](https://media.licdn.com/dms/image/v2/D4D0DAQE2EEzDJhafOA/learning-public-crop_675_1200/B4DZUapIL_G4AY-/0/1739908744230?e=2147483647&amp;v=beta&amp;t=2ou4G8qAEEQ0ZXgmGsp7i1n5DNva4UafYEvDCDtdIy8)
 

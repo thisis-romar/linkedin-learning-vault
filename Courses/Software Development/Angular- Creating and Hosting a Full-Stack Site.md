@@ -32,7 +32,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Software%20Development/Angular-%20Creating%20and%20Hosting%20a%20Full-Stack%20Site.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Software%20Development/Angular-%20Creating%20and%20Hosting%20a%20Full-Stack%20Site.md)
 
 ![Angular: Creating and Hosting a Full-Stack Site](https://media.licdn.com/dms/image/v2/C4D0DAQE6-0tyxuH2Og/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1597852457143?e=2147483647&amp;v=beta&amp;t=cXvpZzOxccuTOlqtWfDikKsRP-w5fpM4XA-S34y3PTI)
 

@@ -34,7 +34,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Data%20Science/The%20Data%20Science%20Of%20Healthcare%20Medicine%20And%20Public%20Health.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Data%20Science/The%20Data%20Science%20Of%20Healthcare%20Medicine%20And%20Public%20Health.md)
 
 ![The Data Science Of Healthcare Medicine And Public Health](https://media.licdn.com/dms/image/v2/C4E0DAQEzdsTEIEXY_g/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1661360998598?e=2147483647&amp;v=beta&amp;t=4dug4vX1RHSRed4m31xBREY7HMzeXT-_KwCgxXGWiKc)
 

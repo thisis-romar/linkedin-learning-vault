@@ -35,7 +35,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Artificial%20Intelligence%20(AI)/Leveraging%20AI%20in%20Adobe%20Photoshop%20and%20Creative%20Cloud%20(2023).md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Artificial%20Intelligence%20%28AI%29/Leveraging%20AI%20in%20Adobe%20Photoshop%20and%20Creative%20Cloud%20%282023%29.md)
 
 ![Leveraging AI in Adobe Photoshop and Creative Cloud (2023)](https://media.licdn.com/dms/image/v2/D560DAQEU8Y1z6IacEA/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1690578573167?e=2147483647&amp;v=beta&amp;t=dXHdU0OXqGaBe-0We0jEpH5K3bCIK-npJlls6DD4kQE)
 

@@ -41,7 +41,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Artificial%20Intelligence%20(AI)/RAG%20and%20Fine-Tuning%20Explained.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Artificial%20Intelligence%20%28AI%29/RAG%20and%20Fine-Tuning%20Explained.md)
 
 ![RAG and Fine-Tuning Explained](https://media.licdn.com/dms/image/v2/D560DAQEwj8XFayAkAQ/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1719268835474?e=2147483647&amp;v=beta&amp;t=76S-SQZEYeVPrCVjI0S4FGqmNtlzjFbWkVahJ-XDRbY)
 

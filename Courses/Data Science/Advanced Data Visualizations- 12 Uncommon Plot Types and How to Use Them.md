@@ -35,7 +35,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Data%20Science/Advanced%20Data%20Visualizations-%2012%20Uncommon%20Plot%20Types%20and%20How%20to%20Use%20Them.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Data%20Science/Advanced%20Data%20Visualizations-%2012%20Uncommon%20Plot%20Types%20and%20How%20to%20Use%20Them.md)
 
 ![Advanced Data Visualizations: 12 Uncommon Plot Types and How to Use Them](https://media.licdn.com/dms/image/v2/C4D0DAQEJmnmyihizbQ/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1674166620072?e=2147483647&amp;v=beta&amp;t=_XeQkFAyjriwExkldbz_eTz6qmkB00sgdRjMqMAZaJI)
 

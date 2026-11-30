@@ -32,7 +32,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Cybersecurity/GDPR%20Compliance-%20Essential%20Training.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Cybersecurity/GDPR%20Compliance-%20Essential%20Training.md)
 
 ![GDPR Compliance: Essential Training](https://media.licdn.com/dms/image/v2/C560DAQErQzSTqryM8w/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1634756161478?e=2147483647&amp;v=beta&amp;t=u0lxioPbpbcyjoy4mi3laJ9i4Jg9ny9WlUuCPdwqmV4)
 

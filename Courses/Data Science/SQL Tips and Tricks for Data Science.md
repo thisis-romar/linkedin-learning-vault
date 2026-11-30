@@ -31,7 +31,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Data%20Science/SQL%20Tips%20and%20Tricks%20for%20Data%20Science.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Data%20Science/SQL%20Tips%20and%20Tricks%20for%20Data%20Science.md)
 
 ![SQL Tips and Tricks for Data Science](https://media.licdn.com/dms/image/v2/C4E0DAQF7y0hASXms9Q/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1567118065211?e=2147483647&amp;v=beta&amp;t=j7ruLHk-YyjTkzLkGXEwEqxYbOZN8nZ3HYwn-hA6WjI)
 

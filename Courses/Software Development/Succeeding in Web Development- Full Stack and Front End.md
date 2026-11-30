@@ -39,7 +39,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Software%20Development/Succeeding%20in%20Web%20Development-%20Full%20Stack%20and%20Front%20End.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Software%20Development/Succeeding%20in%20Web%20Development-%20Full%20Stack%20and%20Front%20End.md)
 
 ![Succeeding in Web Development: Full Stack and Front End](https://media.licdn.com/dms/image/v2/C4E0DAQGSgJonDDHLXg/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1568221370458?e=2147483647&amp;v=beta&amp;t=Gc9Ftpd56aUq25dJ5Nt4cqzWboQiNRtosDWA741-hUk)
 

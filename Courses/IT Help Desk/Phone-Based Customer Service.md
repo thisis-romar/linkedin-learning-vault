@@ -33,7 +33,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/IT%20Help%20Desk/Phone-Based%20Customer%20Service.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/IT%20Help%20Desk/Phone-Based%20Customer%20Service.md)
 
 ![Phone-Based Customer Service](https://media.licdn.com/dms/image/v2/C4E0DAQFjSHWCcikLXg/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1591394884791?e=2147483647&amp;v=beta&amp;t=DxcxCq8jMxpLAXUYTt4Xga6k_ZKeFKqVAq4KkNlkfAo)
 

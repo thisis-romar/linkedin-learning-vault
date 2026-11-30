@@ -46,7 +46,7 @@ course_activity:
 created: '2026-05-03'
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Paths/Artificial%20Intelligence%20(AI)/Professional%20Certificates/Machine%20Learning%20with%20Python%20Professional%20Certificate%20by%20Anaconda.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Paths/Artificial%20Intelligence%20%28AI%29/Professional%20Certificates/Machine%20Learning%20with%20Python%20Professional%20Certificate%20by%20Anaconda.md)
 
 # Machine Learning with Python Professional Certificate by Anaconda
 

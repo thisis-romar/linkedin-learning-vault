@@ -35,7 +35,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Database%20Management/NetOps%20(DevOps%20for%20Network%20Engineers)-%20Automating%20Networks.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Database%20Management/NetOps%20%28DevOps%20for%20Network%20Engineers%29-%20Automating%20Networks.md)
 
 ![NetOps (DevOps for Network Engineers): Automating Networks](https://media.licdn.com/dms/image/v2/C560DAQGfP7G_UdypoQ/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1650305730733?e=2147483647&amp;v=beta&amp;t=8rJjSFjV5pkTMzkNyoc4Byv6dLAxSsrVJZR8zfzwe4k)
 

@@ -30,7 +30,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Database%20Management/AI%20Fundamentals%20for%20Data%20Professionals.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Database%20Management/AI%20Fundamentals%20for%20Data%20Professionals.md)
 
 ![AI Fundamentals for Data Professionals](https://media.licdn.com/dms/image/v2/D4D0DAQFd1TpRuZ0oZQ/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1702499734967?e=2147483647&amp;v=beta&amp;t=4oSzXryGxVHQQ4kax1V5gnewvpQDaRyTmSqAqxQTqcI)
 

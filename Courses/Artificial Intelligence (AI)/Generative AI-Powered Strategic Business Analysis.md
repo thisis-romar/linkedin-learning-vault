@@ -37,7 +37,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Artificial%20Intelligence%20(AI)/Generative%20AI-Powered%20Strategic%20Business%20Analysis.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Artificial%20Intelligence%20%28AI%29/Generative%20AI-Powered%20Strategic%20Business%20Analysis.md)
 
 ![Generative AI-Powered Strategic Business Analysis](https://media.licdn.com/dms/image/v2/D4D0DAQEWv1fm0QFeWw/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1737506474686?e=2147483647&amp;v=beta&amp;t=yGeecvsfmYjg40xquaZs2rBU21F2f7bJg6N4iDRxyS4)
 

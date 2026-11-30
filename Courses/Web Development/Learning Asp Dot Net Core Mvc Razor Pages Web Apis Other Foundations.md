@@ -33,7 +33,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Web%20Development/Learning%20Asp%20Dot%20Net%20Core%20Mvc%20Razor%20Pages%20Web%20Apis%20Other%20Foundations.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Web%20Development/Learning%20Asp%20Dot%20Net%20Core%20Mvc%20Razor%20Pages%20Web%20Apis%20Other%20Foundations.md)
 
 ![Learning Asp Dot Net Core Mvc Razor Pages Web Apis Other Foundations](https://media.licdn.com/dms/image/v2/D4D0DAQGr2z4gmZo59g/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1729698292325?e=2147483647&amp;v=beta&amp;t=hO_r3-QlS8ZVo4SrSr7TbWdDJXm-4Wsp7r-HxAOl6u0)
 

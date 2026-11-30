@@ -37,7 +37,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Artificial%20Intelligence%20(AI)/Learning%20XAI-%20Explainable%20Artificial%20Intelligence.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Artificial%20Intelligence%20%28AI%29/Learning%20XAI-%20Explainable%20Artificial%20Intelligence.md)
 
 ![Learning XAI: Explainable Artificial Intelligence](https://media.licdn.com/dms/image/v2/D4E0DAQGXHk4z7Dg7nQ/learning-public-crop_675_1200/B4EZWwX5fbHcAc-/0/1742420810047?e=2147483647&amp;v=beta&amp;t=jnrnnNV_gLf6_6XAJllJE252HBiholMiH0zmqaPwLz4)
 

@@ -32,7 +32,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Data%20Science/Quantile%20and%20Box-Whisker%20Plots%20in%20the%20Wolfram%20Language.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Data%20Science/Quantile%20and%20Box-Whisker%20Plots%20in%20the%20Wolfram%20Language.md)
 
 ![Quantile and Box-Whisker Plots in the Wolfram Language](https://media.licdn.com/dms/image/v2/D560DAQHzyFqfSdlQhQ/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1704746115603?e=2147483647&amp;v=beta&amp;t=xz95swpSRdsr8y-hS1TKPIL_Yr2dYWhTSqA6QgIzv9s)
 

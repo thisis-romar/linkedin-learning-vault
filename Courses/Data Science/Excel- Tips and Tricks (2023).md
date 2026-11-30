@@ -31,7 +31,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Data%20Science/Excel-%20Tips%20and%20Tricks%20(2023).md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Data%20Science/Excel-%20Tips%20and%20Tricks%20%282023%29.md)
 
 ![Excel: Tips and Tricks (2023)](https://media.licdn.com/dms/image/v2/C560DAQEI1QCg-imRVA/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1674690058269?e=2147483647&amp;v=beta&amp;t=jxwV9VVZhc355LQwC9vxpX_zvJCWeHMaio-0Vjxhosw)
 

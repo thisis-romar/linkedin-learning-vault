@@ -32,7 +32,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Data%20Science/Learning%20the%20Python%203%20Standard%20Library.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Data%20Science/Learning%20the%20Python%203%20Standard%20Library.md)
 
 ![Learning the Python 3 Standard Library](https://media.licdn.com/dms/image/v2/D560DAQGa9J7SjcoqxQ/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1720644234693?e=2147483647&amp;v=beta&amp;t=_Pi99_2J4YOdxDLuQBf8KTNTFrMRq-8g4LecKImUSac)
 

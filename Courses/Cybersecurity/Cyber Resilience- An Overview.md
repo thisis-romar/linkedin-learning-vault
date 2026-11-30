@@ -33,7 +33,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Cybersecurity/Cyber%20Resilience-%20An%20Overview.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Cybersecurity/Cyber%20Resilience-%20An%20Overview.md)
 
 ![Cyber Resilience: An Overview](https://media.licdn.com/dms/image/v2/D560DAQHbHMaU8WFxwg/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1713219819241?e=2147483647&amp;v=beta&amp;t=A-KRjNf1GHWbuWFlHy5uBExiDkXkNus7ooIAJpjK8tc)
 

@@ -29,7 +29,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Cybersecurity/Lean%20Foundations.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Cybersecurity/Lean%20Foundations.md)
 
 ![Lean Foundations](https://media.licdn.com/dms/image/v2/C4E0DAQEBAe2Ejf5zWQ/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1614383169024?e=2147483647&amp;v=beta&amp;t=1Af7JXg1f5g1jiF0_KXEmW4JScjR96N9F-XvzJP5grc)
 

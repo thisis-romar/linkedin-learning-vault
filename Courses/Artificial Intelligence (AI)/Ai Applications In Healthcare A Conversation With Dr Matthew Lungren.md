@@ -23,7 +23,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Artificial%20Intelligence%20(AI)/Ai%20Applications%20In%20Healthcare%20A%20Conversation%20With%20Dr%20Matthew%20Lungren.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Artificial%20Intelligence%20%28AI%29/Ai%20Applications%20In%20Healthcare%20A%20Conversation%20With%20Dr%20Matthew%20Lungren.md)
 
 ![Ai Applications In Healthcare A Conversation With Dr Matthew Lungren](https://media.licdn.com/dms/image/v2/D560DAQH6m5EBkLn5Sw/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1716398773401?e=2147483647&amp;v=beta&amp;t=ttEURzXsHE-pyUKXL4cEB1XwgQ3VcRmE9O9pJUNLc-U)
 

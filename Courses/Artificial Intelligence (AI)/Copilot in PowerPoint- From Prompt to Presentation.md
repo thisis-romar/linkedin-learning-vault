@@ -28,7 +28,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Artificial%20Intelligence%20(AI)/Copilot%20in%20PowerPoint-%20From%20Prompt%20to%20Presentation.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Artificial%20Intelligence%20%28AI%29/Copilot%20in%20PowerPoint-%20From%20Prompt%20to%20Presentation.md)
 
 ![Copilot in PowerPoint: From Prompt to Presentation](https://media.licdn.com/dms/image/v2/D560DAQGEngZpbDXFcg/learning-public-crop_675_1200/B56ZrgPqFsLcAg-/0/1764698792524?e=2147483647&amp;v=beta&amp;t=3fcELqM067qhe387UsFyHPvgwoC-XMJgTsh3pYph7Co)
 

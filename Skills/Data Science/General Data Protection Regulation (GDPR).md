@@ -14,7 +14,7 @@ tags:
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Skills/Data%20Science/General%20Data%20Protection%20Regulation%20(GDPR).md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Skills/Data%20Science/General%20Data%20Protection%20Regulation%20%28GDPR%29.md)
 
 # General Data Protection Regulation (GDPR)
 

@@ -47,7 +47,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Artificial%20Intelligence%20(AI)/Foundations%20Of%20Responsible%20Ai.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Artificial%20Intelligence%20%28AI%29/Foundations%20Of%20Responsible%20Ai.md)
 
 ![Foundations Of Responsible Ai](https://media.licdn.com/dms/image/v2/D560DAQFgwemFHqeTuA/learning-public-crop_675_1200/B56ZgfSJ9_HUAY-/0/1752871510155?e=2147483647&amp;v=beta&amp;t=4K6pzj6EX6Uv-iksis8homrJBQf6elCtwcikZLr6VuY)
 

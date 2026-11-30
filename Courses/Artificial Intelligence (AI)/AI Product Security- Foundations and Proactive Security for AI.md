@@ -36,7 +36,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Artificial%20Intelligence%20(AI)/AI%20Product%20Security-%20Foundations%20and%20Proactive%20Security%20for%20AI.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Artificial%20Intelligence%20%28AI%29/AI%20Product%20Security-%20Foundations%20and%20Proactive%20Security%20for%20AI.md)
 
 ![AI Product Security: Foundations and Proactive Security for AI](https://media.licdn.com/dms/image/v2/D4E0DAQHUwP8SSWhUTg/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1736798892218?e=2147483647&amp;v=beta&amp;t=5-JEu3yNKOeCffGNRrkB3fykr6iJAC2rh8IjRmUj6bk)
 

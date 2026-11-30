@@ -34,7 +34,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Software%20Development/PHP%20with%20MySQL%20Essential%20Training-%201%20The%20Basics.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Software%20Development/PHP%20with%20MySQL%20Essential%20Training-%201%20The%20Basics.md)
 
 ![PHP with MySQL Essential Training: 1 The Basics](https://media.licdn.com/dms/image/v2/C4E0DAQE_om3nR45UWg/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1567114183038?e=2147483647&amp;v=beta&amp;t=o00r9ySd5HajKD3_ySAkbHATMuXAf4ezGMhfGiIIOWk)
 

@@ -33,7 +33,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Cybersecurity/OWASP%20Top%2010-%20-5%20Security%20Misconfiguration%20and%20-6%20Vulnerable%20and%20Outdated%20Components.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Cybersecurity/OWASP%20Top%2010-%20-5%20Security%20Misconfiguration%20and%20-6%20Vulnerable%20and%20Outdated%20Components.md)
 
 ![OWASP Top 10: #5 Security Misconfiguration and #6 Vulnerable and Outdated Components](https://media.licdn.com/dms/image/v2/D560DAQHRz3NOlM6iZw/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1667500810529?e=2147483647&amp;v=beta&amp;t=5GXoFbreevSEBAItn2KSqxi_LUF855UJ-5AqMiJoyhE)
 

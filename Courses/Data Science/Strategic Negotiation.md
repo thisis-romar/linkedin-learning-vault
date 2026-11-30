@@ -29,7 +29,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Data%20Science/Strategic%20Negotiation.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Data%20Science/Strategic%20Negotiation.md)
 
 ![Strategic Negotiation](https://media.licdn.com/dms/image/v2/C4D0DAQENYPyl_jM5gA/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1572390176653?e=2147483647&amp;v=beta&amp;t=aPG9Vzvpxb0izWSlvE9f2HoQ7O6fTr9al-9ixv8Vhco)
 

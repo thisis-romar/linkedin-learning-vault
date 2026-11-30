@@ -42,7 +42,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Data%20Science/Using%20Tableau%20to%20Discover%20Powerful%20Business%20Insights.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Data%20Science/Using%20Tableau%20to%20Discover%20Powerful%20Business%20Insights.md)
 
 ![Using Tableau to Discover Powerful Business Insights](https://media.licdn.com/dms/image/v2/D4E0DAQHN27i2BlYZ_A/learning-public-crop_675_1200/B4EZg0JUUPGcAY-/0/1753221515261?e=2147483647&amp;v=beta&amp;t=iwJyQYOpEeVFLV9sMWLnMmIVVCbg2ClIBM0-HGLL6i8)
 

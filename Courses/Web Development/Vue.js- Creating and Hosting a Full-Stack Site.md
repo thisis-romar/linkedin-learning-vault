@@ -32,7 +32,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Web%20Development/Vue.js-%20Creating%20and%20Hosting%20a%20Full-Stack%20Site.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Web%20Development/Vue.js-%20Creating%20and%20Hosting%20a%20Full-Stack%20Site.md)
 
 ![Vue.js: Creating and Hosting a Full-Stack Site](https://media.licdn.com/dms/image/v2/C560DAQEY1EY7FIhYaA/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1678465685731?e=2147483647&amp;v=beta&amp;t=DP77FbMuyQDvHdf6nets4fN6RWiOTAP25LQ02f6Dc9k)
 

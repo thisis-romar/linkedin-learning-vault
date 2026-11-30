@@ -31,7 +31,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Web%20Development/Writing%20and%20Delivering%20Speeches.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Web%20Development/Writing%20and%20Delivering%20Speeches.md)
 
 ![Writing and Delivering Speeches](https://media.licdn.com/dms/image/v2/C4E0DAQEl4-19Nlj05g/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1617389989822?e=2147483647&amp;v=beta&amp;t=zFv8UbbFfvpAZyEV7-1ZzyoMdlOZYIHfIbiF8m84G5M)
 

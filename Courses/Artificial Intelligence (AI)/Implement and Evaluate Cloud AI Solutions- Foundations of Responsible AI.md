@@ -36,7 +36,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Artificial%20Intelligence%20(AI)/Implement%20and%20Evaluate%20Cloud%20AI%20Solutions-%20Foundations%20of%20Responsible%20AI.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Artificial%20Intelligence%20%28AI%29/Implement%20and%20Evaluate%20Cloud%20AI%20Solutions-%20Foundations%20of%20Responsible%20AI.md)
 
 ![Implement and Evaluate Cloud AI Solutions: Foundations of Responsible AI](https://media.licdn.com/dms/image/v2/D4D0DAQF5jBKDROa9mw/learning-public-crop_675_1200/B4DZTOSUFSGcAY-/0/1738627695794?e=2147483647&amp;v=beta&amp;t=fJb6ugCjYgKw3Je8Cg2dPVWsZJAcPD-DwWtrheLmguU)
 

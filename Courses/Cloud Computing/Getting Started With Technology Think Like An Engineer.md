@@ -30,7 +30,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Cloud%20Computing/Getting%20Started%20With%20Technology%20Think%20Like%20An%20Engineer.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Cloud%20Computing/Getting%20Started%20With%20Technology%20Think%20Like%20An%20Engineer.md)
 
 ![Getting Started With Technology Think Like An Engineer](https://media.licdn.com/dms/image/v2/C4E0DAQFnrQm_mcgYUA/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1634577376020?e=2147483647&amp;v=beta&amp;t=rIrOdF9L2ZU_XXLRVvxn7bKHcQ2abWyleYqbui-CGKM)
 

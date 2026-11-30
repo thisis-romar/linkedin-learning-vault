@@ -24,7 +24,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Software%20Development/Interaction%20Design-%20Flow.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Software%20Development/Interaction%20Design-%20Flow.md)
 
 ![Interaction Design: Flow](https://media.licdn.com/dms/image/v2/C510DAQEwrwNBxVnNEw/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1583354233184?e=2147483647&amp;v=beta&amp;t=NDUFZLocl7p1vi0m_G7m578r6jqZdMpqnEOAij4M7Rk)
 

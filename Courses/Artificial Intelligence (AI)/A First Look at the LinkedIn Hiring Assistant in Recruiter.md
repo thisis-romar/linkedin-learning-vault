@@ -22,7 +22,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Artificial%20Intelligence%20(AI)/A%20First%20Look%20at%20the%20LinkedIn%20Hiring%20Assistant%20in%20Recruiter.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Artificial%20Intelligence%20%28AI%29/A%20First%20Look%20at%20the%20LinkedIn%20Hiring%20Assistant%20in%20Recruiter.md)
 
 ![A First Look at the LinkedIn Hiring Assistant in Recruiter](https://media.licdn.com/dms/image/v2/D4E0DAQFcB9tpYRV8uQ/learning-public-crop_675_1200/B4EZmXCpRDKoAY-/0/1759175677295?e=2147483647&amp;v=beta&amp;t=JNmPs3LzI5Oox0CRrNM2O7jmpPFJgvt5r3TCq3VIBKI)
 

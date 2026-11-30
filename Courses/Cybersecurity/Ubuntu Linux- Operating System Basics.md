@@ -36,7 +36,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Cybersecurity/Ubuntu%20Linux-%20Operating%20System%20Basics.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Cybersecurity/Ubuntu%20Linux-%20Operating%20System%20Basics.md)
 
 ![Ubuntu Linux: Operating System Basics](https://media.licdn.com/dms/image/v2/C4E0DAQHN4zlKFpwrjQ/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1568668810191?e=2147483647&amp;v=beta&amp;t=z_U2gtrCXg5CUo4nPU9NxZO9xMSHo4oEo9t96rWKaSE)
 

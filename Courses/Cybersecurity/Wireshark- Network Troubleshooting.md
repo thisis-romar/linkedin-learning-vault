@@ -34,7 +34,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Cybersecurity/Wireshark-%20Network%20Troubleshooting.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Cybersecurity/Wireshark-%20Network%20Troubleshooting.md)
 
 ![Wireshark: Network Troubleshooting](https://media.licdn.com/dms/image/v2/C4E0DAQHOR_YqDUNv3w/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1595605820777?e=2147483647&amp;v=beta&amp;t=t_wFkmsN9XhOUegnKwTmLT8QbJMTpQ6b8aLKwBiP5CI)
 

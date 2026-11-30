@@ -40,7 +40,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Data%20Science/Python%20for%20Health%20Sciences%20and%20Healthcare.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Data%20Science/Python%20for%20Health%20Sciences%20and%20Healthcare.md)
 
 ![Python for Health Sciences and Healthcare](https://media.licdn.com/dms/image/v2/D560DAQERJBBzOU5xnw/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1696815253240?e=2147483647&amp;v=beta&amp;t=FeCmMitb3aCc0lJNhtkAuIiD2OZ9LOeFDCQPyAXzi0U)
 

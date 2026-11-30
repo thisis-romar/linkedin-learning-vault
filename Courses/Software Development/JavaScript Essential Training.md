@@ -63,7 +63,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Software%20Development/JavaScript%20Essential%20Training.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Software%20Development/JavaScript%20Essential%20Training.md)
 
 ![JavaScript Essential Training](https://media.licdn.com/dms/image/v2/D560DAQEpoG_WHDxd4Q/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1694720796291?e=2147483647&amp;v=beta&amp;t=tB95xLxaoXvwHidL8xjDPJrWoh26qQsRsDAFxdrhFIA)
 

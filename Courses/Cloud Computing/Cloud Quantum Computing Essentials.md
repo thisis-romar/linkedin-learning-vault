@@ -32,7 +32,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Cloud%20Computing/Cloud%20Quantum%20Computing%20Essentials.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Cloud%20Computing/Cloud%20Quantum%20Computing%20Essentials.md)
 
 ![Cloud Quantum Computing Essentials](https://media.licdn.com/dms/image/v2/C4E0DAQHd3Vh9xYXgbg/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1647018949325?e=2147483647&amp;v=beta&amp;t=y3oiMiBu5_WK3UGsDbxxTC_1kjkkCN7zMHferAhg8Bc)
 

@@ -34,7 +34,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Cloud%20Computing/Building%20Resilience.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Cloud%20Computing/Building%20Resilience.md)
 
 ![Building Resilience](https://media.licdn.com/dms/image/v2/D560DAQEDqP9ioDWOhA/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1722026406857?e=2147483647&amp;v=beta&amp;t=goVZPDa8SOs2sYUiUhL7SK7kLrZdf1S0nZoOg-X1ioI)
 

@@ -35,7 +35,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Artificial%20Intelligence%20(AI)/Operationalizing%20AI%20Governance-%20Strategy%20and%20Foundations%20by%20All%20Tech%20Is%20Human.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Artificial%20Intelligence%20%28AI%29/Operationalizing%20AI%20Governance-%20Strategy%20and%20Foundations%20by%20All%20Tech%20Is%20Human.md)
 
 ![Operationalizing AI Governance: Strategy and Foundations by All Tech Is Human](https://media.licdn.com/dms/image/v2/D4D0DAQFnzhivJA3Gbg/learning-public-crop_675_1200/B4DZsyfHrCIsAY-/0/1766078577786?e=2147483647&amp;v=beta&amp;t=8h0ztSMQI5fv47hOF6R4C42vw6NDbJgFmOQy_47f8vU)
 

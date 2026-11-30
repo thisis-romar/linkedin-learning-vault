@@ -36,7 +36,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Cloud%20Computing/Learning%20Virtualization.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Cloud%20Computing/Learning%20Virtualization.md)
 
 ![Learning Virtualization](https://media.licdn.com/dms/image/v2/C560DAQFa6NvpE0yXFQ/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1621011058765?e=2147483647&amp;v=beta&amp;t=2D8IpuU_ApvsNPWo6aF_2Zmo7NuMbhSyI3gDwbqaem8)
 

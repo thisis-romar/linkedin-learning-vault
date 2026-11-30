@@ -39,7 +39,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Artificial%20Intelligence%20(AI)/Azure%20AI%20for%20Developers-%20Content%20Safety%20and%20Responsible%20AI.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Artificial%20Intelligence%20%28AI%29/Azure%20AI%20for%20Developers-%20Content%20Safety%20and%20Responsible%20AI.md)
 
 ![Azure AI for Developers: Content Safety and Responsible AI](https://media.licdn.com/dms/image/v2/D560DAQEFZbe31FbXUA/learning-public-crop_675_1200/B56ZbF5ZwWHgAg-/0/1747076882132?e=2147483647&amp;v=beta&amp;t=qgOzYYJ7ZQyO9W_3U-Ptv7y2OlHQaozW1N9P38OTJIo)
 

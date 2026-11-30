@@ -25,7 +25,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Cloud%20Computing/Leveraging%20Cloud%20Computing%20for%20IoT.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Cloud%20Computing/Leveraging%20Cloud%20Computing%20for%20IoT.md)
 
 ![Leveraging Cloud Computing for IoT](https://media.licdn.com/dms/image/v2/C4E0DAQGdM23RWl1vNQ/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1576086606650?e=2147483647&amp;v=beta&amp;t=f_3ixjiJK8iK424NlOeMDgIcwL8XwYRuabKgOEZ4NsE)
 

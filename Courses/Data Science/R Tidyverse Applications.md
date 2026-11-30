@@ -35,7 +35,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Data%20Science/R%20Tidyverse%20Applications.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Data%20Science/R%20Tidyverse%20Applications.md)
 
 ![R Tidyverse Applications](https://media.licdn.com/dms/image/v2/D560DAQEp1pHIgntiFQ/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1722974816242?e=2147483647&amp;v=beta&amp;t=B_wOqROSj33k_k-5quXZECGj5jiStz9d160yU2WujPg)
 

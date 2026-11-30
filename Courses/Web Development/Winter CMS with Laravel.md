@@ -31,7 +31,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Web%20Development/Winter%20CMS%20with%20Laravel.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Web%20Development/Winter%20CMS%20with%20Laravel.md)
 
 ![Winter CMS with Laravel](https://media.licdn.com/dms/image/v2/C4E0DAQHUs_xfbKqISA/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1645736076311?e=2147483647&amp;v=beta&amp;t=7OPdhJ74i4bBhkLQQ85KoBPFfT-2Juw9FVmzRND_4xU)
 

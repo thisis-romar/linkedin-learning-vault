@@ -44,7 +44,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Artificial%20Intelligence%20(AI)/Compliance%20and%20Regulations%20for%20Generative%20AI.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Artificial%20Intelligence%20%28AI%29/Compliance%20and%20Regulations%20for%20Generative%20AI.md)
 
 ![Compliance and Regulations for Generative AI](https://media.licdn.com/dms/image/v2/D4D0DAQHBw8wDaw_IHw/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1713457300053?e=2147483647&amp;v=beta&amp;t=zV8-kg6hvhpKDhEWV7dA-SJZhwm_c8y8QWLaBIluD9c)
 

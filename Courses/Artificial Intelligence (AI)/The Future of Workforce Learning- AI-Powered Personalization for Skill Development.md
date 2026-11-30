@@ -35,7 +35,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Artificial%20Intelligence%20(AI)/The%20Future%20of%20Workforce%20Learning-%20AI-Powered%20Personalization%20for%20Skill%20Development.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Artificial%20Intelligence%20%28AI%29/The%20Future%20of%20Workforce%20Learning-%20AI-Powered%20Personalization%20for%20Skill%20Development.md)
 
 ![The Future of Workforce Learning: AI-Powered Personalization for Skill Development](https://media.licdn.com/dms/image/v2/D4E0DAQFdVSYQBhnh5Q/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1736209337592?e=2147483647&amp;v=beta&amp;t=IRP_nAwloGtScoAOOiL9tjKoFi8MfMaUq3Eqg3wGYkw)
 

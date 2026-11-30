@@ -36,7 +36,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/IT%20Help%20Desk/Customer%20Service-%20Handling%20Abusive%20Customers.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/IT%20Help%20Desk/Customer%20Service-%20Handling%20Abusive%20Customers.md)
 
 ![Customer Service: Handling Abusive Customers](https://media.licdn.com/dms/image/v2/D4E0DAQFtUbFcrY63Vg/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1731633528824?e=2147483647&amp;v=beta&amp;t=dLYe60es3r3lsilSQ8jADW7yLSMs9IdJs5nk-tjRc9A)
 

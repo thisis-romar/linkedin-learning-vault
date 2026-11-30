@@ -36,7 +36,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Artificial%20Intelligence%20(AI)/Copilot%20in%20Teams-%20AI-Powered%20Collaboration.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Artificial%20Intelligence%20%28AI%29/Copilot%20in%20Teams-%20AI-Powered%20Collaboration.md)
 
 ![Copilot in Teams: AI-Powered Collaboration](https://media.licdn.com/dms/image/v2/D4D0DAQEvB5wLbR4zvQ/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1708542020138?e=2147483647&amp;v=beta&amp;t=pQUvw4TSboNJdDDg8JNVqmmJGJi5vafv5Png3ykWtX0)
 

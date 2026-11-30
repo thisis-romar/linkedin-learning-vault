@@ -32,7 +32,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Cloud%20Computing/Azure%20Storage%20Essential%20Training%20(2021).md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Cloud%20Computing/Azure%20Storage%20Essential%20Training%20%282021%29.md)
 
 ![Azure Storage Essential Training (2021)](https://media.licdn.com/dms/image/v2/D4E0DAQGLwz6rO3cApg/learning-public-crop_675_1200/B4EZikezwuHEAo-/0/1755106197431?e=2147483647&amp;v=beta&amp;t=1B4si2mZaP1fJkeHXku2jxHW_bNbHfwiAG57BO4kvSQ)
 

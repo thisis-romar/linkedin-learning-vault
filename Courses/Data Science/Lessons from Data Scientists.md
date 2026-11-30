@@ -33,7 +33,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Data%20Science/Lessons%20from%20Data%20Scientists.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Data%20Science/Lessons%20from%20Data%20Scientists.md)
 
 ![Lessons from Data Scientists](https://media.licdn.com/dms/image/v2/D4E0DAQFDTgmJbDLlAQ/learning-public-crop_675_1200/B4EZqDSp8WHMAc-/0/1763139297349?e=2147483647&amp;v=beta&amp;t=x-2C_6seIZ8nzty9Lxrb2i75ceqBldRUwkfHSNNpt9s)
 

@@ -31,7 +31,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Software%20Development/Program%20Databases%20with%20Transact-SQL.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Software%20Development/Program%20Databases%20with%20Transact-SQL.md)
 
 ![Program Databases with Transact-SQL](https://media.licdn.com/dms/image/v2/C4E0DAQFlz1ZNx71tAA/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1599578771494?e=2147483647&amp;v=beta&amp;t=Re-9i1q6pV4tNvbhCdfm7a9LM2ESSnU8qiEWuutkr8M)
 

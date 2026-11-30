@@ -30,7 +30,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Cybersecurity/Blockchain%20Programming%20in%20iOS%20Using%20Swift.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Cybersecurity/Blockchain%20Programming%20in%20iOS%20Using%20Swift.md)
 
 ![Blockchain Programming in iOS Using Swift](https://media.licdn.com/dms/image/v2/C4E0DAQFY4lEYIqLylw/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1568669971786?e=2147483647&amp;v=beta&amp;t=kUXzB_ZVnUizTLMa96s2x31NPjsgRbIMoQBI4zjWkgE)
 

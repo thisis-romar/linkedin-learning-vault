@@ -23,7 +23,7 @@ course_count: 63
 created: 2026-05-02
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Glossary/Concept/Swift%20(Programming%20Language).md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Glossary/Concept/Swift%20%28Programming%20Language%29.md)
 
 # Swift (Programming Language)
 

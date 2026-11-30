@@ -24,7 +24,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/DevOps/IT%20Service%20Desk%20Careers%20and%20Certifications.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/DevOps/IT%20Service%20Desk%20Careers%20and%20Certifications.md)
 
 ![IT Service Desk Careers and Certifications](https://media.licdn.com/dms/image/v2/C560DAQHGLPXP2useuQ/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1673026768427?e=2147483647&amp;v=beta&amp;t=uRlouRkIWJsU0TCZLkOhykCKBu-DoZN-FCo2y8pJ2ww)
 

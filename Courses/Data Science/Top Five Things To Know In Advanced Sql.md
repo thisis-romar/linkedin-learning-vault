@@ -30,7 +30,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Data%20Science/Top%20Five%20Things%20To%20Know%20In%20Advanced%20Sql.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Data%20Science/Top%20Five%20Things%20To%20Know%20In%20Advanced%20Sql.md)
 
 ![Top Five Things To Know In Advanced Sql](https://media.licdn.com/dms/image/v2/D560DAQG_j9tunegTdQ/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1692730198805?e=2147483647&amp;v=beta&amp;t=-XcdVOOA36tbBgp5o9zEYLiYLY70z3iDw1gEqqV5No4)
 

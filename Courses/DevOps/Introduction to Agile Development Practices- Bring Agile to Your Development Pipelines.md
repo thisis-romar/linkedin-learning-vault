@@ -48,7 +48,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/DevOps/Introduction%20to%20Agile%20Development%20Practices-%20Bring%20Agile%20to%20Your%20Development%20Pipelines.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/DevOps/Introduction%20to%20Agile%20Development%20Practices-%20Bring%20Agile%20to%20Your%20Development%20Pipelines.md)
 
 ![Introduction to Agile Development Practices: Bring Agile to Your Development Pipelines](https://media.licdn.com/dms/image/v2/D4E0DAQFizssGS-Y-GA/learning-public-crop_675_1200/B4EZeEHS8JH0Ao-/0/1750268194814?e=2147483647&amp;v=beta&amp;t=aucgq2awHT_CV6bWWmvDmQJiZHNqEx46PkcIoaqicfk)
 

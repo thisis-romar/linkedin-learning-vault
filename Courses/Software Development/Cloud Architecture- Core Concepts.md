@@ -46,7 +46,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Software%20Development/Cloud%20Architecture-%20Core%20Concepts.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Software%20Development/Cloud%20Architecture-%20Core%20Concepts.md)
 
 ![Cloud Architecture: Core Concepts](https://media.licdn.com/dms/image/v2/D560DAQGvM2MSfCqa6g/learning-public-crop_675_1200/B56ZbF5ccoGkAY-/0/1747076893242?e=2147483647&amp;v=beta&amp;t=Ecc0y6qx22aXd14auyRGFzQsXfsED3syDkjMBfW5jE4)
 

@@ -31,7 +31,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Cybersecurity/Crisis%20Communication%20Planning%20After%20a%20Ransomware%20or%20Other%20Cybersecurity%20Attack.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Cybersecurity/Crisis%20Communication%20Planning%20After%20a%20Ransomware%20or%20Other%20Cybersecurity%20Attack.md)
 
 ![Crisis Communication Planning After a Ransomware or Other Cybersecurity Attack](https://media.licdn.com/dms/image/v2/C4E0DAQGmdlDRWeu7lA/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1650645024160?e=2147483647&amp;v=beta&amp;t=gGhOrfEtNXH61H3nTmb8Rwy0fe4sSpMYtYO3VcIzCh4)
 

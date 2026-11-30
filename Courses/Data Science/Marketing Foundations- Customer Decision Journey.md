@@ -29,7 +29,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Data%20Science/Marketing%20Foundations-%20Customer%20Decision%20Journey.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Data%20Science/Marketing%20Foundations-%20Customer%20Decision%20Journey.md)
 
 ![Marketing Foundations: Customer Decision Journey](https://media.licdn.com/dms/image/v2/C4E0DAQFYKOwgY8LnHA/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1567118355405?e=2147483647&amp;v=beta&amp;t=o5x1OU3BQc-n1iPSWte73cw-GaY3c97kF7mVRRTIrYY)
 

@@ -30,7 +30,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Database%20Management/Using%20AI%20to%20Improve%20Ops%20for%20Your%20Data%20Organization.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Database%20Management/Using%20AI%20to%20Improve%20Ops%20for%20Your%20Data%20Organization.md)
 
 ![Using AI to Improve Ops for Your Data Organization](https://media.licdn.com/dms/image/v2/D560DAQEQIaqAbqxJ2Q/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1723231235728?e=2147483647&amp;v=beta&amp;t=Jxs35piAxwTcjk7C1Fb3H7HrvPILqDcVrJ1Rw8llUhQ)
 

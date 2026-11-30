@@ -29,7 +29,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Software%20Development/How%20to%20Get%20a%20Job%20in%20Climate.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Software%20Development/How%20to%20Get%20a%20Job%20in%20Climate.md)
 
 ![How to Get a Job in Climate](https://media.licdn.com/dms/image/v2/D560DAQHwGij3-l5UwQ/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1685997055221?e=2147483647&amp;v=beta&amp;t=HqBwteeo_3F8_660drqpIhZ9QX88Wf4f1nYy5KmyUyw)
 

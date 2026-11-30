@@ -28,7 +28,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Cybersecurity/IT%20Security%20Foundations-%20Operating%20System%20Security.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Cybersecurity/IT%20Security%20Foundations-%20Operating%20System%20Security.md)
 
 ![IT Security Foundations: Operating System Security](https://media.licdn.com/dms/image/v2/C560DAQFhRSWoiaaqLQ/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1651076841233?e=2147483647&amp;v=beta&amp;t=ak7CeNBtS2PMTyNCOYd3o28Egi0fXKu7vW5xBEpq3nI)
 

@@ -33,7 +33,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Cybersecurity/Static%20Application%20Security%20Testing.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Cybersecurity/Static%20Application%20Security%20Testing.md)
 
 ![Static Application Security Testing](https://media.licdn.com/dms/image/v2/D560DAQHrzuHza_4cSA/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1683244233790?e=2147483647&amp;v=beta&amp;t=ehl91Xm-3nQHiP6TLg6CldF4CQdb2jrAe-ZEEBH_yak)
 

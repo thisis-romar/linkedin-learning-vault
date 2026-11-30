@@ -18,7 +18,7 @@ tags:
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Instructors/Network%20and%20System%20Administration/Ed%20Liberman.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Instructors/Network%20and%20System%20Administration/Ed%20Liberman.md)
 
 # Ed Liberman
 

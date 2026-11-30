@@ -33,7 +33,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/DevOps/DevOps%20Foundations-%20Monitoring%20and%20Observability.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/DevOps/DevOps%20Foundations-%20Monitoring%20and%20Observability.md)
 
 ![DevOps Foundations: Monitoring and Observability](https://media.licdn.com/dms/image/v2/D4D0DAQEkT2ZrH_6N_w/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1702681529716?e=2147483647&amp;v=beta&amp;t=GgZMMC0Az7fItVt8tSebIcj_dcJu833s2zBqgRKbd5g)
 

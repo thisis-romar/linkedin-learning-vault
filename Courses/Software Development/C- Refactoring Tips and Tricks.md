@@ -31,7 +31,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Software%20Development/C-%20Refactoring%20Tips%20and%20Tricks.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Software%20Development/C-%20Refactoring%20Tips%20and%20Tricks.md)
 
 ![C# Refactoring Tips and Tricks](https://media.licdn.com/dms/image/v2/D4E0DAQECvctNUeYZPQ/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1694200036676?e=2147483647&amp;v=beta&amp;t=yrLUQyPchW2JE01Xrf6pG9GPAZdJKWnLS2giMi6L4dc)
 

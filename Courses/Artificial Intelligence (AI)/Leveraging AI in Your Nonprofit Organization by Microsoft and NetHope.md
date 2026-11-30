@@ -35,7 +35,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Artificial%20Intelligence%20(AI)/Leveraging%20AI%20in%20Your%20Nonprofit%20Organization%20by%20Microsoft%20and%20NetHope.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Artificial%20Intelligence%20%28AI%29/Leveraging%20AI%20in%20Your%20Nonprofit%20Organization%20by%20Microsoft%20and%20NetHope.md)
 
 ![Leveraging AI in Your Nonprofit Organization by Microsoft and NetHope](https://media.licdn.com/dms/image/v2/D560DAQFtMNofd6ZzFg/learning-public-crop_675_1200/B56ZzpcrEtHMAY-/0/1773443134380?e=2147483647&amp;v=beta&amp;t=XvBqnfYy77x4UzKnyHqhmNJw32zskEUYuMxwTam4xB4)
 

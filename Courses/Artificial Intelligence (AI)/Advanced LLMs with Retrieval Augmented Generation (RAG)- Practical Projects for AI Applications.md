@@ -37,7 +37,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Artificial%20Intelligence%20(AI)/Advanced%20LLMs%20with%20Retrieval%20Augmented%20Generation%20(RAG)-%20Practical%20Projects%20for%20AI%20Applications.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Artificial%20Intelligence%20%28AI%29/Advanced%20LLMs%20with%20Retrieval%20Augmented%20Generation%20%28RAG%29-%20Practical%20Projects%20for%20AI%20Applications.md)
 
 ![Advanced LLMs with Retrieval Augmented Generation (RAG): Practical Projects for AI Applications](https://media.licdn.com/dms/image/v2/D4D0DAQHm8KWdGtJ1lA/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1737652635356?e=2147483647&amp;v=beta&amp;t=HOvvWxkDkc31NHYL42lXRBP0dw5soo71ynibySf8kXk)
 

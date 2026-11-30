@@ -27,7 +27,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Data%20Science/Business%20Analytics%20Foundations-%20Descriptive%2C%20Exploratory%2C%20and%20Explanatory%20Analytics.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Data%20Science/Business%20Analytics%20Foundations-%20Descriptive%2C%20Exploratory%2C%20and%20Explanatory%20Analytics.md)
 
 ![Business Analytics Foundations: Descriptive, Exploratory, and Explanatory Analytics](https://media.licdn.com/dms/image/v2/C4E0DAQF7XhgAA2iHTQ/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1628878734552?e=2147483647&amp;v=beta&amp;t=wcO-7j39sIdoiqJAOC8fWz8Ye0oFMOfwijaccNOyIcA)
 

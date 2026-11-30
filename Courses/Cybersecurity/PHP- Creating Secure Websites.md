@@ -33,7 +33,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Cybersecurity/PHP-%20Creating%20Secure%20Websites.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Cybersecurity/PHP-%20Creating%20Secure%20Websites.md)
 
 ![PHP: Creating Secure Websites](https://media.licdn.com/dms/image/v2/C4E0DAQFFV2cGNYia4A/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1616177761384?e=2147483647&amp;v=beta&amp;t=Y_crBk_mMH-JmxD_gjR55O4Zu2wl4_lQkWLDpLZZ03E)
 

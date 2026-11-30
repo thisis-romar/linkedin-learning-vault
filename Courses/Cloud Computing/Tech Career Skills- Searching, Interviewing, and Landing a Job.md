@@ -38,7 +38,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Cloud%20Computing/Tech%20Career%20Skills-%20Searching%2C%20Interviewing%2C%20and%20Landing%20a%20Job.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Cloud%20Computing/Tech%20Career%20Skills-%20Searching%2C%20Interviewing%2C%20and%20Landing%20a%20Job.md)
 
 ![Tech Career Skills: Searching, Interviewing, and Landing a Job](https://media.licdn.com/dms/image/v2/C4E0DAQFt-vtlJ7YweA/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1589564799693?e=2147483647&amp;v=beta&amp;t=Hr1FcfCLENFz6GfAEXfc7e-w31R91zCJXkd199wHXbw)
 

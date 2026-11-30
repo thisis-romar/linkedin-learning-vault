@@ -44,7 +44,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Software%20Development/Learning%20Functional%20Programming%20with%20JavaScript%20ES6%2B.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Software%20Development/Learning%20Functional%20Programming%20with%20JavaScript%20ES6%2B.md)
 
 ![Learning Functional Programming with JavaScript ES6+](https://media.licdn.com/dms/image/v2/D4E0DAQHBDe-qSJ3vaQ/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1734460645917?e=2147483647&amp;v=beta&amp;t=h4mbUjkb8iOcWM5Bc5zrZmRzeM1wRSkBGsepC50Xkpg)
 
