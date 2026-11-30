@@ -1,4 +1,4 @@
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/README.md)
+> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/main/README.md)
 
 # LinkedIn Learning Vault
 
@@ -12,14 +12,14 @@ Obsidian knowledge vault with 3,600+ interlinked notes from the LinkedIn Learnin
 | Skills | 916 |
 | LinkedIn Official Topics | 12 |
 
-> **You are on `main` — the source-of-truth branch.** Notes use Obsidian `[[wikilinks]]` that won't resolve on GitHub. To browse on GitHub, switch to the **[github-browse](../../tree/github-browse)** branch. To view as a website, visit the **[Quartz site](https://thisis-romar.github.io/linkedin-learning-vault)**.
+> **You are on `obsidian-browse`, the Obsidian source branch.** Open it in Obsidian to use wikilinks, backlinks, and graph view. Browse clickable notes on [main](../../tree/main).
 
 ## How to Access
 
 ### Open in Obsidian (recommended)
 
 ```bash
-git clone https://github.com/thisis-romar/linkedin-learning-vault.git
+git clone --branch obsidian-browse https://github.com/thisis-romar/linkedin-learning-vault.git
 ```
 
 1. Open Obsidian → "Open folder as vault" → select the cloned folder
@@ -32,18 +32,18 @@ git clone https://github.com/thisis-romar/linkedin-learning-vault.git
 
 | Option | URL |
 |---|---|
-| Browse on GitHub (clickable links) | Switch to **[github-browse](../../tree/github-browse)** branch |
+| Browse on GitHub (clickable links) | Open **[main](../../tree/main)** |
 | Browse on the web (full Quartz experience) | **[thisis-romar.github.io/linkedin-learning-vault](https://thisis-romar.github.io/linkedin-learning-vault)** |
 
 ## Branch Structure
 
 | Branch | Purpose |
 |--------|---------|
-| `main` | Source of truth — Obsidian `[[wikilinks]]` format. Clone this for local use. |
-| `github-browse` | Auto-generated — relative markdown links for browsing on GitHub. |
-| `gh-pages` | Auto-generated — Quartz static site deployed to GitHub Pages. |
+| `main` | Default branch. Generated Markdown for browsing on GitHub. |
+| `github-browse` | Compatibility mirror of the GitHub browsing version. |
+| `obsidian-browse` | Source branch with Obsidian wikilinks. Clone this branch for local use. |
 
-Both `github-browse` and `gh-pages` update automatically when `main` is pushed.
+Pushes to `obsidian-browse` regenerate both browsing branches.
 
 ## Vault Structure
 

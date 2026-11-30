@@ -1,11 +1,16 @@
-name: Convert wikilinks → GitHub-browse branch
+name: Publish GitHub browsing branches
 
 on:
   push:
-    branches: [main]
+    branches: [obsidian-browse]
+  workflow_dispatch:
 
 permissions:
   contents: write
+
+concurrency:
+  group: publish-github-browsing-branches
+  cancel-in-progress: false
 
 jobs:
   convert:
@@ -13,20 +18,39 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
+          ref: obsidian-browse
           fetch-depth: 0
 
       - uses: actions/setup-node@v4
         with:
           node-version: 20
 
-      - name: Convert [[wikilinks]] to relative markdown links
+      - name: Convert Obsidian notes for GitHub
         run: node scripts/convert-wikilinks.mjs .
 
-      - name: Push to github-browse branch
+      - name: Publish main and github-browse
+        shell: bash
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git checkout -B github-browse
           git add -A
-          git commit -m "auto: convert wikilinks to markdown links" --allow-empty
-          git push origin github-browse --force
+          tree=$(git write-tree)
+          git fetch origin main github-browse obsidian-browse
+          if [[ $(git rev-parse HEAD) != $(git rev-parse origin/obsidian-browse) ]]; then
+            echo "The source branch advanced. The newer run will publish it."
+            exit 0
+          fi
+
+          updates=()
+          for branch in main github-browse; do
+            parent=$(git rev-parse "origin/$branch")
+            if [[ $(git rev-parse "$parent^{tree}") == "$tree" ]]; then
+              continue
+            fi
+            commit=$(git commit-tree "$tree" -p "$parent" -m "chore: publish GitHub browsing notes")
+            updates+=("$commit:refs/heads/$branch")
+          done
+
+          if (( ${#updates[@]} )); then
+            git push --atomic origin "${updates[@]}"
+          fi
