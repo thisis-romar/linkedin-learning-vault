@@ -40,7 +40,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Software%20Development/Practical%20GitHub%20Copilot.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Software%20Development/Practical%20GitHub%20Copilot.md)
 
 ![Practical GitHub Copilot](https://media.licdn.com/dms/image/v2/D4D0DAQGacnii6uNPrw/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1713479054756?e=2147483647&amp;v=beta&amp;t=2rrEIrPlCr3Ieoev3m863uLTWUHZfd34vOIaxVzMGu4)
 

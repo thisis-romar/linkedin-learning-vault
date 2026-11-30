@@ -37,7 +37,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Cybersecurity/Privacy%2C%20Governance%2C%20and%20Compliance-%20Data%20Classification%20and%20Inventory.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Cybersecurity/Privacy%2C%20Governance%2C%20and%20Compliance-%20Data%20Classification%20and%20Inventory.md)
 
 ![Privacy, Governance, and Compliance: Data Classification and Inventory](https://media.licdn.com/dms/image/v2/C4E0DAQEswW30-zvAbA/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1678306438163?e=2147483647&amp;v=beta&amp;t=G7MWEMeG1WXc7ZKfCmcqrdpn0irc9TzXIZ1-h94aURo)
 

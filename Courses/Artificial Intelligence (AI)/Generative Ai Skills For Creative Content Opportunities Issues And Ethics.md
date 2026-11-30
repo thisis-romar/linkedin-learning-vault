@@ -31,7 +31,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Artificial%20Intelligence%20(AI)/Generative%20Ai%20Skills%20For%20Creative%20Content%20Opportunities%20Issues%20And%20Ethics.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Artificial%20Intelligence%20%28AI%29/Generative%20Ai%20Skills%20For%20Creative%20Content%20Opportunities%20Issues%20And%20Ethics.md)
 
 ![Generative Ai Skills For Creative Content Opportunities Issues And Ethics](https://media.licdn.com/dms/image/v2/D560DAQHHsn5rOhwxog/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1687906359678?e=2147483647&amp;v=beta&amp;t=HUkNhDPpRmNjjIxfw4cHd3dN6_F1Vf-HAhrVw1zH1gI)
 

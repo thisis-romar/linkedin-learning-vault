@@ -35,7 +35,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Artificial%20Intelligence%20(AI)/Responsible%20AI%20Framework%20for%20Your%20Enterprise%20AI%20Product.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Artificial%20Intelligence%20%28AI%29/Responsible%20AI%20Framework%20for%20Your%20Enterprise%20AI%20Product.md)
 
 ![Responsible AI Framework for Your Enterprise AI Product](https://media.licdn.com/dms/image/v2/D4E0DAQFOLD6idifEyA/learning-public-crop_675_1200/B4EZUlW7.JHUAY-/0/1740088525080?e=2147483647&amp;v=beta&amp;t=peMOPseXV6j7wtE5X87kpMUUbplojfeOAqTy2eDn3Wo)
 

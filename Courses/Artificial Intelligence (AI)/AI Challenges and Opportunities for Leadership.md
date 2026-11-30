@@ -32,7 +32,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Artificial%20Intelligence%20(AI)/AI%20Challenges%20and%20Opportunities%20for%20Leadership.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Artificial%20Intelligence%20%28AI%29/AI%20Challenges%20and%20Opportunities%20for%20Leadership.md)
 
 ![AI Challenges and Opportunities for Leadership](https://media.licdn.com/dms/image/v2/D560DAQGYvQ-OAeyO7Q/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1697135680957?e=2147483647&amp;v=beta&amp;t=u1jog8jMVP9ArGuVPKPA0HUctM_UXyF0K2rrjlOyCxc)
 

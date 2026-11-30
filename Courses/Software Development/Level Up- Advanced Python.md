@@ -35,7 +35,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Software%20Development/Level%20Up-%20Advanced%20Python.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Software%20Development/Level%20Up-%20Advanced%20Python.md)
 
 ![Level Up: Advanced Python](https://media.licdn.com/dms/image/v2/D4E0DAQG5HTatEks7cg/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1713900195184?e=2147483647&amp;v=beta&amp;t=qD8ZAycHwEls2pty_rRMw5jplrMvgCaH7oN_U1BMbbQ)
 

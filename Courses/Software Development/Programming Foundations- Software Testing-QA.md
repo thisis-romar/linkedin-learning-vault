@@ -30,7 +30,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Software%20Development/Programming%20Foundations-%20Software%20Testing-QA.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Software%20Development/Programming%20Foundations-%20Software%20Testing-QA.md)
 
 ![Programming Foundations: Software Testing/QA](https://media.licdn.com/dms/image/v2/C4E0DAQHiVNzWsHDZ3A/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1567117712599?e=2147483647&amp;v=beta&amp;t=3SR0C8cBBVaiHkI4XNT8FcgYUqPe2cbyUfLJpfZ9yx8)
 

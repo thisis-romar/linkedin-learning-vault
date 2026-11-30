@@ -30,7 +30,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Artificial%20Intelligence%20(AI)/Applied%20Machine%20Learning%20Ensemble%20Learning.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Artificial%20Intelligence%20%28AI%29/Applied%20Machine%20Learning%20Ensemble%20Learning.md)
 
 ![Applied Machine Learning Ensemble Learning](https://media.licdn.com/dms/image/v2/D4E0DAQHDOm3DVzUfqg/learning-public-crop_675_1200/B4EZUpkmAfGgAY-/0/1740159214378?e=2147483647&amp;v=beta&amp;t=yfB6yVe8_8VeRs3WUksKIF7mdXocVnPFGQPOK-3-UFA)
 

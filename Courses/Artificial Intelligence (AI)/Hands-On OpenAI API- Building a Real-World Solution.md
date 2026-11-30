@@ -40,7 +40,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Artificial%20Intelligence%20(AI)/Hands-On%20OpenAI%20API-%20Building%20a%20Real-World%20Solution.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Artificial%20Intelligence%20%28AI%29/Hands-On%20OpenAI%20API-%20Building%20a%20Real-World%20Solution.md)
 
 ![Hands-On OpenAI API: Building a Real-World Solution](https://media.licdn.com/dms/image/v2/D4D0DAQH1trVwWKdtyA/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1709333885301?e=2147483647&amp;v=beta&amp;t=eF5iTlfk5-4UA5K68mmOSZE_7Tx9CG0uQspF3LN5lrU)
 

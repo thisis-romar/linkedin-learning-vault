@@ -29,7 +29,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Network%20and%20System%20Administration/Red%20Hat%20Certified%20System%20Administrator%20Ex200%20Cert%20Prep%201%20Deploy%20Configure%20And%20Manage.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Network%20and%20System%20Administration/Red%20Hat%20Certified%20System%20Administrator%20Ex200%20Cert%20Prep%201%20Deploy%20Configure%20And%20Manage.md)
 
 ![Red Hat Certified System Administrator Ex200 Cert Prep 1 Deploy Configure And Manage](https://media.licdn.com/dms/image/v2/D560DAQECO9NSG7xOWw/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1709247094765?e=2147483647&amp;v=beta&amp;t=avSBf4J1oElacMXKyX9GwoHo8T14ysdEdKjnrrMCfAg)
 

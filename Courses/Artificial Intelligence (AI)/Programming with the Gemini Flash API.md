@@ -37,7 +37,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Artificial%20Intelligence%20(AI)/Programming%20with%20the%20Gemini%20Flash%20API.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Artificial%20Intelligence%20%28AI%29/Programming%20with%20the%20Gemini%20Flash%20API.md)
 
 ![Programming with the Gemini Flash API](https://media.licdn.com/dms/image/v2/D4D0DAQEAH6lVQicxvA/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1719008964019?e=2147483647&amp;v=beta&amp;t=AtNgoYIgl_o00amicna3y6lADM_ckeYeLQuHg9oSoqA)
 

@@ -37,7 +37,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Data%20Science/Getting%20Started%20with%20Python%20for%20Finance.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Data%20Science/Getting%20Started%20with%20Python%20for%20Finance.md)
 
 ![Getting Started with Python for Finance](https://media.licdn.com/dms/image/v2/D560DAQFpJhiRgrFxPw/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1680625258153?e=2147483647&amp;v=beta&amp;t=ZFBVr4bXqEoUZrHlbmKIJb71FFUT1k2mr2px40ArJj4)
 

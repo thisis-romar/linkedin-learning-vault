@@ -32,7 +32,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/DevOps/Learning%20Jira-%20Leveraging%20Sprints%2C%20Releasing%20Features%2C%20Fixing%20Bugs%2C%20and%20Tracking%20Development.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/DevOps/Learning%20Jira-%20Leveraging%20Sprints%2C%20Releasing%20Features%2C%20Fixing%20Bugs%2C%20and%20Tracking%20Development.md)
 
 ![Learning Jira: Leveraging Sprints, Releasing Features, Fixing Bugs, and Tracking Development](https://media.licdn.com/dms/image/v2/D4E0DAQFJbkeDZ7SFsQ/learning-public-crop_675_1200/B4EZoYEE94J0AY-/0/1761340314316?e=2147483647&amp;v=beta&amp;t=n6xZbdij6Uw6pzM0-oagh74Ahfsm2t2Qc954OfXtfyg)
 

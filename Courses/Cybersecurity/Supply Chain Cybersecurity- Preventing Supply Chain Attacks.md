@@ -36,7 +36,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Cybersecurity/Supply%20Chain%20Cybersecurity-%20Preventing%20Supply%20Chain%20Attacks.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Cybersecurity/Supply%20Chain%20Cybersecurity-%20Preventing%20Supply%20Chain%20Attacks.md)
 
 ![Supply Chain Cybersecurity: Preventing Supply Chain Attacks](https://media.licdn.com/dms/image/v2/C4E0DAQFCsR1jZsjBRw/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1648758486739?e=2147483647&amp;v=beta&amp;t=shoDLb2WVFatyDpWOlZQk5XhAPrrQ4Ng7tXv7skAInM)
 

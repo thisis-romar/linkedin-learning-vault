@@ -40,7 +40,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Software%20Development/Python%20for%20Data%20Analysis-%20Solve%20Real-World%20Challenges.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Software%20Development/Python%20for%20Data%20Analysis-%20Solve%20Real-World%20Challenges.md)
 
 ![Python for Data Analysis: Solve Real-World Challenges](https://media.licdn.com/dms/image/v2/D560DAQHlUfLfnIMhFg/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1719351896347?e=2147483647&amp;v=beta&amp;t=GlqHr_UvDDpzs1w25Lf0OxMMIBbUttMj-d0dajGDuDI)
 

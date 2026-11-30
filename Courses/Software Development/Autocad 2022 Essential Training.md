@@ -27,7 +27,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Software%20Development/Autocad%202022%20Essential%20Training.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Software%20Development/Autocad%202022%20Essential%20Training.md)
 
 ![Autocad 2022 Essential Training](https://media.licdn.com/dms/image/v2/C560DAQEG0xVT2vOWjw/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1616435734667?e=2147483647&amp;v=beta&amp;t=j7ecHThwUM-DQZ9uRJGeeizbCkAH_2N7IP67BmSfoAU)
 

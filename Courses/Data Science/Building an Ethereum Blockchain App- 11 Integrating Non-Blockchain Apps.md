@@ -39,7 +39,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Data%20Science/Building%20an%20Ethereum%20Blockchain%20App-%2011%20Integrating%20Non-Blockchain%20Apps.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Data%20Science/Building%20an%20Ethereum%20Blockchain%20App-%2011%20Integrating%20Non-Blockchain%20Apps.md)
 
 ![Building an Ethereum Blockchain App: 11 Integrating Non-Blockchain Apps](https://media.licdn.com/dms/image/v2/C4D0DAQGLbdUj13DFng/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1629737907530?e=2147483647&amp;v=beta&amp;t=nHR05oydI0A59mbjG8gmXaveqvFCOm7E5dEprnF9mI0)
 

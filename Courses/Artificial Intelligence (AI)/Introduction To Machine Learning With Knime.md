@@ -35,7 +35,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Artificial%20Intelligence%20(AI)/Introduction%20To%20Machine%20Learning%20With%20Knime.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Artificial%20Intelligence%20%28AI%29/Introduction%20To%20Machine%20Learning%20With%20Knime.md)
 
 ![Introduction To Machine Learning With Knime](https://media.licdn.com/dms/image/v2/C4E0DAQFYyCXjRas0qw/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1567113931299?e=2147483647&amp;v=beta&amp;t=hqcbSWu_HbeGES9s1bx4XD2l5-pTSlRjUHImpNkOiRg)
 

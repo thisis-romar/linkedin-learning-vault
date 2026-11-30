@@ -37,7 +37,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Cloud%20Computing/Cloud%20Architecture-%20Advanced%20Concepts.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Cloud%20Computing/Cloud%20Architecture-%20Advanced%20Concepts.md)
 
 ![Cloud Architecture: Advanced Concepts](https://media.licdn.com/dms/image/v2/D4E0DAQFJTeKRYDrjyw/learning-public-crop_675_1200/B4EZXYmBLyHcAc-/0/1743095600151?e=2147483647&amp;v=beta&amp;t=EyTl6UOdp3kORoxvfkb1fQTgEykEmrkemn-GxTc6puE)
 

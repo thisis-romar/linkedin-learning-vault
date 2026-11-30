@@ -33,7 +33,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Web%20Development/Building%20a%20Paid%20Membership%20Site%20with%20Django.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Web%20Development/Building%20a%20Paid%20Membership%20Site%20with%20Django.md)
 
 ![Building a Paid Membership Site with Django](https://media.licdn.com/dms/image/v2/C4E0DAQHCswQe7k_ZlA/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1568669117023?e=2147483647&amp;v=beta&amp;t=HJQfzd3o-clYeXEdKIGEDB7AcywiJlMYWH8ud6SjK6g)
 

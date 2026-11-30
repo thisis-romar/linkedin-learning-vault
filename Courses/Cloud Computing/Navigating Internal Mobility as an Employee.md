@@ -32,7 +32,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Cloud%20Computing/Navigating%20Internal%20Mobility%20as%20an%20Employee.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Cloud%20Computing/Navigating%20Internal%20Mobility%20as%20an%20Employee.md)
 
 ![Navigating Internal Mobility as an Employee](https://media.licdn.com/dms/image/v2/C560DAQGus_xltPdhWw/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1646073323111?e=2147483647&amp;v=beta&amp;t=PADsg7ekU5HwakcxeaVEsP_gjWC18htKz-7ariu2knE)
 

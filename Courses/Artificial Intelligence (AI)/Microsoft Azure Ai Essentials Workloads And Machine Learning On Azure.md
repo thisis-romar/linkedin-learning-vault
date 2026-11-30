@@ -33,7 +33,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Artificial%20Intelligence%20(AI)/Microsoft%20Azure%20Ai%20Essentials%20Workloads%20And%20Machine%20Learning%20On%20Azure.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Artificial%20Intelligence%20%28AI%29/Microsoft%20Azure%20Ai%20Essentials%20Workloads%20And%20Machine%20Learning%20On%20Azure.md)
 
 ![Microsoft Azure Ai Essentials Workloads And Machine Learning On Azure](https://media.licdn.com/dms/image/v2/D4D0DAQHHgbALjUUTXQ/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1732667684549?e=2147483647&amp;v=beta&amp;t=QfzMKn8KSMVgh0UXRjAq62jQXhHve3nvhdUQxT8GT2Q)
 

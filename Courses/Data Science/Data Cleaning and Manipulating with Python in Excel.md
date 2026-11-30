@@ -41,7 +41,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Data%20Science/Data%20Cleaning%20and%20Manipulating%20with%20Python%20in%20Excel.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Data%20Science/Data%20Cleaning%20and%20Manipulating%20with%20Python%20in%20Excel.md)
 
 ![Data Cleaning and Manipulating with Python in Excel](https://media.licdn.com/dms/image/v2/D4E0DAQFFvPbNc2rMCw/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1726528104511?e=2147483647&amp;v=beta&amp;t=UTcTNInBh6S_steKS9hzn5LDigRtycW-pHBWfmB0Zcw)
 

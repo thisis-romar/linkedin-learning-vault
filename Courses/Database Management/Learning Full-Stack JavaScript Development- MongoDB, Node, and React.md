@@ -40,7 +40,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Database%20Management/Learning%20Full-Stack%20JavaScript%20Development-%20MongoDB%2C%20Node%2C%20and%20React.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Database%20Management/Learning%20Full-Stack%20JavaScript%20Development-%20MongoDB%2C%20Node%2C%20and%20React.md)
 
 ![Learning Full-Stack JavaScript Development: MongoDB, Node, and React](https://media.licdn.com/dms/image/v2/C560DAQGx_lsYcLsXOA/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1671474208254?e=2147483647&amp;v=beta&amp;t=iy_3Nlypi8En0a_U0sUmOq5eQRz1i_5Yc6FQkc02OZA)
 

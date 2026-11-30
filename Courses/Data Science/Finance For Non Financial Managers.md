@@ -27,7 +27,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Data%20Science/Finance%20For%20Non%20Financial%20Managers.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Data%20Science/Finance%20For%20Non%20Financial%20Managers.md)
 
 ![Finance For Non Financial Managers](https://media.licdn.com/dms/image/v2/D560DAQE1B6A9yIuxjg/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1713394694274?e=2147483647&amp;v=beta&amp;t=QfeyRf9EQeb30jg1UTfQ2kWusuT-AVzXCwP9zWuAEWI)
 

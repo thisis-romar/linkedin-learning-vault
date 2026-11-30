@@ -29,7 +29,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Artificial%20Intelligence%20(AI)/Prompt%20Engineering%20with%20ChatGPT.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Artificial%20Intelligence%20%28AI%29/Prompt%20Engineering%20with%20ChatGPT.md)
 
 ![Prompt Engineering with ChatGPT](https://media.licdn.com/dms/image/v2/D560DAQEbvCcHVeK8sQ/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1713398114484?e=2147483647&amp;v=beta&amp;t=UUj7lyCKIyutn6Rg8ujKgpsZq3fm6H2l-MtdH0syEQw)
 

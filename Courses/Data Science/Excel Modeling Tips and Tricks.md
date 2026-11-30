@@ -31,7 +31,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Data%20Science/Excel%20Modeling%20Tips%20and%20Tricks.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Data%20Science/Excel%20Modeling%20Tips%20and%20Tricks.md)
 
 ![Excel Modeling Tips and Tricks](https://media.licdn.com/dms/image/v2/D560DAQHrhszx9j3qcQ/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1727300536359?e=2147483647&amp;v=beta&amp;t=SEwpAHsR16IFweHFW3rRdT8JiW-3k_ugHisI8zv63eo)
 

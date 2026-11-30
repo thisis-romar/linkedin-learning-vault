@@ -39,7 +39,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Artificial%20Intelligence%20(AI)/AI%20Data%20Strategy-%20Data%20Procurement%20and%20Storage.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Artificial%20Intelligence%20%28AI%29/AI%20Data%20Strategy-%20Data%20Procurement%20and%20Storage.md)
 
 ![AI Data Strategy: Data Procurement and Storage](https://media.licdn.com/dms/image/v2/D4D0DAQEyf_XnVwwjZQ/learning-public-crop_675_1200/B4DZZu_NUFH4AY-/0/1745618785783?e=2147483647&amp;v=beta&amp;t=5jBVU1DWBFmqQrXDnCgXkdzGmA-Y5c9Ip7M_20Iqkl8)
 

@@ -21,7 +21,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Artificial%20Intelligence%20(AI)/Become%20An%20Ai%20Powered%20People%20Manager.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Artificial%20Intelligence%20%28AI%29/Become%20An%20Ai%20Powered%20People%20Manager.md)
 
 ![Become An Ai Powered People Manager](https://media.licdn.com/dms/image/v2/D560DAQEudnED4s7pjA/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1712945780150?e=2147483647&amp;v=beta&amp;t=BwcIMQRmfwHFC1_Hcev1f2AKgf9HJ1Hbi0Zr63Ehsls)
 

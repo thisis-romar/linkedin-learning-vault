@@ -35,7 +35,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Artificial%20Intelligence%20(AI)/Introduction%20to%20Generative%20AI%20with%20GPT.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Artificial%20Intelligence%20%28AI%29/Introduction%20to%20Generative%20AI%20with%20GPT.md)
 
 ![Introduction to Generative AI with GPT](https://media.licdn.com/dms/image/v2/D560DAQGwDfMc9QeL1g/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1694797635267?e=2147483647&amp;v=beta&amp;t=7DtLZqPwIBlpEit2NhaIX2Rnm16zhLtF97UC30KE3aM)
 

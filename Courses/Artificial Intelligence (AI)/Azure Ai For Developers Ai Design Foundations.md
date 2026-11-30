@@ -34,7 +34,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Artificial%20Intelligence%20(AI)/Azure%20Ai%20For%20Developers%20Ai%20Design%20Foundations.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Artificial%20Intelligence%20%28AI%29/Azure%20Ai%20For%20Developers%20Ai%20Design%20Foundations.md)
 
 ![Azure Ai For Developers Ai Design Foundations](https://media.licdn.com/dms/image/v2/D4D0DAQFgGdrC0BdUqg/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1737481924703?e=2147483647&amp;v=beta&amp;t=Vs9Jngl2eNdOwgn64R-XHFTGVaU23LNQseXo1Y4P3Nw)
 

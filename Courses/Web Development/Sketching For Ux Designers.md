@@ -35,7 +35,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Web%20Development/Sketching%20For%20Ux%20Designers.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Web%20Development/Sketching%20For%20Ux%20Designers.md)
 
 ![Sketching For Ux Designers](https://media.licdn.com/dms/image/v2/C560DAQEyBXP0WKUh3w/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1629490820278?e=2147483647&amp;v=beta&amp;t=JH3HtBwS2hTAN1_o910aS-tu6jfmgKZ4BJwqNg9HlZ8)
 

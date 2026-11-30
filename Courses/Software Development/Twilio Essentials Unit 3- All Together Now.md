@@ -31,7 +31,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Software%20Development/Twilio%20Essentials%20Unit%203-%20All%20Together%20Now.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Software%20Development/Twilio%20Essentials%20Unit%203-%20All%20Together%20Now.md)
 
 ![Twilio Essentials Unit 3: All Together Now](https://media.licdn.com/dms/image/v2/C560DAQEMj9WBPAggqQ/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1661384911941?e=2147483647&amp;v=beta&amp;t=UpRXBv75APup0qWqXt7qrs1_xBq8_ZI6i4199_3Uswk)
 

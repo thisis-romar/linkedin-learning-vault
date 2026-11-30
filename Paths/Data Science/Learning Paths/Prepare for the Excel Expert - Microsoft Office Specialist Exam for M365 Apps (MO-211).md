@@ -48,7 +48,7 @@ course_activity:
 created: '2026-05-03'
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Paths/Data%20Science/Learning%20Paths/Prepare%20for%20the%20Excel%20Expert%20-%20Microsoft%20Office%20Specialist%20Exam%20for%20M365%20Apps%20(MO-211).md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Paths/Data%20Science/Learning%20Paths/Prepare%20for%20the%20Excel%20Expert%20-%20Microsoft%20Office%20Specialist%20Exam%20for%20M365%20Apps%20%28MO-211%29.md)
 
 # Prepare for the Excel Expert - Microsoft Office Specialist Exam for M365 Apps (MO-211)
 

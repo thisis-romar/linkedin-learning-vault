@@ -41,7 +41,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Artificial%20Intelligence%20(AI)/AI%20Product%20Security-%20Building%20Strong%20Data%20Governance%20and%20Protection.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Artificial%20Intelligence%20%28AI%29/AI%20Product%20Security-%20Building%20Strong%20Data%20Governance%20and%20Protection.md)
 
 ![AI Product Security: Building Strong Data Governance and Protection](https://media.licdn.com/dms/image/v2/D4D0DAQGXMEVUJF08sg/learning-public-crop_675_1200/B4DZXtJ7HmG4Ac-/0/1743440557548?e=2147483647&amp;v=beta&amp;t=mR9oJrivaOA6XnusALbRwyhSF97BorAcLWpaM5vBbQ4)
 

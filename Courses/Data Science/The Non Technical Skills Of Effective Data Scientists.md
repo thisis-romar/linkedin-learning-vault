@@ -51,7 +51,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Data%20Science/The%20Non%20Technical%20Skills%20Of%20Effective%20Data%20Scientists.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Data%20Science/The%20Non%20Technical%20Skills%20Of%20Effective%20Data%20Scientists.md)
 
 ![The Non Technical Skills Of Effective Data Scientists](https://media.licdn.com/dms/image/v2/C4E0DAQH_x_tk2JlvNg/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1585762672741?e=2147483647&amp;v=beta&amp;t=wMz-HLsXvB4a5FrJly6jfXvwqzn0Qq6uRETRw_6AJYY)
 

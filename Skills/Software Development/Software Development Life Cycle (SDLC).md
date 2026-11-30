@@ -14,7 +14,7 @@ tags:
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Skills/Software%20Development/Software%20Development%20Life%20Cycle%20(SDLC).md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Skills/Software%20Development/Software%20Development%20Life%20Cycle%20%28SDLC%29.md)
 
 # Software Development Life Cycle (SDLC)
 

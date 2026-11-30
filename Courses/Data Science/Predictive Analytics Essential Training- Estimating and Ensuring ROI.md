@@ -47,7 +47,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Data%20Science/Predictive%20Analytics%20Essential%20Training-%20Estimating%20and%20Ensuring%20ROI.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Data%20Science/Predictive%20Analytics%20Essential%20Training-%20Estimating%20and%20Ensuring%20ROI.md)
 
 ![Predictive Analytics Essential Training: Estimating and Ensuring ROI](https://media.licdn.com/dms/image/v2/C4E0DAQEp6iwGZ9dKPA/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1621608850111?e=2147483647&amp;v=beta&amp;t=Ps6HFse2Kr047XDvBygV6lOph3oarWNIpn_FEch9V9E)
 

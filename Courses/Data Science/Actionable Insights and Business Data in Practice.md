@@ -33,7 +33,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Data%20Science/Actionable%20Insights%20and%20Business%20Data%20in%20Practice.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Data%20Science/Actionable%20Insights%20and%20Business%20Data%20in%20Practice.md)
 
 ![Actionable Insights and Business Data in Practice](https://media.licdn.com/dms/image/v2/D560DAQGkbxybAA3GKA/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1686856002542?e=2147483647&amp;v=beta&amp;t=rCNZEoBOlibvKWkoYotOLg8xqeNdUAVQtaUo0E8AJeQ)
 

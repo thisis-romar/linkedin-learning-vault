@@ -31,7 +31,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Data%20Science/Business%20Analytics%20Foundations-%20Predictive%2C%20Prescriptive%2C%20and%20Experimental%20Analytics.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Data%20Science/Business%20Analytics%20Foundations-%20Predictive%2C%20Prescriptive%2C%20and%20Experimental%20Analytics.md)
 
 ![Business Analytics Foundations: Predictive, Prescriptive, and Experimental Analytics](https://media.licdn.com/dms/image/v2/D560DAQGGMalAIaWm2g/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1719008938569?e=2147483647&amp;v=beta&amp;t=KJ3_7HsH-FQY5w4kr8Kvj46bQ15jaPQ1Dh8oL0nvTHg)
 

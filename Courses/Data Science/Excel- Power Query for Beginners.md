@@ -31,7 +31,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Data%20Science/Excel-%20Power%20Query%20for%20Beginners.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Data%20Science/Excel-%20Power%20Query%20for%20Beginners.md)
 
 ![Excel: Power Query for Beginners](https://media.licdn.com/dms/image/v2/D4E0DAQFYLUkSWYIveg/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1733350326024?e=2147483647&amp;v=beta&amp;t=-DEEY8XhDNT7DiYGsQvcDUzrUn371yaanjKWjcoNWHo)
 

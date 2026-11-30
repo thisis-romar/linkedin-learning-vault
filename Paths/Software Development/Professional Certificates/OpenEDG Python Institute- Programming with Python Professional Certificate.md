@@ -32,7 +32,7 @@ course_activity:
 created: '2026-05-03'
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Paths/Software%20Development/Professional%20Certificates/OpenEDG%20Python%20Institute-%20Programming%20with%20Python%20Professional%20Certificate.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Paths/Software%20Development/Professional%20Certificates/OpenEDG%20Python%20Institute-%20Programming%20with%20Python%20Professional%20Certificate.md)
 
 # OpenEDG Python Institute: Programming with Python Professional Certificate
 

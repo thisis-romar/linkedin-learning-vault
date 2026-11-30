@@ -30,7 +30,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Cloud%20Computing/Google%20Drive%20Essential%20Training%20(2023).md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Cloud%20Computing/Google%20Drive%20Essential%20Training%20%282023%29.md)
 
 ![Google Drive Essential Training (2023)](https://media.licdn.com/dms/image/v2/D560DAQHHBc7o5xcojg/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1684513418360?e=2147483647&amp;v=beta&amp;t=wCcpazZRYaaD2fBVttj8i5ZQcWQAxW-dwC8_nKisdS8)
 

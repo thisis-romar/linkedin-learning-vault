@@ -34,7 +34,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Artificial%20Intelligence%20(AI)/Introduction%20to%20Agentic%20AI-%20Getting%20Started%20with%20AutoGen%20Studio.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Artificial%20Intelligence%20%28AI%29/Introduction%20to%20Agentic%20AI-%20Getting%20Started%20with%20AutoGen%20Studio.md)
 
 ![Introduction to Agentic AI: Getting Started with AutoGen Studio](https://media.licdn.com/dms/image/v2/D4D0DAQGdgiKpsUcTLQ/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1732668205114?e=2147483647&amp;v=beta&amp;t=i_Hm9pIEuGG3bryjFlFDETpTUUovMAj3HuyDxLs5Rhs)
 

@@ -40,7 +40,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Cloud%20Computing/Leading%20with%20Generative%20AI-%20Master%20Change%20Management%20for%20Success.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Cloud%20Computing/Leading%20with%20Generative%20AI-%20Master%20Change%20Management%20for%20Success.md)
 
 ![Leading with Generative AI: Master Change Management for Success](https://media.licdn.com/dms/image/v2/D4E0DAQFmvBf7B5-zzA/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1736530265864?e=2147483647&amp;v=beta&amp;t=wLR35OKH7ufOOcCwMnaLMyaWlBA9-q00JbESkKfXmQU)
 

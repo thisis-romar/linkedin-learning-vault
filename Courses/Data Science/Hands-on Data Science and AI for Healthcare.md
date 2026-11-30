@@ -34,7 +34,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Data%20Science/Hands-on%20Data%20Science%20and%20AI%20for%20Healthcare.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Data%20Science/Hands-on%20Data%20Science%20and%20AI%20for%20Healthcare.md)
 
 ![Hands-on Data Science and AI for Healthcare](https://media.licdn.com/dms/image/v2/D560DAQENDo0afVgyhw/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1690922397149?e=2147483647&amp;v=beta&amp;t=PlN19dIVekKVKpzAKQUfBNQMzmPisNvAwifUrerZg08)
 

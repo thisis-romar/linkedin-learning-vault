@@ -44,7 +44,7 @@ course_activity:
 created: '2026-05-03'
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Paths/DevOps/Learning%20Paths/Develop%20Your%20Skills%20in%20Agile%20Software%20Development.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Paths/DevOps/Learning%20Paths/Develop%20Your%20Skills%20in%20Agile%20Software%20Development.md)
 
 # Develop Your Skills in Agile Software Development
 

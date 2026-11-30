@@ -35,7 +35,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Data%20Science/Excel%20and%20PowerPoint-%20Creating%20High-Impact%20Financial%20Presentations.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Data%20Science/Excel%20and%20PowerPoint-%20Creating%20High-Impact%20Financial%20Presentations.md)
 
 ![Excel and PowerPoint: Creating High-Impact Financial Presentations](https://media.licdn.com/dms/image/v2/D560DAQGrRvl0iYYA7w/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1718224382576?e=2147483647&amp;v=beta&amp;t=fthfc2IsF9CnGeUVDvbFrHhKbCs_JQbviEPwX86rtLk)
 

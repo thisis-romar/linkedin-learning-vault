@@ -33,7 +33,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Web%20Development/ProtoPie%20for%20UX%20Design.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Web%20Development/ProtoPie%20for%20UX%20Design.md)
 
 ![ProtoPie for UX Design](https://media.licdn.com/dms/image/v2/C560DAQEqLK7R7bdWHg/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1634060303945?e=2147483647&amp;v=beta&amp;t=VMi_D0BVPl_HVc9Zol5g6z_DG4AkF956zQbQJ9StPlI)
 

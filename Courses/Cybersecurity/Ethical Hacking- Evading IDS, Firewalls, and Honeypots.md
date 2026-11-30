@@ -32,7 +32,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Cybersecurity/Ethical%20Hacking-%20Evading%20IDS%2C%20Firewalls%2C%20and%20Honeypots.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Cybersecurity/Ethical%20Hacking-%20Evading%20IDS%2C%20Firewalls%2C%20and%20Honeypots.md)
 
 ![Ethical Hacking: Evading IDS, Firewalls, and Honeypots](https://media.licdn.com/dms/image/v2/C4E0DAQF3nBFOXnu5Fg/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1567198584970?e=2147483647&amp;v=beta&amp;t=7zLSOiZTTJ-a-zsDyi8aHdQ1z3e3J3a1HsKpnqp2-9E)
 

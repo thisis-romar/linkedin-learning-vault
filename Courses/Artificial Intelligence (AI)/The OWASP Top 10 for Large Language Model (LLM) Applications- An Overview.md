@@ -36,7 +36,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Artificial%20Intelligence%20(AI)/The%20OWASP%20Top%2010%20for%20Large%20Language%20Model%20(LLM)%20Applications-%20An%20Overview.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Artificial%20Intelligence%20%28AI%29/The%20OWASP%20Top%2010%20for%20Large%20Language%20Model%20%28LLM%29%20Applications-%20An%20Overview.md)
 
 ![The OWASP Top 10 for Large Language Model (LLM) Applications: An Overview](https://media.licdn.com/dms/image/v2/D560DAQG5FnJhzlXLyw/learning-public-crop_675_1200/B56ZiAaIhGHMAk-/0/1754500991365?e=2147483647&amp;v=beta&amp;t=Mj_hHrnQ1IAHYeXCTXVjvjXbfPr1_zdIfxM3bf9rI3k)
 

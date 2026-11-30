@@ -32,7 +32,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Cybersecurity/WordPress-%20Custom%20Post%20Types%20and%20Taxonomies.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Cybersecurity/WordPress-%20Custom%20Post%20Types%20and%20Taxonomies.md)
 
 ![WordPress: Custom Post Types and Taxonomies](https://media.licdn.com/dms/image/v2/C4E0DAQHOaQ6P8g5Ihg/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1567118357194?e=2147483647&amp;v=beta&amp;t=-ky-6r_5sp3HDdDg4CJJL442J090Pyvyvfp15FHzmWw)
 

@@ -50,7 +50,7 @@ course_activity:
 created: '2026-05-03'
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Paths/Artificial%20Intelligence%20(AI)/Learning%20Paths/Leverage%20AI%20as%20a%20Cybersecurity%20Analyst.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Paths/Artificial%20Intelligence%20%28AI%29/Learning%20Paths/Leverage%20AI%20as%20a%20Cybersecurity%20Analyst.md)
 
 # Leverage AI as a Cybersecurity Analyst
 

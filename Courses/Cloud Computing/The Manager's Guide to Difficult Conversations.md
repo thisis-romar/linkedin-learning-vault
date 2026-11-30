@@ -30,7 +30,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Cloud%20Computing/The%20Manager's%20Guide%20to%20Difficult%20Conversations.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Cloud%20Computing/The%20Manager%27s%20Guide%20to%20Difficult%20Conversations.md)
 
 ![The Manager's Guide to Difficult Conversations](https://media.licdn.com/dms/image/v2/C4E0DAQEwW3mZ1jF7kw/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1581358192160?e=2147483647&amp;v=beta&amp;t=DG1dkCksuZ4r8KDbw-JZlQLC6GUsMikZ97ueABEfJKA)
 

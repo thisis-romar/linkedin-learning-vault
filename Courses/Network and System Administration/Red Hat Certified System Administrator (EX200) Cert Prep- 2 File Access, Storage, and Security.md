@@ -31,7 +31,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Network%20and%20System%20Administration/Red%20Hat%20Certified%20System%20Administrator%20(EX200)%20Cert%20Prep-%202%20File%20Access%2C%20Storage%2C%20and%20Security.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Network%20and%20System%20Administration/Red%20Hat%20Certified%20System%20Administrator%20%28EX200%29%20Cert%20Prep-%202%20File%20Access%2C%20Storage%2C%20and%20Security.md)
 
 ![Red Hat Certified System Administrator (EX200) Cert Prep: 2 File Access, Storage, and Security](https://media.licdn.com/dms/image/v2/C4E0DAQHTHnWS_dwmLw/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1610648353099?e=2147483647&amp;v=beta&amp;t=lJ3xS1BjrsrQfJBNqp2KWleqCP6J-_anbXqZVIWuli4)
 

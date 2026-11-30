@@ -34,7 +34,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Web%20Development/ASP.NET%20Core-%20Token-Based%20Authentication.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Web%20Development/ASP.NET%20Core-%20Token-Based%20Authentication.md)
 
 ![ASP.NET Core: Token-Based Authentication](https://media.licdn.com/dms/image/v2/C560DAQFnlnbspVQ8Nw/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1629914997184?e=2147483647&amp;v=beta&amp;t=h8l95VZ9QNX4Cc4yLNypgET229UYJUIj9pzD2hG4VDg)
 

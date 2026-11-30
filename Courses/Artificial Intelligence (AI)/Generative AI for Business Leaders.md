@@ -47,7 +47,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Artificial%20Intelligence%20(AI)/Generative%20AI%20for%20Business%20Leaders.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Artificial%20Intelligence%20%28AI%29/Generative%20AI%20for%20Business%20Leaders.md)
 
 ![Generative AI for Business Leaders](https://media.licdn.com/dms/image/v2/C4D0DAQHsCAbXLw-NOw/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1678753390059?e=2147483647&amp;v=beta&amp;t=-IPCbZgaT8Hdqta0_7LkU5iqDv5eXJ0PVpeT6-0BamE)
 

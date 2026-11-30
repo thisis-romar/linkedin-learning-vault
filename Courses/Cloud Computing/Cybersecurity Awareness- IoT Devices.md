@@ -34,7 +34,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Cloud%20Computing/Cybersecurity%20Awareness-%20IoT%20Devices.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Cloud%20Computing/Cybersecurity%20Awareness-%20IoT%20Devices.md)
 
 ![Cybersecurity Awareness: IoT Devices](https://media.licdn.com/dms/image/v2/D560DAQGmx6_uRJoSGg/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1696016243531?e=2147483647&amp;v=beta&amp;t=zqWy-A9QfULbYtPluYrTm5emoNm2hvP509ASCYwSWuc)
 

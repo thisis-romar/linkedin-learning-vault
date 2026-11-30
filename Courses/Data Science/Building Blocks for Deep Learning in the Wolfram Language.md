@@ -33,7 +33,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Data%20Science/Building%20Blocks%20for%20Deep%20Learning%20in%20the%20Wolfram%20Language.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Data%20Science/Building%20Blocks%20for%20Deep%20Learning%20in%20the%20Wolfram%20Language.md)
 
 ![Building Blocks for Deep Learning in the Wolfram Language](https://media.licdn.com/dms/image/v2/D560DAQGkt7O1q9cyow/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1703196542096?e=2147483647&amp;v=beta&amp;t=TwwE6EX1MbPtHShoYkdFKYWfFQ5NuLTvgZPhxwyND9o)
 

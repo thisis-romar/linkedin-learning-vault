@@ -32,7 +32,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Artificial%20Intelligence%20(AI)/Machine%20Learning%20and%20AI%20Foundations-%20Clustering%20and%20Association.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Artificial%20Intelligence%20%28AI%29/Machine%20Learning%20and%20AI%20Foundations-%20Clustering%20and%20Association.md)
 
 ![Machine Learning and AI Foundations: Clustering and Association](https://media.licdn.com/dms/image/v2/D4D0DAQESH_ejD_5LfQ/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1707244928378?e=2147483647&amp;v=beta&amp;t=L9-ZdmsgChOHq_pRQ2lBpHkykKmBXpe-gOkNi4wffoc)
 

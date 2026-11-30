@@ -34,7 +34,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Cybersecurity/Ethical%20Hacking-%20Cryptography.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Cybersecurity/Ethical%20Hacking-%20Cryptography.md)
 
 ![Ethical Hacking: Cryptography](https://media.licdn.com/dms/image/v2/D560DAQGG4-UYH329Zw/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1719250386965?e=2147483647&amp;v=beta&amp;t=8wGTn97slTVByJdl9jlgYOlWQwVb1gg2NQTtcHE5KRY)
 

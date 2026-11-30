@@ -26,7 +26,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Cloud%20Computing/Azure%20Data%20Lake%20for%20Developers.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Cloud%20Computing/Azure%20Data%20Lake%20for%20Developers.md)
 
 ![Azure Data Lake for Developers](https://media.licdn.com/dms/image/v2/C560DAQHlTO5gx6mu8Q/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1638983225920?e=2147483647&amp;v=beta&amp;t=yghUh9Q_PGWtl5i6BMYenewGLB_XLhmrUrdyrWH-xEs)
 

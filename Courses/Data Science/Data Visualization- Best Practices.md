@@ -38,7 +38,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Data%20Science/Data%20Visualization-%20Best%20Practices.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Data%20Science/Data%20Visualization-%20Best%20Practices.md)
 
 ![Data Visualization: Best Practices](https://media.licdn.com/dms/image/v2/C560DAQHWQHMbXFonsg/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1639077171142?e=2147483647&amp;v=beta&amp;t=Yv_P3__ILdEKNPruShX9wr70tyxX6s1vQg8RSKQ8K2I)
 

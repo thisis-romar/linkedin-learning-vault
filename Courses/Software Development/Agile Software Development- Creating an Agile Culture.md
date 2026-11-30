@@ -31,7 +31,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Software%20Development/Agile%20Software%20Development-%20Creating%20an%20Agile%20Culture.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Software%20Development/Agile%20Software%20Development-%20Creating%20an%20Agile%20Culture.md)
 
 ![Agile Software Development: Creating an Agile Culture](https://media.licdn.com/dms/image/v2/C4E0DAQFTIKA7Lo-4mQ/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1579286626350?e=2147483647&amp;v=beta&amp;t=xLp0heYL0pFE6fX1ESzeaFCoqSY1oDMnAn9l5_Ma2xU)
 

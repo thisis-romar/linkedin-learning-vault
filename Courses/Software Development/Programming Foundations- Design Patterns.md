@@ -24,7 +24,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Software%20Development/Programming%20Foundations-%20Design%20Patterns.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Software%20Development/Programming%20Foundations-%20Design%20Patterns.md)
 
 ![Programming Foundations: Design Patterns](https://media.licdn.com/dms/image/v2/C4E0DAQGioJ473fzHuQ/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1568669791879?e=2147483647&amp;v=beta&amp;t=hS27rzezTdIQUJxzm2xerXVmvMuiIUfPi7JuEbLOTJE)
 

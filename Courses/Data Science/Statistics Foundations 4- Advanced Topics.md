@@ -30,7 +30,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Data%20Science/Statistics%20Foundations%204-%20Advanced%20Topics.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Data%20Science/Statistics%20Foundations%204-%20Advanced%20Topics.md)
 
 ![Statistics Foundations 4: Advanced Topics](https://media.licdn.com/dms/image/v2/C560DAQHKfvcGCiimkg/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1660065129587?e=2147483647&amp;v=beta&amp;t=SovuylB0qZPGQ7vUUlDvanxxVMOAhrFX9B8mk3ZxuVk)
 

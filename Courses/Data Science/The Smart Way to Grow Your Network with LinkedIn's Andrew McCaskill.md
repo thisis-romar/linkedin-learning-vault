@@ -31,7 +31,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Data%20Science/The%20Smart%20Way%20to%20Grow%20Your%20Network%20with%20LinkedIn's%20Andrew%20McCaskill.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Data%20Science/The%20Smart%20Way%20to%20Grow%20Your%20Network%20with%20LinkedIn%27s%20Andrew%20McCaskill.md)
 
 ![The Smart Way to Grow Your Network with LinkedIn's Andrew McCaskill](https://media.licdn.com/dms/image/v2/D4E0DAQGlG0YgmwssAg/learning-public-crop_675_1200/B4EZekETDxG4Ac-/0/1750804279820?e=2147483647&amp;v=beta&amp;t=zlceYtdAny40Zw3Ul1-XoOOMnh1E8G0YfJRICgHA4Yw)
 

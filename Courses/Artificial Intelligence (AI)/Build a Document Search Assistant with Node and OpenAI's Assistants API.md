@@ -38,7 +38,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Artificial%20Intelligence%20(AI)/Build%20a%20Document%20Search%20Assistant%20with%20Node%20and%20OpenAI's%20Assistants%20API.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Artificial%20Intelligence%20%28AI%29/Build%20a%20Document%20Search%20Assistant%20with%20Node%20and%20OpenAI%27s%20Assistants%20API.md)
 
 ![Build a Document Search Assistant with Node and OpenAI's Assistants API](https://media.licdn.com/dms/image/v2/D4E0DAQFSaMbZdEEuQw/learning-public-crop_675_1200/B4EZUpj70dH0AY-/0/1740159041480?e=2147483647&amp;v=beta&amp;t=H3NVnGo6IVv-kL1C-0-4w-_xxO_Dmw90i2w8jIjXykE)
 

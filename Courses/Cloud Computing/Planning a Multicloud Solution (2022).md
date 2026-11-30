@@ -36,7 +36,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Cloud%20Computing/Planning%20a%20Multicloud%20Solution%20(2022).md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Cloud%20Computing/Planning%20a%20Multicloud%20Solution%20%282022%29.md)
 
 ![Planning a Multicloud Solution (2022)](https://media.licdn.com/dms/image/v2/C560DAQG2JMplYIj4qw/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1659469560604?e=2147483647&amp;v=beta&amp;t=Bzge8_b0CaUdOdpNsomcATHHZ60k-F5u3myNsed7nBI)
 

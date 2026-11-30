@@ -33,7 +33,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Artificial%20Intelligence%20(AI)/ChatGPT-%20Crafting%20Exceptional%20GPTs%20for%20Enhanced%20Productivity%20and%20Innovation.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Artificial%20Intelligence%20%28AI%29/ChatGPT-%20Crafting%20Exceptional%20GPTs%20for%20Enhanced%20Productivity%20and%20Innovation.md)
 
 ![ChatGPT: Crafting Exceptional GPTs for Enhanced Productivity and Innovation](https://media.licdn.com/dms/image/v2/D560DAQFUqm3mpYOMSg/learning-public-crop_675_1200/B56ZS92NixGsAc-/0/1738351893411?e=2147483647&amp;v=beta&amp;t=5zvzO-nOEjMdkkACC8Hho5XujaBxfAG8Yoy6V_Opv6A)
 

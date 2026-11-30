@@ -29,7 +29,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Cybersecurity/Project%20Management-%20International%20Projects.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Cybersecurity/Project%20Management-%20International%20Projects.md)
 
 ![Project Management: International Projects](https://media.licdn.com/dms/image/v2/C4E0DAQF2tFnHsWBbiQ/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1610746897809?e=2147483647&amp;v=beta&amp;t=Wm9f5vThmJQa6bFbkl9T-w-QUH72Pbiq9YwNurJ-9jY)
 

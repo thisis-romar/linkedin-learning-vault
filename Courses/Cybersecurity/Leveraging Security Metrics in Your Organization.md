@@ -35,7 +35,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Cybersecurity/Leveraging%20Security%20Metrics%20in%20Your%20Organization.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Cybersecurity/Leveraging%20Security%20Metrics%20in%20Your%20Organization.md)
 
 ![Leveraging Security Metrics in Your Organization](https://media.licdn.com/dms/image/v2/C560DAQF54PFWnjZ7Qw/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1624651412738?e=2147483647&amp;v=beta&amp;t=HmXmp-A4Iw49PsbrgaWhO9TQnh-FO625nJWyOyjhOKw)
 

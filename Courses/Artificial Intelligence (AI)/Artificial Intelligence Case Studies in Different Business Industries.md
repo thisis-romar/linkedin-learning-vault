@@ -33,7 +33,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Artificial%20Intelligence%20(AI)/Artificial%20Intelligence%20Case%20Studies%20in%20Different%20Business%20Industries.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Artificial%20Intelligence%20%28AI%29/Artificial%20Intelligence%20Case%20Studies%20in%20Different%20Business%20Industries.md)
 
 ![Artificial Intelligence Case Studies in Different Business Industries](https://media.licdn.com/dms/image/v2/D560DAQE3WsFphPrNDg/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1685033610572?e=2147483647&amp;v=beta&amp;t=fNXSi9QRTsyi1RS-EtPfRQcRjgy57QOfDLBeqAw3O_g)
 

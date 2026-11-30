@@ -38,7 +38,7 @@ course_activity:
 created: '2026-05-03'
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Paths/Artificial%20Intelligence%20(AI)/Learning%20Paths/AI%20Regulations%20for%20Business%20Leaders-%20The%20EU%20AI%20Act%20and%20More.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Paths/Artificial%20Intelligence%20%28AI%29/Learning%20Paths/AI%20Regulations%20for%20Business%20Leaders-%20The%20EU%20AI%20Act%20and%20More.md)
 
 # AI Regulations for Business Leaders: The EU AI Act and More
 

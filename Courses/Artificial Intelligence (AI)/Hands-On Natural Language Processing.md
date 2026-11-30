@@ -34,7 +34,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Artificial%20Intelligence%20(AI)/Hands-On%20Natural%20Language%20Processing.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Artificial%20Intelligence%20%28AI%29/Hands-On%20Natural%20Language%20Processing.md)
 
 ![Hands-On Natural Language Processing](https://media.licdn.com/dms/image/v2/D4E0DAQFR63o-jjWjyw/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1726521550716?e=2147483647&amp;v=beta&amp;t=lhmEHIkzeH3VqqCUqzKT4XNNRGMESTrEx8aL985Uq6w)
 

@@ -33,7 +33,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Web%20Development/React-%20Testing%20and%20Debugging.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Web%20Development/React-%20Testing%20and%20Debugging.md)
 
 ![React: Testing and Debugging](https://media.licdn.com/dms/image/v2/D4E0DAQHBryMEI_iM-g/learning-public-crop_675_1200/B4EZYbJj22HcAY-/0/1744212213875?e=2147483647&amp;v=beta&amp;t=o3URCyLQJOCiA-wJb7KVYCcHv_jxaK-eK2YJEVGTp48)
 

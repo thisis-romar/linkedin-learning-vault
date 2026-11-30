@@ -31,7 +31,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Web%20Development/Live%20Streaming%20on%20LinkedIn.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Web%20Development/Live%20Streaming%20on%20LinkedIn.md)
 
 ![Live Streaming on LinkedIn](https://media.licdn.com/dms/image/v2/C560DAQGuguRzcscSBg/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1656536095107?e=2147483647&amp;v=beta&amp;t=62TwAhRVIFPnAWNG0Hprdzx4RLN9iNs-Txvj4RAXZ8M)
 

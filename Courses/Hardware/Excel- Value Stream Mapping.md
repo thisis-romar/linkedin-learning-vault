@@ -22,7 +22,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Hardware/Excel-%20Value%20Stream%20Mapping.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Hardware/Excel-%20Value%20Stream%20Mapping.md)
 
 ![Excel: Value Stream Mapping](https://media.licdn.com/dms/image/v2/C4E0DAQFAwRoAKWf9yg/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1584485746573?e=2147483647&amp;v=beta&amp;t=xyw7oOGea6fc1IynyQa7UoGqt2VZHmI_lGK7ANDIjG4)
 

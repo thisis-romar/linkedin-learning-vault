@@ -24,7 +24,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Data%20Science/Excel%20Statistics%20Essential%20Training-%202.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Data%20Science/Excel%20Statistics%20Essential%20Training-%202.md)
 
 ![Excel Statistics Essential Training: 2](https://media.licdn.com/dms/image/v2/D560DAQEuHafUW6Iylg/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1696279038859?e=2147483647&amp;v=beta&amp;t=UpPvGVrMkRh8YiRsBUa8j_fDum9EsWXw86AH14Hf7Dc)
 

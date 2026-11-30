@@ -34,7 +34,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Artificial%20Intelligence%20(AI)/Data%20Integration%20And%20Api%20Development%20For%20Ai%20Applications.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Artificial%20Intelligence%20%28AI%29/Data%20Integration%20And%20Api%20Development%20For%20Ai%20Applications.md)
 
 ![Data Integration And Api Development For Ai Applications](https://media.licdn.com/dms/image/v2/D4E0DAQF3eB2Kr1sDGQ/learning-public-crop_675_1200/B4EZb0wdpRHcAY-/0/1747863067825?e=2147483647&amp;v=beta&amp;t=flbMfv7yDJSkC4vIZA-8jL3yT4zmGCIHgKKwow91l7s)
 

@@ -32,7 +32,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Database%20Management/Graph%20Databases-%20Neo4j%20for%20Complex%20Data%20Relationships.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Database%20Management/Graph%20Databases-%20Neo4j%20for%20Complex%20Data%20Relationships.md)
 
 ![Graph Databases: Neo4j for Complex Data Relationships](https://media.licdn.com/dms/image/v2/C4E0DAQE1LvNesh6fIg/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1663090796489?e=2147483647&amp;v=beta&amp;t=JOjohJQBaSeQdeEFF8-U2hUKzgAYfE42OHHHhoISkoA)
 

@@ -31,7 +31,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Web%20Development/UX%20Deep%20Dive-%20Foundational%20Research.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Web%20Development/UX%20Deep%20Dive-%20Foundational%20Research.md)
 
 ![UX Deep Dive: Foundational Research](https://media.licdn.com/dms/image/v2/C560DAQFKkVNasvQaZw/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1613175857531?e=2147483647&amp;v=beta&amp;t=o3MN3A5uSy3Bzum1u43RNIAZsJ-_Cp16ZlgdsO7q7U4)
 

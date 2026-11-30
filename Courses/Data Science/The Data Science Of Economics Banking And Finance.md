@@ -33,7 +33,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Data%20Science/The%20Data%20Science%20Of%20Economics%20Banking%20And%20Finance.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Data%20Science/The%20Data%20Science%20Of%20Economics%20Banking%20And%20Finance.md)
 
 ![The Data Science Of Economics Banking And Finance](https://media.licdn.com/dms/image/v2/D4D0DAQGG7C3XytgA3Q/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1715275982013?e=2147483647&amp;v=beta&amp;t=Pbtd1dAoFsZpR2OanG2jbA-wiredu-hxFCZUzqoTd28)
 

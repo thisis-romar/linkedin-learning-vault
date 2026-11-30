@@ -34,7 +34,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Data%20Science/Problem-Solving%20Strategies%20for%20Data%20Engineers.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Data%20Science/Problem-Solving%20Strategies%20for%20Data%20Engineers.md)
 
 ![Problem-Solving Strategies for Data Engineers](https://media.licdn.com/dms/image/v2/D560DAQHbAbSH4NO6OQ/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1687393016434?e=2147483647&amp;v=beta&amp;t=zgcuvpASDV1aptR6vh5JPqJmdcZCebBIYuuyMv_-Cbw)
 

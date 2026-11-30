@@ -42,7 +42,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Data%20Science/Data%20Science%20Foundations-%20Fundamentals.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Data%20Science/Data%20Science%20Foundations-%20Fundamentals.md)
 
 ![Data Science Foundations: Fundamentals](https://media.licdn.com/dms/image/v2/D4E0DAQFpVoNDHqbSWw/learning-public-crop_675_1200/B4EZVIovtaHcAY-/0/1740680396250?e=2147483647&amp;v=beta&amp;t=UhUAe66lLpRQn_9_9hpV9wScF3tRJNIy5QU9kXiCI18)
 

@@ -38,7 +38,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Network%20and%20System%20Administration/Process%20Mining%20for%20Robotic%20Process%20Automation.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Network%20and%20System%20Administration/Process%20Mining%20for%20Robotic%20Process%20Automation.md)
 
 ![Process Mining for Robotic Process Automation](https://media.licdn.com/dms/image/v2/C560DAQG_HD0ooAtefQ/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1653415045934?e=2147483647&amp;v=beta&amp;t=GxnR8XsGoFGqb-CWstQm8OQS5_kxMfDby7PV4KQheBI)
 

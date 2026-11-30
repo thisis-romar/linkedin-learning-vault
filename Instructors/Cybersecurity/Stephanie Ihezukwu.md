@@ -18,7 +18,7 @@ tags:
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Instructors/Cybersecurity/Stephanie%20Ihezukwu.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Instructors/Cybersecurity/Stephanie%20Ihezukwu.md)
 
 # Stephanie Ihezukwu
 

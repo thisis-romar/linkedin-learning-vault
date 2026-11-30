@@ -35,7 +35,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Artificial%20Intelligence%20(AI)/Building%20Intelligent%20Chatbots%20on%20AWS.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Artificial%20Intelligence%20%28AI%29/Building%20Intelligent%20Chatbots%20on%20AWS.md)
 
 ![Building Intelligent Chatbots on AWS](https://media.licdn.com/dms/image/v2/D4E0DAQFVuca7pibCRQ/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1695147619822?e=2147483647&amp;v=beta&amp;t=5nJbLKeX1sVhWFmVZXZG_74Fz9rc9Jt5oQBEnvN9KuM)
 

@@ -34,7 +34,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Data%20Science/Data%20Science%20for%20Java%20Developers.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Data%20Science/Data%20Science%20for%20Java%20Developers.md)
 
 ![Data Science for Java Developers](https://media.licdn.com/dms/image/v2/C4D0DAQGddjNt93pQww/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1616445753231?e=2147483647&amp;v=beta&amp;t=y7ju0mAE3Q4Xqb_SXPTP5KEl2kmxG-uO4FFDQbUaSdY)
 

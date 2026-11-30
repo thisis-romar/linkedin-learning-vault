@@ -38,7 +38,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Data%20Science/Advanced%20SQL%20for%20Data%20Scientists.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Data%20Science/Advanced%20SQL%20for%20Data%20Scientists.md)
 
 ![Advanced SQL for Data Scientists](https://media.licdn.com/dms/image/v2/C560DAQGQCYHPT8oZGA/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1621968587563?e=2147483647&amp;v=beta&amp;t=ZVs4_6wN_VLODDTn_8fVrL1C6b0pLj6l_V3wW4H2BHQ)
 

@@ -32,7 +32,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Cloud%20Computing/Trello%20Essential%20Training.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Cloud%20Computing/Trello%20Essential%20Training.md)
 
 ![Trello Essential Training](https://media.licdn.com/dms/image/v2/D560DAQHr8bNxFFmQDA/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1689703987904?e=2147483647&amp;v=beta&amp;t=Qge-rCjuuircZbk8V1WP5NDe280T4lzEVbKE3uVwlHA)
 

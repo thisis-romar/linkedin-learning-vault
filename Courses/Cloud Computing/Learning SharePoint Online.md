@@ -31,7 +31,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Cloud%20Computing/Learning%20SharePoint%20Online.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Cloud%20Computing/Learning%20SharePoint%20Online.md)
 
 ![Learning SharePoint Online](https://media.licdn.com/dms/image/v2/C4E0DAQFQZHk1W5XV6Q/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1571073354996?e=2147483647&amp;v=beta&amp;t=Erloliv5loakbBeQcRvsrLFURKwenvPO067nAlAHH0o)
 

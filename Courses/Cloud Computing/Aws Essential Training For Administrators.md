@@ -30,7 +30,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Cloud%20Computing/Aws%20Essential%20Training%20For%20Administrators.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Cloud%20Computing/Aws%20Essential%20Training%20For%20Administrators.md)
 
 ![Aws Essential Training For Administrators](https://media.licdn.com/dms/image/v2/D560DAQFXU6taFkdJuw/learning-public-crop_675_1200/B56ZrbafvrMIAY-/0/1764617747985?e=2147483647&amp;v=beta&amp;t=QzH5fv2XogLD0YfjuMHX8JcfUDVd1S-zYzvwjd5mU6M)
 

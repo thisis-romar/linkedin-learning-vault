@@ -23,7 +23,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Software%20Development/Web%20Security-%20OAuth%20and%20OpenID%20Connect.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Software%20Development/Web%20Security-%20OAuth%20and%20OpenID%20Connect.md)
 
 ![Web Security: OAuth and OpenID Connect](https://media.licdn.com/dms/image/v2/D560DAQE_ANjrzwRsMA/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1698269406260?e=2147483647&amp;v=beta&amp;t=U8zGZl8pEp_WV_Yq4cR7WwTFuX8zMmNr8sxIkyYxtEU)
 

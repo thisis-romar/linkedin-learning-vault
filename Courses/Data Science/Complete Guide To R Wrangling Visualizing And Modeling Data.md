@@ -42,7 +42,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Data%20Science/Complete%20Guide%20To%20R%20Wrangling%20Visualizing%20And%20Modeling%20Data.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Data%20Science/Complete%20Guide%20To%20R%20Wrangling%20Visualizing%20And%20Modeling%20Data.md)
 
 ![Complete Guide To R Wrangling Visualizing And Modeling Data](https://media.licdn.com/dms/image/v2/D560DAQF4IlE2N3NLNw/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1710373799323?e=2147483647&amp;v=beta&amp;t=PAyVn9yMRMLTGBzgMFRtjohB8JvsUJYp2WnwrlSoyTE)
 

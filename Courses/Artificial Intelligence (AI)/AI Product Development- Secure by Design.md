@@ -37,7 +37,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Artificial%20Intelligence%20(AI)/AI%20Product%20Development-%20Secure%20by%20Design.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Artificial%20Intelligence%20%28AI%29/AI%20Product%20Development-%20Secure%20by%20Design.md)
 
 ![AI Product Development: Secure by Design](https://media.licdn.com/dms/image/v2/D4E0DAQEdArvevem1aw/learning-public-crop_675_1200/B4EZWHKflXG0Ak-/0/1741729430477?e=2147483647&amp;v=beta&amp;t=7Tjnj11HiiUV3qoS-vrhzNLXqf6noutnZKejmTjHeVI)
 

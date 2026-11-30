@@ -21,7 +21,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Artificial%20Intelligence%20(AI)/Vibe%20Coding%20Fundamentals%20Tools%20And%20Best%20Practices.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Artificial%20Intelligence%20%28AI%29/Vibe%20Coding%20Fundamentals%20Tools%20And%20Best%20Practices.md)
 
 ![Vibe Coding Fundamentals Tools And Best Practices](https://media.licdn.com/dms/image/v2/D4D0DAQGpY8IbyiIIeQ/learning-public-crop_675_1200/B4DZaDsp8rGgAY-/0/1745966243879?e=2147483647&amp;v=beta&amp;t=UH7bzSr6asHZX949X4DtV18Xpa3aYpxGo0aL8AxrTHY)
 

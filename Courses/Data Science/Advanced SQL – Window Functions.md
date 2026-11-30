@@ -33,7 +33,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Data%20Science/Advanced%20SQL%20%E2%80%93%20Window%20Functions.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Data%20Science/Advanced%20SQL%20%E2%80%93%20Window%20Functions.md)
 
 ![Advanced  SQL – Window Functions](https://media.licdn.com/dms/image/v2/C4E0DAQFmu57eVx6ZjA/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1590514876110?e=2147483647&amp;v=beta&amp;t=11fO-8Z6oGt2D_NpzeQYE_s-2GFh3vgdpDnJg3ursU4)
 

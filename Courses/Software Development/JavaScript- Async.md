@@ -31,7 +31,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Software%20Development/JavaScript-%20Async.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Software%20Development/JavaScript-%20Async.md)
 
 ![JavaScript: Async](https://media.licdn.com/dms/image/v2/C4E0DAQHygexut8bMMQ/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1635186525102?e=2147483647&amp;v=beta&amp;t=PUChXOd3hEVFLxFL4P-3ZFBGhpCnPMLyjywoxjCeiRg)
 

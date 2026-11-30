@@ -35,7 +35,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Artificial%20Intelligence%20(AI)/AI%20Text%20Summarization%20with%20Hugging%20Face.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Artificial%20Intelligence%20%28AI%29/AI%20Text%20Summarization%20with%20Hugging%20Face.md)
 
 ![AI Text Summarization with Hugging Face](https://media.licdn.com/dms/image/v2/D4D0DAQFsoegl9JPPtQ/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1707244998089?e=2147483647&amp;v=beta&amp;t=vXBLNsUDreVFjATI6mrZEIAy6JXjfbbmMP_lbB30260)
 

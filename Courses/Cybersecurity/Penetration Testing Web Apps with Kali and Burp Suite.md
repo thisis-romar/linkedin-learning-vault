@@ -31,7 +31,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Cybersecurity/Penetration%20Testing%20Web%20Apps%20with%20Kali%20and%20Burp%20Suite.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Cybersecurity/Penetration%20Testing%20Web%20Apps%20with%20Kali%20and%20Burp%20Suite.md)
 
 ![Penetration Testing Web Apps with Kali and Burp Suite](https://media.licdn.com/dms/image/v2/C4E0DAQEkWyYAAMz_-A/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1664314084893?e=2147483647&amp;v=beta&amp;t=PNGaWMiPQSNBxKI25IfN99PKNRUttTeopw1cxPrXQR0)
 

@@ -38,7 +38,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Artificial%20Intelligence%20(AI)/Generative%20AI%20Imaging-%20What%20Creative%20Pros%20Need%20to%20Know.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Artificial%20Intelligence%20%28AI%29/Generative%20AI%20Imaging-%20What%20Creative%20Pros%20Need%20to%20Know.md)
 
 ![Generative AI Imaging: What Creative Pros Need to Know](https://media.licdn.com/dms/image/v2/D560DAQHf8YoKJmxsRA/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1680541077730?e=2147483647&amp;v=beta&amp;t=IBBoK3aycTQMYg3k0-ombbNnm1hwtmhboR6d2JKL_G0)
 

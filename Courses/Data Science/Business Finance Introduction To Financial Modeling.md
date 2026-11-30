@@ -29,7 +29,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Data%20Science/Business%20Finance%20Introduction%20To%20Financial%20Modeling.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Data%20Science/Business%20Finance%20Introduction%20To%20Financial%20Modeling.md)
 
 ![Business Finance Introduction To Financial Modeling](https://media.licdn.com/dms/image/v2/D560DAQELq15JO8HXPg/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1729722671043?e=2147483647&amp;v=beta&amp;t=7h7hmfy-8oytUyf0PervrTzicNTw7E1NM6Y-GrVqaLg)
 

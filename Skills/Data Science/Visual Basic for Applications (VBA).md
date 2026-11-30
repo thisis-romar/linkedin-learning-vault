@@ -14,7 +14,7 @@ tags:
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Skills/Data%20Science/Visual%20Basic%20for%20Applications%20(VBA).md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Skills/Data%20Science/Visual%20Basic%20for%20Applications%20%28VBA%29.md)
 
 # Visual Basic for Applications (VBA)
 

@@ -38,7 +38,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Artificial%20Intelligence%20(AI)/Finding%20Creativity%20in%20the%20Age%20of%20AI.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Artificial%20Intelligence%20%28AI%29/Finding%20Creativity%20in%20the%20Age%20of%20AI.md)
 
 ![Finding Creativity in the Age of AI](https://media.licdn.com/dms/image/v2/D560DAQEXPGOJaQ0aBg/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1727811801975?e=2147483647&amp;v=beta&amp;t=PK7TNiYwJAplnzDbWk2IXY5AFN6ULFSn5xss9ma0cV4)
 

@@ -33,7 +33,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Network%20and%20System%20Administration/Windows%20Server%202019-%20DHCP%20and%20DNS.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Network%20and%20System%20Administration/Windows%20Server%202019-%20DHCP%20and%20DNS.md)
 
 ![Windows Server 2019: DHCP and DNS](https://media.licdn.com/dms/image/v2/C4E0DAQElyj0o84kAWg/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1568070675233?e=2147483647&amp;v=beta&amp;t=sZ7QOPEILNwpfyhbG8bSLU44yMN6md0I7MemhWiA0ek)
 

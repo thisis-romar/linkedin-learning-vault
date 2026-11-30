@@ -35,7 +35,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Artificial%20Intelligence%20(AI)/Apply%20Ethical%20AI%20Principles%20Using%20the%20Responsible%20AI%20Dashboard.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Artificial%20Intelligence%20%28AI%29/Apply%20Ethical%20AI%20Principles%20Using%20the%20Responsible%20AI%20Dashboard.md)
 
 ![Apply Ethical AI Principles Using the Responsible AI Dashboard](https://media.licdn.com/dms/image/v2/D560DAQFEFjtfzTZzug/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1701470647846?e=2147483647&amp;v=beta&amp;t=INW3W59nm879LOsGUlG0l9imJ3EBn3aCXmtOcDr5nfc)
 

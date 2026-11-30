@@ -46,7 +46,7 @@ course_activity:
 created: '2026-05-03'
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Paths/DevOps/Learning%20Paths/Advance%20Your%20Communication%20Skills%20as%20a%20Tech%20Manager.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Paths/DevOps/Learning%20Paths/Advance%20Your%20Communication%20Skills%20as%20a%20Tech%20Manager.md)
 
 # Advance Your Communication Skills as a Tech Manager
 

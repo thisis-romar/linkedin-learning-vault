@@ -33,7 +33,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Software%20Development/An%20Introduction%20to%20AI%20and%20Sustainability.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Software%20Development/An%20Introduction%20to%20AI%20and%20Sustainability.md)
 
 ![An Introduction to AI and Sustainability](https://media.licdn.com/dms/image/v2/D560DAQGO2QLUYwy2lw/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1711489446879?e=2147483647&amp;v=beta&amp;t=95TfAdAtyv__Pc5ke3Wl4Tc71CAFBQd2KQu3nkZm6KM)
 

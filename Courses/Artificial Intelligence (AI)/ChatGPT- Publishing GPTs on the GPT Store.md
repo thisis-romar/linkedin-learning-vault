@@ -33,7 +33,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Artificial%20Intelligence%20(AI)/ChatGPT-%20Publishing%20GPTs%20on%20the%20GPT%20Store.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Artificial%20Intelligence%20%28AI%29/ChatGPT-%20Publishing%20GPTs%20on%20the%20GPT%20Store.md)
 
 ![ChatGPT: Publishing GPTs on the GPT Store](https://media.licdn.com/dms/image/v2/D560DAQHiK69n7JAOYQ/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1705194262010?e=2147483647&amp;v=beta&amp;t=Kpt4S9Ij2xn0Ec7zoz_SE6EagkZ0P8oE9YMWMe8Dmzw)
 

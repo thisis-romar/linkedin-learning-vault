@@ -30,7 +30,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Web%20Development/Building%20Modern%20Uis%20With%20React%20Router%20V6.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Web%20Development/Building%20Modern%20Uis%20With%20React%20Router%20V6.md)
 
 ![Building Modern Uis With React Router V6](https://media.licdn.com/dms/image/v2/C560DAQG395sowEYfug/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1660328061370?e=2147483647&amp;v=beta&amp;t=b5V8z7yZ8KJieecrl7pgnX8gaVHjXg8pX3d07ij63co)
 

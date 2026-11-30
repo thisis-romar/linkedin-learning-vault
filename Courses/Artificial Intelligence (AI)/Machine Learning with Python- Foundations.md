@@ -46,7 +46,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Artificial%20Intelligence%20(AI)/Machine%20Learning%20with%20Python-%20Foundations.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Artificial%20Intelligence%20%28AI%29/Machine%20Learning%20with%20Python-%20Foundations.md)
 
 ![Machine Learning with Python: Foundations](https://media.licdn.com/dms/image/v2/C4E0DAQEv0QXZlJat7A/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1633371437602?e=2147483647&amp;v=beta&amp;t=Ux0MgiDufbCMgW393JLr2OFJWXK08s-q_beryGUuv1Y)
 

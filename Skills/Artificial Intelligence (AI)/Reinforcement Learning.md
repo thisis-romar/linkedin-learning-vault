@@ -14,7 +14,7 @@ tags:
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Skills/Artificial%20Intelligence%20(AI)/Reinforcement%20Learning.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Skills/Artificial%20Intelligence%20%28AI%29/Reinforcement%20Learning.md)
 
 # Reinforcement Learning
 

@@ -35,7 +35,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Data%20Science/Advanced%20SQL%20for%20Application%20Development.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Data%20Science/Advanced%20SQL%20for%20Application%20Development.md)
 
 ![Advanced SQL for Application Development](https://media.licdn.com/dms/image/v2/D4E0DAQGOJN0DZ3MYUg/learning-public-crop_675_1200/B4EZhoPUiKGUAY-/0/1754095504223?e=2147483647&amp;v=beta&amp;t=OyTlRSSvAcV8E5vTqxNet40ZBA3Sp7bDG4PLuWHkxj8)
 

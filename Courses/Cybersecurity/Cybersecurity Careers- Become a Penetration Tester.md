@@ -41,7 +41,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Cybersecurity/Cybersecurity%20Careers-%20Become%20a%20Penetration%20Tester.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Cybersecurity/Cybersecurity%20Careers-%20Become%20a%20Penetration%20Tester.md)
 
 ![Cybersecurity Careers: Become a Penetration Tester](https://media.licdn.com/dms/image/v2/C560DAQG0z7ot3BZqOw/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1665598052340?e=2147483647&amp;v=beta&amp;t=r_MvIITtacYJmozW9SMbQkV5WTf6EVbnlCeSq34QDAY)
 

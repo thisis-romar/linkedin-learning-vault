@@ -47,7 +47,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Data%20Science/Data%20Literacy%20Exploring%20And%20Describing%20Data%20In%20An%20Ai%20World.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Data%20Science/Data%20Literacy%20Exploring%20And%20Describing%20Data%20In%20An%20Ai%20World.md)
 
 ![Data Literacy Exploring And Describing Data In An Ai World](https://media.licdn.com/dms/image/v2/D560DAQF21L_AbXR42Q/learning-public-crop_675_1200/B56ZyIpD.EJ4AY-/0/1771818992111?e=2147483647&amp;v=beta&amp;t=idqTmCAaGZk3DV1zAof6uf0VFFhv_WsRJB41GdnwgLc)
 

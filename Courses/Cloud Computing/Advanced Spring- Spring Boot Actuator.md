@@ -37,7 +37,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Cloud%20Computing/Advanced%20Spring-%20Spring%20Boot%20Actuator.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Cloud%20Computing/Advanced%20Spring-%20Spring%20Boot%20Actuator.md)
 
 ![Advanced Spring: Spring Boot Actuator](https://media.licdn.com/dms/image/v2/C4E0DAQG75ufonreaEQ/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1643410169109?e=2147483647&amp;v=beta&amp;t=StKwKToKmzc-3CfC_zc4cpqU2Nv_b2ydQaBfaeLve9c)
 

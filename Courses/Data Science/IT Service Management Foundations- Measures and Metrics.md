@@ -33,7 +33,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Data%20Science/IT%20Service%20Management%20Foundations-%20Measures%20and%20Metrics.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Data%20Science/IT%20Service%20Management%20Foundations-%20Measures%20and%20Metrics.md)
 
 ![IT Service Management Foundations: Measures and Metrics](https://media.licdn.com/dms/image/v2/C4E0DAQEu5Q6hEvYIjg/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1604515142102?e=2147483647&amp;v=beta&amp;t=-nMr4CwDCEYeKaFsjgH6Ks66sdDBHLGkrvzyoxcbQYg)
 

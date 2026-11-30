@@ -33,7 +33,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Web%20Development/Advanced%20Accessible%20PDFs.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Web%20Development/Advanced%20Accessible%20PDFs.md)
 
 ![Advanced Accessible PDFs](https://media.licdn.com/dms/image/v2/C560DAQH5SqlUTeF5Ug/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1679534675284?e=2147483647&amp;v=beta&amp;t=0nbI4Ce96_vagfYv9YmoFv9dvBV9U45Ux-p6eHXdOM8)
 

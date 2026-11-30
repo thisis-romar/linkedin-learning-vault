@@ -25,7 +25,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Artificial%20Intelligence%20(AI)/Manager's%20Guide%20to%20Building%20a%20Strategic%20Plan%20with%20ChatGPT%20(No%20Code%20Required).md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Artificial%20Intelligence%20%28AI%29/Manager%27s%20Guide%20to%20Building%20a%20Strategic%20Plan%20with%20ChatGPT%20%28No%20Code%20Required%29.md)
 
 ![Manager's Guide to Building a Strategic Plan with ChatGPT (No Code Required)](https://media.licdn.com/dms/image/v2/D4E0DAQGQrfdJenHEiw/learning-public-crop_675_1200/B4EZka4gefHgAY-/0/1757092645787?e=2147483647&amp;v=beta&amp;t=LCfvsXpwKG4LWpf1Y86wKJD5KZziHhdBpozguWrc4Ac)
 

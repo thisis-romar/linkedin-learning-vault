@@ -20,7 +20,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Hardware/Process%20Improvement%20Foundations.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Hardware/Process%20Improvement%20Foundations.md)
 
 ![Process Improvement Foundations](https://media.licdn.com/dms/image/v2/D4E0DAQHs3leayBLb-g/learning-public-crop_675_1200/B4EZnFATUDJgAY-/0/1759946815018?e=2147483647&amp;v=beta&amp;t=kAjbYGOCP95PAcyqZrLFsVNc10w1tL_i7Jhu8ut9lTQ)
 

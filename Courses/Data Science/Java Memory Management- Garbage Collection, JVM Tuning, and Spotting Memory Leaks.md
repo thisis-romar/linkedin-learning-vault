@@ -35,7 +35,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Data%20Science/Java%20Memory%20Management-%20Garbage%20Collection%2C%20JVM%20Tuning%2C%20and%20Spotting%20Memory%20Leaks.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Data%20Science/Java%20Memory%20Management-%20Garbage%20Collection%2C%20JVM%20Tuning%2C%20and%20Spotting%20Memory%20Leaks.md)
 
 ![Java Memory Management: Garbage Collection, JVM Tuning, and Spotting Memory Leaks](https://media.licdn.com/dms/image/v2/D560DAQHvZioZAyi2ew/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1709598772540?e=2147483647&amp;v=beta&amp;t=lhLwKncyzbWP7MI2LWsami98aoYuVaU5Dir0DSqYz20)
 

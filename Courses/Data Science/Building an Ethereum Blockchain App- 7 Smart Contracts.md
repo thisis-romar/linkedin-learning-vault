@@ -39,7 +39,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Data%20Science/Building%20an%20Ethereum%20Blockchain%20App-%207%20Smart%20Contracts.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Data%20Science/Building%20an%20Ethereum%20Blockchain%20App-%207%20Smart%20Contracts.md)
 
 ![Building an Ethereum Blockchain App: 7 Smart Contracts](https://media.licdn.com/dms/image/v2/C560DAQHNvNsDD1K55Q/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1628526726270?e=2147483647&amp;v=beta&amp;t=cBvLEEOmU76oqDmWLjBbj3nzLYcsE5uUy266gRSg2lk)
 

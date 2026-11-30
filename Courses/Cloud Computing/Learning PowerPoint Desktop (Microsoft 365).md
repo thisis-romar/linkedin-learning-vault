@@ -31,7 +31,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Cloud%20Computing/Learning%20PowerPoint%20Desktop%20(Microsoft%20365).md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Cloud%20Computing/Learning%20PowerPoint%20Desktop%20%28Microsoft%20365%29.md)
 
 ![Learning PowerPoint Desktop (Microsoft 365)](https://media.licdn.com/dms/image/v2/C4D0DAQGqeMwrPQRAzw/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1650041173251?e=2147483647&amp;v=beta&amp;t=9pnleKB6TxRwjVxweiETsE-NlakQSKf48PnngG5kLzw)
 

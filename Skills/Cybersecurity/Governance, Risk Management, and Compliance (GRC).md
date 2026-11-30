@@ -14,7 +14,7 @@ tags:
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Skills/Cybersecurity/Governance%2C%20Risk%20Management%2C%20and%20Compliance%20(GRC).md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Skills/Cybersecurity/Governance%2C%20Risk%20Management%2C%20and%20Compliance%20%28GRC%29.md)
 
 # Governance, Risk Management, and Compliance (GRC)
 

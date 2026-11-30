@@ -35,7 +35,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Web%20Development/Building%20Great%20Forms%20with%20HTML%20and%20CSS.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Web%20Development/Building%20Great%20Forms%20with%20HTML%20and%20CSS.md)
 
 ![Building Great Forms with HTML and CSS](https://media.licdn.com/dms/image/v2/C4D0DAQEbTv2EPcMQvw/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1590698438816?e=2147483647&amp;v=beta&amp;t=n0D5Jhj_5L1zybOt-i3fNGsqITTFuhr9BCW8mnFNZ34)
 

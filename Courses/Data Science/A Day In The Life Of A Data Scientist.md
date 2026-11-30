@@ -31,7 +31,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Data%20Science/A%20Day%20In%20The%20Life%20Of%20A%20Data%20Scientist.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Data%20Science/A%20Day%20In%20The%20Life%20Of%20A%20Data%20Scientist.md)
 
 ![A Day In The Life Of A Data Scientist](https://media.licdn.com/dms/image/v2/D4E0DAQHAWiSGH-Xj2Q/learning-public-crop_675_1200/B4EZp_FpkzGoAY-/0/1763068779676?e=2147483647&amp;v=beta&amp;t=1W_6STZWkGSc8BDvPTg6MCnlDmG0RcPeRYo2EALgHKE)
 

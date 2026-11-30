@@ -43,7 +43,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Cybersecurity/Transitioning%20to%20a%20Career%20in%20Cybersecurity.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Cybersecurity/Transitioning%20to%20a%20Career%20in%20Cybersecurity.md)
 
 ![Transitioning to a Career in Cybersecurity](https://media.licdn.com/dms/image/v2/D560DAQHRuxY7gftAZg/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1705185013802?e=2147483647&amp;v=beta&amp;t=fCmK3AS7UeR_s8w3lxENghrvAsjz-ZsdvEieVde1_t8)
 

@@ -24,7 +24,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Hardware/Lean%20Six%20Sigma%20Foundations.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Hardware/Lean%20Six%20Sigma%20Foundations.md)
 
 ![Lean Six Sigma Foundations](https://media.licdn.com/dms/image/v2/C4D0DAQGnhWIx2tgcbQ/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1568247813946?e=2147483647&amp;v=beta&amp;t=2zQzF0viEfeZvAKCl7X9x_6e_msO4riy_eclajviJXY)
 

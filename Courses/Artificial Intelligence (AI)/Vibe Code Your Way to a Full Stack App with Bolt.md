@@ -25,7 +25,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Artificial%20Intelligence%20(AI)/Vibe%20Code%20Your%20Way%20to%20a%20Full%20Stack%20App%20with%20Bolt.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Artificial%20Intelligence%20%28AI%29/Vibe%20Code%20Your%20Way%20to%20a%20Full%20Stack%20App%20with%20Bolt.md)
 
 ![Vibe Code Your Way to a Full Stack App with Bolt](https://media.licdn.com/dms/image/v2/D4E0DAQErpGUJP8F42g/learning-public-crop_675_1200/B4EZbVp80uGcAg-/0/1747341266505?e=2147483647&amp;v=beta&amp;t=8045qr00agtT1jMLhhN1yDG464uoyz_HO7uB12f7kuo)
 

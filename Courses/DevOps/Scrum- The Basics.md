@@ -33,7 +33,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/DevOps/Scrum-%20The%20Basics.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/DevOps/Scrum-%20The%20Basics.md)
 
 ![Scrum: The Basics](https://media.licdn.com/dms/image/v2/C560DAQEPCaGFsYJZpg/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1658280985039?e=2147483647&amp;v=beta&amp;t=ckx5qp1U_e1NJ79Tu5ilh_d_i-qDS0_34zvniWApAY4)
 

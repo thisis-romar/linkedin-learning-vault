@@ -29,7 +29,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Data%20Science/It%20Service%20Management%20Foundations%20Tools.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Data%20Science/It%20Service%20Management%20Foundations%20Tools.md)
 
 ![It Service Management Foundations Tools](https://media.licdn.com/dms/image/v2/C560DAQGHoa3vDOpXPg/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1658297446482?e=2147483647&amp;v=beta&amp;t=OPWY01WClEZui6A9LJJuaOMw2UuOv6xIE1ynvNXa8og)
 

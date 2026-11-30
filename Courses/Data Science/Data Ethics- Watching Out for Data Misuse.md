@@ -31,7 +31,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Data%20Science/Data%20Ethics-%20Watching%20Out%20for%20Data%20Misuse.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Data%20Science/Data%20Ethics-%20Watching%20Out%20for%20Data%20Misuse.md)
 
 ![Data Ethics: Watching Out for Data Misuse](https://media.licdn.com/dms/image/v2/C560DAQERmbln7meJKw/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1623697959847?e=2147483647&amp;v=beta&amp;t=vCY7bHKmfvnPlAohhIrtte7Gx_XRTE-6yOMl4oVsS2A)
 

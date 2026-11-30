@@ -23,7 +23,7 @@ course_count: 45
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Glossary/Concept/Infrastructure%20as%20code%20(IaC).md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Glossary/Concept/Infrastructure%20as%20code%20%28IaC%29.md)
 
 # Infrastructure as code (IaC)
 

@@ -25,7 +25,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/DevOps/Lean%20Technology%20Strategy-%20Starting%20Your%20Business%20Transformation.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/DevOps/Lean%20Technology%20Strategy-%20Starting%20Your%20Business%20Transformation.md)
 
 ![Lean Technology Strategy: Starting Your Business Transformation](https://media.licdn.com/dms/image/v2/C4E0DAQHIpHUwGr5iBg/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1567117985088?e=2147483647&amp;v=beta&amp;t=-7G0or3i0aTjd4Af6SY-C_XuxBSObWcyJxY9KkUgpSM)
 

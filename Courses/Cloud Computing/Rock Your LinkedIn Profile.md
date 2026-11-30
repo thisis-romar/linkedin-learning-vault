@@ -34,7 +34,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Cloud%20Computing/Rock%20Your%20LinkedIn%20Profile.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Cloud%20Computing/Rock%20Your%20LinkedIn%20Profile.md)
 
 ![Rock Your LinkedIn Profile](https://media.licdn.com/dms/image/v2/D4D0DAQEaXb6rABKJ-A/learning-public-crop_675_1200/B4DZYmTQaKH4Ac-/0/1744399304630?e=2147483647&amp;v=beta&amp;t=uXS_OpeiO55gs-OW03VD6t4OUU7wAXHEXtgyrGBHZ2o)
 

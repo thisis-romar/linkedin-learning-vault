@@ -54,7 +54,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Data%20Science/Statistics%20Foundations%202-%20Probability.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Data%20Science/Statistics%20Foundations%202-%20Probability.md)
 
 ![Statistics Foundations 2: Probability](https://media.licdn.com/dms/image/v2/C4D0DAQEchyBcjfT2vA/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1617218532194?e=2147483647&amp;v=beta&amp;t=kBBfeIjhOVPeNDw9f2zGFJIGq490w-gUHKEtpg81MJ8)
 

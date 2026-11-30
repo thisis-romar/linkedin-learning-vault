@@ -34,7 +34,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Cloud%20Computing/Configure%20and%20Manage%20OneDrive.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Cloud%20Computing/Configure%20and%20Manage%20OneDrive.md)
 
 ![Configure and Manage OneDrive](https://media.licdn.com/dms/image/v2/D560DAQEzegTPSdUacQ/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1687470645209?e=2147483647&amp;v=beta&amp;t=e8AG9I-OQiX0ONqeyObeM6Oem6l2rRe2G2zYr38MLos)
 

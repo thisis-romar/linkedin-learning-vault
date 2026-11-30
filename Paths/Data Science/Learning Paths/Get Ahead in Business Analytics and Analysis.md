@@ -96,7 +96,7 @@ course_activity:
 created: '2026-05-03'
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Paths/Data%20Science/Learning%20Paths/Get%20Ahead%20in%20Business%20Analytics%20and%20Analysis.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Paths/Data%20Science/Learning%20Paths/Get%20Ahead%20in%20Business%20Analytics%20and%20Analysis.md)
 
 # Get Ahead in Business Analytics and Analysis
 

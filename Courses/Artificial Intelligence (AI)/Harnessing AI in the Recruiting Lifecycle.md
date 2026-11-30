@@ -24,7 +24,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Artificial%20Intelligence%20(AI)/Harnessing%20AI%20in%20the%20Recruiting%20Lifecycle.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Artificial%20Intelligence%20%28AI%29/Harnessing%20AI%20in%20the%20Recruiting%20Lifecycle.md)
 
 ![Harnessing AI in the Recruiting Lifecycle](https://media.licdn.com/dms/image/v2/D4E0DAQEZnbqGrq9Q2A/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1727466690407?e=2147483647&amp;v=beta&amp;t=Qln5SOZD1BgJHwn38u6zApZaupUVXBSjrEgqVEfhqXs)
 

@@ -25,7 +25,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/DevOps/Lean%20Technology%20Strategy-%20Building%20High-Performing%20Teams.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/DevOps/Lean%20Technology%20Strategy-%20Building%20High-Performing%20Teams.md)
 
 ![Lean Technology Strategy: Building High-Performing Teams](https://media.licdn.com/dms/image/v2/C4E0DAQEJMUS_GjXYGQ/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1568665447425?e=2147483647&amp;v=beta&amp;t=ivEeo_4a94zPrukZF_oPHRXqYyFjqWtYIZRPWVnfR5Y)
 

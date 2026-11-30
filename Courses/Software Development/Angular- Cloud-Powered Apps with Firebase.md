@@ -34,7 +34,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Software%20Development/Angular-%20Cloud-Powered%20Apps%20with%20Firebase.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Software%20Development/Angular-%20Cloud-Powered%20Apps%20with%20Firebase.md)
 
 ![Angular: Cloud-Powered Apps with Firebase](https://media.licdn.com/dms/image/v2/C4E0DAQEeFiQeqEOdlQ/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1573861242641?e=2147483647&amp;v=beta&amp;t=ZVZabhGDGEJWMFgn5O_3gsFtnA0kMrO5hrovDu5fTVo)
 

@@ -33,7 +33,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/IT%20Help%20Desk/Serving%20Customers%20Using%20Social%20Media.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/IT%20Help%20Desk/Serving%20Customers%20Using%20Social%20Media.md)
 
 ![Serving Customers Using Social Media](https://media.licdn.com/dms/image/v2/D560DAQGnD8B9F-8mLQ/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1712180302659?e=2147483647&amp;v=beta&amp;t=hIwh5VlucpBrTlrazCoS1-vUi1D5FcQ1tpXQ80HEu0k)
 

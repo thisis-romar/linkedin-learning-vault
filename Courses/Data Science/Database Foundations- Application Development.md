@@ -38,7 +38,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Data%20Science/Database%20Foundations-%20Application%20Development.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Data%20Science/Database%20Foundations-%20Application%20Development.md)
 
 ![Database Foundations: Application Development](https://media.licdn.com/dms/image/v2/C4E0DAQF2QDZxqGhZCg/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1620230928794?e=2147483647&amp;v=beta&amp;t=w6xKHYfvRQFpzbyQMaRs7mSEDT6-dPAVhwSomXqW_1o)
 

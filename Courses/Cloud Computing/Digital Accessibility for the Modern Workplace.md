@@ -25,7 +25,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Cloud%20Computing/Digital%20Accessibility%20for%20the%20Modern%20Workplace.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Cloud%20Computing/Digital%20Accessibility%20for%20the%20Modern%20Workplace.md)
 
 ![Digital Accessibility for the Modern Workplace](https://media.licdn.com/dms/image/v2/C4E0DAQEW682MuL-nLQ/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1618868923381?e=2147483647&amp;v=beta&amp;t=pHUF3UC93ktZE8sSQXqvPk9nZHZHfFcwEWY--YoBk8s)
 

@@ -37,7 +37,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Cloud%20Computing/Nail%20Your%20DevOps%20Interview.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Cloud%20Computing/Nail%20Your%20DevOps%20Interview.md)
 
 ![Nail Your DevOps Interview](https://media.licdn.com/dms/image/v2/C4E0DAQECwpzmHys7xQ/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1572464186175?e=2147483647&amp;v=beta&amp;t=2VlIqkFdSxT2eBLkD3TyX8jl9v0MTSpKZnE7AZViB0E)
 

@@ -33,7 +33,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Artificial%20Intelligence%20(AI)/Stable%20Diffusion-%20Tips%2C%20Tricks%2C%20and%20Techniques.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Artificial%20Intelligence%20%28AI%29/Stable%20Diffusion-%20Tips%2C%20Tricks%2C%20and%20Techniques.md)
 
 ![Stable Diffusion: Tips, Tricks, and Techniques](https://media.licdn.com/dms/image/v2/D560DAQF4NEWWGf1tcQ/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1687557331718?e=2147483647&amp;v=beta&amp;t=MABpY_1ytFXWM_92NTshGo6LrB2NOjQ5Dowgyzk1ErM)
 

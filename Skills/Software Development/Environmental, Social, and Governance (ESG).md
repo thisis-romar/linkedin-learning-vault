@@ -14,7 +14,7 @@ tags:
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Skills/Software%20Development/Environmental%2C%20Social%2C%20and%20Governance%20(ESG).md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Skills/Software%20Development/Environmental%2C%20Social%2C%20and%20Governance%20%28ESG%29.md)
 
 # Environmental, Social, and Governance (ESG)
 

@@ -31,7 +31,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Software%20Development/Python%20Practice-%20Operations.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Software%20Development/Python%20Practice-%20Operations.md)
 
 ![Python Practice: Operations](https://media.licdn.com/dms/image/v2/D560DAQHs2g5pgjX9Bw/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1692902171062?e=2147483647&amp;v=beta&amp;t=3KGQEoQehvpFIkNavn0Ka6V-0lAb5W1-IX-8_QPH6BA)
 

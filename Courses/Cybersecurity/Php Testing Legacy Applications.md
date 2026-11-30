@@ -29,7 +29,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Cybersecurity/Php%20Testing%20Legacy%20Applications.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Cybersecurity/Php%20Testing%20Legacy%20Applications.md)
 
 ![Php Testing Legacy Applications](https://media.licdn.com/dms/image/v2/C4E0DAQFkj-Bf8vWqtw/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1567118629594?e=2147483647&amp;v=beta&amp;t=WLBFAA8UF-GyMwjkvTV7kTAKQHiqoZ6qe0Yb4_2Zcts)
 

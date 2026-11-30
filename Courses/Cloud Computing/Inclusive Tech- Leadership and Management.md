@@ -36,7 +36,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Cloud%20Computing/Inclusive%20Tech-%20Leadership%20and%20Management.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Cloud%20Computing/Inclusive%20Tech-%20Leadership%20and%20Management.md)
 
 ![Inclusive Tech: Leadership and Management](https://media.licdn.com/dms/image/v2/C4E0DAQFDTZSsBSyl0Q/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1621904980802?e=2147483647&amp;v=beta&amp;t=5S8auhDiZk2nec7bTbndcuXBp77PDAxrXCaN-n7V3ps)
 

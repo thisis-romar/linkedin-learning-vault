@@ -23,7 +23,7 @@ course_count: 5
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Glossary/Concept/Cyber%20Threat%20Intelligence%20(CTI).md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Glossary/Concept/Cyber%20Threat%20Intelligence%20%28CTI%29.md)
 
 # Cyber Threat Intelligence (CTI)
 

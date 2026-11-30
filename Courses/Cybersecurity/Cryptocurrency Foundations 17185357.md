@@ -28,7 +28,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Cybersecurity/Cryptocurrency%20Foundations%2017185357.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Cybersecurity/Cryptocurrency%20Foundations%2017185357.md)
 
 ![Cryptocurrency Foundations 17185357](https://media.licdn.com/dms/image/v2/C4E0DAQEiNarzTql4xA/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1651597636841?e=2147483647&amp;v=beta&amp;t=O4PjApIpls3bKuZCFmPk0JjFBLTt6rcA0A1nXcKVopk)
 

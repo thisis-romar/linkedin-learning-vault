@@ -32,7 +32,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Cybersecurity/Ethical%20Hacking-%20SQL%20Injection.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Cybersecurity/Ethical%20Hacking-%20SQL%20Injection.md)
 
 ![Ethical Hacking: SQL Injection](https://media.licdn.com/dms/image/v2/C4D0DAQFjzkwOhEHRkA/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1635179468495?e=2147483647&amp;v=beta&amp;t=wjDhneIXwCuOs1LgVGK-b9o8Bi8_ZTxQ06gni-AZMSU)
 

@@ -38,7 +38,7 @@ course_activity:
 created: '2026-05-03'
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Paths/DevOps/Professional%20Certificates/Atlassian%20IT%20Service%20Management%20(ITSM)%20Professional%20Certificate.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Paths/DevOps/Professional%20Certificates/Atlassian%20IT%20Service%20Management%20%28ITSM%29%20Professional%20Certificate.md)
 
 # Atlassian IT Service Management (ITSM) Professional Certificate
 

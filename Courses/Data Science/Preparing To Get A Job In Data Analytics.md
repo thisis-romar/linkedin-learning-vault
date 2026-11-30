@@ -31,7 +31,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Data%20Science/Preparing%20To%20Get%20A%20Job%20In%20Data%20Analytics.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Data%20Science/Preparing%20To%20Get%20A%20Job%20In%20Data%20Analytics.md)
 
 ![Preparing To Get A Job In Data Analytics](https://media.licdn.com/dms/image/v2/C560DAQGejDDrQDyh_g/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1676415608875?e=2147483647&amp;v=beta&amp;t=g3sLttsFaOau-J836r5vxbtNMbOw6f5vvVafupBny1k)
 

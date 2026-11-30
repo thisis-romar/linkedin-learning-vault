@@ -41,7 +41,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Artificial%20Intelligence%20(AI)/Exploring%20AIOps.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Artificial%20Intelligence%20%28AI%29/Exploring%20AIOps.md)
 
 ![Exploring AIOps](https://media.licdn.com/dms/image/v2/D560DAQF6IUEHzKfKnw/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1696012674652?e=2147483647&amp;v=beta&amp;t=iJrbkmm8miD8Y602D7B4KgnjvnMk3PhOmyfSIhBEneA)
 

@@ -31,7 +31,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Data%20Science/Data%20Analytics%20for%20Students%20(2022).md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Data%20Science/Data%20Analytics%20for%20Students%20%282022%29.md)
 
 ![Data Analytics for Students (2022)](https://media.licdn.com/dms/image/v2/D560DAQHu0agdv0f6JA/learning-public-crop_675_1200/B56Zs3k7x7KIAY-/0/1766163988250?e=2147483647&amp;v=beta&amp;t=t7gZPN436PKTyfQsd5W9IoveTc8kau4EZVGxlUK3NIA)
 

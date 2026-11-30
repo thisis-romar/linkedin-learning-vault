@@ -30,7 +30,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Software%20Development/PHP-%20Object-Oriented%20Programming%20with%20Databases.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Software%20Development/PHP-%20Object-Oriented%20Programming%20with%20Databases.md)
 
 ![PHP: Object-Oriented Programming with Databases](https://media.licdn.com/dms/image/v2/D4D0DAQHgFvhoiy67vw/learning-public-crop_675_1200/B4DZoIDQekJAAc-/0/1761071663290?e=2147483647&amp;v=beta&amp;t=4LphMfFYPEBfDxbm8LtMdFhnyEKpPy1CMCvslt2TWAo)
 

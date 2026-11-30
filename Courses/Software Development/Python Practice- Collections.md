@@ -31,7 +31,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Software%20Development/Python%20Practice-%20Collections.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Software%20Development/Python%20Practice-%20Collections.md)
 
 ![Python Practice: Collections](https://media.licdn.com/dms/image/v2/D560DAQFCrLcz8K9sJA/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1692643564786?e=2147483647&amp;v=beta&amp;t=k_-vXGjaevWvfYyAzHvMgQU-2Dx6uvdcfHxxHznPHyQ)
 

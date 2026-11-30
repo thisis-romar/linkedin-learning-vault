@@ -38,7 +38,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Artificial%20Intelligence%20(AI)/Data-Centric%20AI-%20Best%20Practices%2C%20Responsible%20AI%2C%20and%20More.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Artificial%20Intelligence%20%28AI%29/Data-Centric%20AI-%20Best%20Practices%2C%20Responsible%20AI%2C%20and%20More.md)
 
 ![Data-Centric AI: Best Practices, Responsible AI, and More](https://media.licdn.com/dms/image/v2/D560DAQGn4QusQySJTw/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1706055106661?e=2147483647&amp;v=beta&amp;t=B2lGBAIZqZNndoW5xw0GhmyDfqOhU69_LKQwb3zExGc)
 

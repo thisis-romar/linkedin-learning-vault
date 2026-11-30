@@ -34,7 +34,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Data%20Science/Social%20Media%20Marketing%20Foundations.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Data%20Science/Social%20Media%20Marketing%20Foundations.md)
 
 ![Social Media Marketing Foundations](https://media.licdn.com/dms/image/v2/D560DAQHDMR3tjKhRsg/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1683671501337?e=2147483647&amp;v=beta&amp;t=-ILaj3P_4cYhDA2thZ38nPRZBxg9807GYqhntE02N7M)
 

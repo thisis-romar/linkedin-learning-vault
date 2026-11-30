@@ -33,7 +33,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Network%20and%20System%20Administration/Cisco%20Networking%20Foundations-%20IP%20Addressing.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Network%20and%20System%20Administration/Cisco%20Networking%20Foundations-%20IP%20Addressing.md)
 
 ![Cisco Networking Foundations: IP Addressing](https://media.licdn.com/dms/image/v2/C560DAQHYL1WbFHdmTA/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1660156548404?e=2147483647&amp;v=beta&amp;t=JkG8tVL92pU8DOSgGoVaa3BVPESVAdiyUS4TMN6kuNI)
 

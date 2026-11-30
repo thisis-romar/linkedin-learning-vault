@@ -31,7 +31,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Cloud%20Computing/OneNote%20for%20Windows%2010%20Essential%20Training.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Cloud%20Computing/OneNote%20for%20Windows%2010%20Essential%20Training.md)
 
 ![OneNote for Windows 10 Essential Training](https://media.licdn.com/dms/image/v2/C560DAQEsN6ckB0ymNw/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1643743825941?e=2147483647&amp;v=beta&amp;t=LiL6Z1wsAuv8tVnDe0LmJFXrmxsYWC9RoS52TKh5bW0)
 

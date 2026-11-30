@@ -33,7 +33,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Cybersecurity/Operational%20Excellence%20Foundations.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Cybersecurity/Operational%20Excellence%20Foundations.md)
 
 ![Operational Excellence Foundations](https://media.licdn.com/dms/image/v2/D4E0DAQHXabuhepfj2g/learning-public-crop_675_1200/B4EZn0BMNXJAAY-/0/1760735577621?e=2147483647&amp;v=beta&amp;t=hbEPUMu-81M14np33uHbEvw73PECoOmoFXt8CAQgBXU)
 

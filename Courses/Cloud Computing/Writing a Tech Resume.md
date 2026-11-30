@@ -44,7 +44,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Cloud%20Computing/Writing%20a%20Tech%20Resume.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Cloud%20Computing/Writing%20a%20Tech%20Resume.md)
 
 ![Writing a Tech Resume](https://media.licdn.com/dms/image/v2/C4D0DAQEE8o-OhfIwTQ/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1586792860695?e=2147483647&amp;v=beta&amp;t=N8W06U4nszwEaCkqB38tsAoC6Zd8bDHIMY3YVDB5_uk)
 

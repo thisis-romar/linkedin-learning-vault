@@ -32,7 +32,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Data%20Science/Digital%20Marketing%20Foundations.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Data%20Science/Digital%20Marketing%20Foundations.md)
 
 ![Digital Marketing Foundations](https://media.licdn.com/dms/image/v2/D4E0DAQFnSmisuneXVA/learning-public-crop_675_1200/B4EZlZfSJbHgAY-/0/1758142997337?e=2147483647&amp;v=beta&amp;t=2olnUg1DuyqFziWpU27CQFTb2FtXgRQUUB0wpqlU04c)
 

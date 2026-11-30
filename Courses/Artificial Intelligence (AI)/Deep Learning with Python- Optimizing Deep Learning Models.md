@@ -36,7 +36,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Artificial%20Intelligence%20(AI)/Deep%20Learning%20with%20Python-%20Optimizing%20Deep%20Learning%20Models.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Artificial%20Intelligence%20%28AI%29/Deep%20Learning%20with%20Python-%20Optimizing%20Deep%20Learning%20Models.md)
 
 ![Deep Learning with Python: Optimizing Deep Learning Models](https://media.licdn.com/dms/image/v2/D4D0DAQH8BFD--fpKJA/learning-public-crop_675_1200/B4DZT8pt8oGcAY-/0/1739405582824?e=2147483647&amp;v=beta&amp;t=FGb1-wz5ldJ6jHnlPzWqm8at1T2JPJBgOMGtr1xXpK0)
 

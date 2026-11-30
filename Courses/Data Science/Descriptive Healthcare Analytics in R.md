@@ -36,7 +36,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Data%20Science/Descriptive%20Healthcare%20Analytics%20in%20R.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Data%20Science/Descriptive%20Healthcare%20Analytics%20in%20R.md)
 
 ![Descriptive Healthcare Analytics in R](https://media.licdn.com/dms/image/v2/D560DAQEsqKudPj6CQA/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1729286231125?e=2147483647&amp;v=beta&amp;t=N4WYT_GHuxYmK0n38WwIFquO1QH4DjqeHmF-v-yVgRo)
 

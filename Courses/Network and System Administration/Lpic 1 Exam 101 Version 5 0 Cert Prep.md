@@ -27,7 +27,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Network%20and%20System%20Administration/Lpic%201%20Exam%20101%20Version%205%200%20Cert%20Prep.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Network%20and%20System%20Administration/Lpic%201%20Exam%20101%20Version%205%200%20Cert%20Prep.md)
 
 ![Lpic 1 Exam 101 Version 5 0 Cert Prep](https://media.licdn.com/dms/image/v2/C4E0DAQGVXRo65orm4g/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1580243627728?e=2147483647&amp;v=beta&amp;t=6w-Tg7aWo08Y7ABXGcGD2QqPgbnVvbBxZ72lMfs-5mE)
 

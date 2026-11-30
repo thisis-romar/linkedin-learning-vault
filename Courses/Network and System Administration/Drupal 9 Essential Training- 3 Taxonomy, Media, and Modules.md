@@ -32,7 +32,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Network%20and%20System%20Administration/Drupal%209%20Essential%20Training-%203%20Taxonomy%2C%20Media%2C%20and%20Modules.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Network%20and%20System%20Administration/Drupal%209%20Essential%20Training-%203%20Taxonomy%2C%20Media%2C%20and%20Modules.md)
 
 ![Drupal 9 Essential Training: 3 Taxonomy, Media, and Modules](https://media.licdn.com/dms/image/v2/C4E0DAQHrnj1mzUv0yQ/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1615309549607?e=2147483647&amp;v=beta&amp;t=LFJN9ehKypPI2ewoVwXSdTROggkpH4T9jEWTMNswCb8)
 

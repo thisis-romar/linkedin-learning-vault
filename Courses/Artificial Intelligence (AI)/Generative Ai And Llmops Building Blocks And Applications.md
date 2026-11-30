@@ -35,7 +35,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Artificial%20Intelligence%20(AI)/Generative%20Ai%20And%20Llmops%20Building%20Blocks%20And%20Applications.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Artificial%20Intelligence%20%28AI%29/Generative%20Ai%20And%20Llmops%20Building%20Blocks%20And%20Applications.md)
 
 ![Generative Ai And Llmops Building Blocks And Applications](https://media.licdn.com/dms/image/v2/D4E0DAQFXjydWD3OcVw/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1708641310292?e=2147483647&amp;v=beta&amp;t=3eI1N8YL_ZOR6b0PmPIi9rcnB2ax0CmxgzfgcstY9AI)
 

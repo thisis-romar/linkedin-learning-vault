@@ -43,7 +43,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Cloud%20Computing/Inclusive%20Tech-%20The%20Case%20for%20Inclusive%20Leadership.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Cloud%20Computing/Inclusive%20Tech-%20The%20Case%20for%20Inclusive%20Leadership.md)
 
 ![Inclusive Tech: The Case for Inclusive Leadership](https://media.licdn.com/dms/image/v2/C560DAQHC_lbnXrwkDw/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1623778184058?e=2147483647&amp;v=beta&amp;t=4iTPfBl5e4dMLVMy8gl16PeM6cVaUnmhpRBNcfXcsKw)
 

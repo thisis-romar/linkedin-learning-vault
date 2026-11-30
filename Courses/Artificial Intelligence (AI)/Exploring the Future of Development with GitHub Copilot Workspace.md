@@ -36,7 +36,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Artificial%20Intelligence%20(AI)/Exploring%20the%20Future%20of%20Development%20with%20GitHub%20Copilot%20Workspace.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Artificial%20Intelligence%20%28AI%29/Exploring%20the%20Future%20of%20Development%20with%20GitHub%20Copilot%20Workspace.md)
 
 ![Exploring the Future of Development with GitHub Copilot Workspace](https://media.licdn.com/dms/image/v2/D560DAQG5oNpjPsDhZg/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1724694523741?e=2147483647&amp;v=beta&amp;t=WojonxksaCoWB_rIERx8lgajZ6wThZ_cNCtV5rqHvO0)
 

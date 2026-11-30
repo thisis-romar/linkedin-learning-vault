@@ -31,7 +31,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Data%20Science/Advanced%20Java-%20Hands-on%20with%20Streams%2C%20Lambda%20Expressions%2C%20Collections%2C%20Generics%20and%20More.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Data%20Science/Advanced%20Java-%20Hands-on%20with%20Streams%2C%20Lambda%20Expressions%2C%20Collections%2C%20Generics%20and%20More.md)
 
 ![Advanced Java: Hands-on with Streams, Lambda Expressions, Collections, Generics and More](https://media.licdn.com/dms/image/v2/D560DAQEn_cL1ZTUQCA/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1692902444081?e=2147483647&amp;v=beta&amp;t=z7aBpUH2DA95t1E3AsbrRH02DfLPDdbR-u3GsoWONV0)
 

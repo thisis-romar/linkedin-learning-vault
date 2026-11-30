@@ -18,7 +18,7 @@ tags:
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Instructors/Cloud%20Computing/Pete%20Mockaitis%20-%20How%20to%20Be%20Awesome%20at%20Your%20Job.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Instructors/Cloud%20Computing/Pete%20Mockaitis%20-%20How%20to%20Be%20Awesome%20at%20Your%20Job.md)
 
 # Pete Mockaitis | How to Be Awesome at Your Job
 

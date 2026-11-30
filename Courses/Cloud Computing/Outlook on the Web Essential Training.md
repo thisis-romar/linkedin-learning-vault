@@ -30,7 +30,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Cloud%20Computing/Outlook%20on%20the%20Web%20Essential%20Training.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Cloud%20Computing/Outlook%20on%20the%20Web%20Essential%20Training.md)
 
 ![Outlook on the Web Essential Training](https://media.licdn.com/dms/image/v2/D560DAQHjKgUr1b58_A/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1711409101651?e=2147483647&amp;v=beta&amp;t=sE-SZpSmhRW_c0DteXuyJgJnsGoyuXeZWwM35HnBp3s)
 

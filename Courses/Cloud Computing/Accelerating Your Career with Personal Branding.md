@@ -34,7 +34,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Cloud%20Computing/Accelerating%20Your%20Career%20with%20Personal%20Branding.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Cloud%20Computing/Accelerating%20Your%20Career%20with%20Personal%20Branding.md)
 
 ![Accelerating Your Career with Personal Branding](https://media.licdn.com/dms/image/v2/C4D0DAQF69PUzbwvqCQ/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1664562370148?e=2147483647&amp;v=beta&amp;t=oUkXN6gP3sI0JvRcAminv_WJafbnJNTnvc2PnFLOUvw)
 

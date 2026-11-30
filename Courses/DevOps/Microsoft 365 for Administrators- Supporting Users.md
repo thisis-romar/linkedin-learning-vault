@@ -32,7 +32,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/DevOps/Microsoft%20365%20for%20Administrators-%20Supporting%20Users.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/DevOps/Microsoft%20365%20for%20Administrators-%20Supporting%20Users.md)
 
 ![Microsoft 365 for Administrators: Supporting Users](https://media.licdn.com/dms/image/v2/C4E0DAQG3wU7KTFdjDg/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1581636946697?e=2147483647&amp;v=beta&amp;t=W_zRJDPMaNxDSN65_bQOJWdSKUgDoSP7EyySfd5K9n8)
 

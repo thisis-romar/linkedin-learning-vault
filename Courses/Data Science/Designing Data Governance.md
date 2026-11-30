@@ -33,7 +33,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Data%20Science/Designing%20Data%20Governance.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Data%20Science/Designing%20Data%20Governance.md)
 
 ![Designing Data Governance](https://media.licdn.com/dms/image/v2/D560DAQGGor2paUUm6w/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1702077125639?e=2147483647&amp;v=beta&amp;t=81DwIQXC9YE_3wWHzqvLVGZudHbiOJi62JKd4rihuS8)
 

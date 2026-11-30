@@ -33,7 +33,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Artificial%20Intelligence%20(AI)/The%20AI-Driven%20Sales%20Professional-%20Streamline%20Systems%20and%20Exceed%20Targets.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Artificial%20Intelligence%20%28AI%29/The%20AI-Driven%20Sales%20Professional-%20Streamline%20Systems%20and%20Exceed%20Targets.md)
 
 ![The AI-Driven Sales Professional: Streamline Systems and Exceed Targets](https://media.licdn.com/dms/image/v2/D4D0DAQGOPzldiGaNBg/learning-public-crop_675_1200/B4DZb6i23OG0Ac-/0/1747960164499?e=2147483647&amp;v=beta&amp;t=zHpCmjpVNOjS1pPfNEJIdMpma-hYaepsL4Op8aYMMEA)
 

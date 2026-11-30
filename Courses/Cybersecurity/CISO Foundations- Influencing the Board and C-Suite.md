@@ -35,7 +35,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Cybersecurity/CISO%20Foundations-%20Influencing%20the%20Board%20and%20C-Suite.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Cybersecurity/CISO%20Foundations-%20Influencing%20the%20Board%20and%20C-Suite.md)
 
 ![CISO Foundations: Influencing the Board and C-Suite](https://media.licdn.com/dms/image/v2/C4D0DAQFuGUrMR1N9XQ/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1679597418955?e=2147483647&amp;v=beta&amp;t=EydjCkyfxaePnF9kSCubgYJvF5NI7al2yVYBqO6kQKY)
 

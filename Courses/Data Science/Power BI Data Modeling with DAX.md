@@ -38,7 +38,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Data%20Science/Power%20BI%20Data%20Modeling%20with%20DAX.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Data%20Science/Power%20BI%20Data%20Modeling%20with%20DAX.md)
 
 ![Power BI Data Modeling with DAX](https://media.licdn.com/dms/image/v2/D4E0DAQFpAAsh-X2U1w/learning-public-crop_675_1200/B4EZh3Kg7tGwAY-/0/1754345902655?e=2147483647&amp;v=beta&amp;t=xRxrLcjdmUuwllH4EW955FjrvBo0NiumGD1KiiQp1X8)
 

@@ -32,7 +32,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Web%20Development/Advanced%20Laravel.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Web%20Development/Advanced%20Laravel.md)
 
 ![Advanced Laravel](https://media.licdn.com/dms/image/v2/D560DAQFlZrRMt3ahvA/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1686070664741?e=2147483647&amp;v=beta&amp;t=ub86ycLJnTNHJBGYPhhHoYry1d2fIBI2FGsp8Kgd4XY)
 

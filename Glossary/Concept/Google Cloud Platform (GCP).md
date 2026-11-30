@@ -24,7 +24,7 @@ course_count: 155
 created: 2026-05-02
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Glossary/Concept/Google%20Cloud%20Platform%20(GCP).md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Glossary/Concept/Google%20Cloud%20Platform%20%28GCP%29.md)
 
 # Google Cloud Platform (GCP)
 

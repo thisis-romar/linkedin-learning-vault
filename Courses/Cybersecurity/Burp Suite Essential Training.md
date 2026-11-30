@@ -33,7 +33,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Cybersecurity/Burp%20Suite%20Essential%20Training.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Cybersecurity/Burp%20Suite%20Essential%20Training.md)
 
 ![Burp Suite Essential Training](https://media.licdn.com/dms/image/v2/C560DAQH7Bk5AZAZFGg/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1643999879138?e=2147483647&amp;v=beta&amp;t=Ize4LkZTqwp7fAWDoFWf8Z_Vf3JwZSe-_OLz6rMcBHA)
 

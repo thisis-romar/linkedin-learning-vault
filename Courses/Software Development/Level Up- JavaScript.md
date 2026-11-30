@@ -32,7 +32,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Software%20Development/Level%20Up-%20JavaScript.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Software%20Development/Level%20Up-%20JavaScript.md)
 
 ![Level Up: JavaScript](https://media.licdn.com/dms/image/v2/D560DAQFdlZNbwSB6xA/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1682445111543?e=2147483647&amp;v=beta&amp;t=Ta9Zz_EQt1Z5QWgAuI-g7jJrb7xfBANxTHXT-qGQkQU)
 

@@ -31,7 +31,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Software%20Development/Cert%20Prep-%20Unity%20Certified%20Associate%20Game%20Developer%20Design%2C%20Production%2C%20and%20Industry%20Awareness.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Software%20Development/Cert%20Prep-%20Unity%20Certified%20Associate%20Game%20Developer%20Design%2C%20Production%2C%20and%20Industry%20Awareness.md)
 
 ![Cert Prep: Unity Certified Associate Game Developer Design, Production, and Industry Awareness](https://media.licdn.com/dms/image/v2/C560DAQFdcIB37oJxXg/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1613758035308?e=2147483647&amp;v=beta&amp;t=PLJSWjRco1jb_Z5oDOIaqdkQJ1S_Uh1KgoA26iGPcAY)
 

@@ -34,7 +34,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Artificial%20Intelligence%20(AI)/Azure%20AI%20Studio%20First%20Look.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Artificial%20Intelligence%20%28AI%29/Azure%20AI%20Studio%20First%20Look.md)
 
 ![Azure AI Studio First Look](https://media.licdn.com/dms/image/v2/D560DAQGm1K4R1IJsxw/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1694541586465?e=2147483647&amp;v=beta&amp;t=QPeebqW846-zd9AAGAEyCjja6ZGiv7xj-QW84VSBvBc)
 

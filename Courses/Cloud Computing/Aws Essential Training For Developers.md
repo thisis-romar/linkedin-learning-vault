@@ -31,7 +31,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Cloud%20Computing/Aws%20Essential%20Training%20For%20Developers.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Cloud%20Computing/Aws%20Essential%20Training%20For%20Developers.md)
 
 ![Aws Essential Training For Developers](https://media.licdn.com/dms/image/v2/D560DAQH2oKP36gt7_A/learning-public-crop_675_1200/B56ZqdJYQKJUAY-/0/1763573073601?e=2147483647&amp;v=beta&amp;t=CO0-6mKFQoEnAj6q2bb7tUvRtna87K_xeXvXpsjuFbY)
 

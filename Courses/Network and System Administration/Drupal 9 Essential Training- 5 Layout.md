@@ -31,7 +31,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Network%20and%20System%20Administration/Drupal%209%20Essential%20Training-%205%20Layout.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Network%20and%20System%20Administration/Drupal%209%20Essential%20Training-%205%20Layout.md)
 
 ![Drupal 9 Essential Training: 5 Layout](https://media.licdn.com/dms/image/v2/C4E0DAQHh1CBKnlp8TA/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1615495254627?e=2147483647&amp;v=beta&amp;t=fOKnkyylvVVxXCQuUT7Duw0LBj365ucn5nypV92KXU0)
 

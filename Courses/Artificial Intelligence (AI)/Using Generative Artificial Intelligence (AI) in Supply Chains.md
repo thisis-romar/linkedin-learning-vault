@@ -37,7 +37,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Artificial%20Intelligence%20(AI)/Using%20Generative%20Artificial%20Intelligence%20(AI)%20in%20Supply%20Chains.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Artificial%20Intelligence%20%28AI%29/Using%20Generative%20Artificial%20Intelligence%20%28AI%29%20in%20Supply%20Chains.md)
 
 ![Using Generative Artificial Intelligence (AI) in Supply Chains](https://media.licdn.com/dms/image/v2/D4D0DAQF9ucHY4dxgRw/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1732151189246?e=2147483647&amp;v=beta&amp;t=PFWwhxdXJNw8AC02V5RU7d4XMXlyO71fqIpu_SGX7gM)
 

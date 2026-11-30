@@ -33,7 +33,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Data%20Science/Financial%20Forecasting%20with%20Analytics%20Essential%20Training.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Data%20Science/Financial%20Forecasting%20with%20Analytics%20Essential%20Training.md)
 
 ![Financial Forecasting with Analytics Essential Training](https://media.licdn.com/dms/image/v2/C560DAQFQClLAfPXEDQ/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1632162638847?e=2147483647&amp;v=beta&amp;t=GQEWT0M5hW0ZRYFrmnGzkXFoWy1ktmC-9cZNyN1mSto)
 

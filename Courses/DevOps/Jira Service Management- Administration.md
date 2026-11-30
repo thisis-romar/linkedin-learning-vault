@@ -34,7 +34,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/DevOps/Jira%20Service%20Management-%20Administration.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/DevOps/Jira%20Service%20Management-%20Administration.md)
 
 ![Jira Service Management: Administration](https://media.licdn.com/dms/image/v2/C560DAQEJZD519JqiGw/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1632160504183?e=2147483647&amp;v=beta&amp;t=h3TmoyPyObFB228rou0FOISPFAAEAsCfe5RlxzCnJDM)
 

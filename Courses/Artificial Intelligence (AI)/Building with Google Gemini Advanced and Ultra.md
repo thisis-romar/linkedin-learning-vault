@@ -42,7 +42,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Artificial%20Intelligence%20(AI)/Building%20with%20Google%20Gemini%20Advanced%20and%20Ultra.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Artificial%20Intelligence%20%28AI%29/Building%20with%20Google%20Gemini%20Advanced%20and%20Ultra.md)
 
 ![Building with Google Gemini Advanced and Ultra](https://media.licdn.com/dms/image/v2/D4D0DAQHRlgkRZR_N9g/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1709245833557?e=2147483647&amp;v=beta&amp;t=MehWANnuStDTSGu-TWdJcn6iy--bwEPpajB_83V7oL0)
 

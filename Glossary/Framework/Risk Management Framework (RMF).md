@@ -23,7 +23,7 @@ course_count: 25
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Glossary/Framework/Risk%20Management%20Framework%20(RMF).md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Glossary/Framework/Risk%20Management%20Framework%20%28RMF%29.md)
 
 # Risk Management Framework (RMF)
 

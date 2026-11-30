@@ -36,7 +36,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Data%20Science/Advanced%20Python%20in%20Excel%20for%20Finance-%20A%20Hands-On%20Approach.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Data%20Science/Advanced%20Python%20in%20Excel%20for%20Finance-%20A%20Hands-On%20Approach.md)
 
 ![Advanced Python in Excel for Finance: A Hands-On Approach](https://media.licdn.com/dms/image/v2/D560DAQFBsL-MKkHq2g/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1723067844312?e=2147483647&amp;v=beta&amp;t=El9VTKfiahd-4mlvImfI4HAQgLyVdxRB-6yyYi8pL0M)
 

@@ -28,7 +28,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Network%20and%20System%20Administration/Drupal%209%20Essential%20Training%201%20Introduction%20And%20Administration.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Network%20and%20System%20Administration/Drupal%209%20Essential%20Training%201%20Introduction%20And%20Administration.md)
 
 ![Drupal 9 Essential Training 1 Introduction And Administration](https://media.licdn.com/dms/image/v2/C4E0DAQEh3QUsbeiKNQ/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1614870776341?e=2147483647&amp;v=beta&amp;t=3JMO0x0J1CS40MCEuJGqcuvi_2lfKfAK5WVb9ETVvI8)
 

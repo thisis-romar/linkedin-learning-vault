@@ -30,7 +30,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Cybersecurity/Cybersecurity%20Awareness-%20Social%20Engineering.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Cybersecurity/Cybersecurity%20Awareness-%20Social%20Engineering.md)
 
 ![Cybersecurity Awareness: Social Engineering](https://media.licdn.com/dms/image/v2/D560DAQFNSSp1_JJtVg/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1696022453326?e=2147483647&amp;v=beta&amp;t=Ys0mSMllhARC46F_RLfOWWxIQLx3egJ3OWt-PlMQ78Y)
 

@@ -23,7 +23,7 @@ course_count: 34
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Glossary/Language/Rust%20(Programming%20Language).md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Glossary/Language/Rust%20%28Programming%20Language%29.md)
 
 # Rust (Programming Language)
 

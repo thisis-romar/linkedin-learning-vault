@@ -28,7 +28,7 @@ course_activity:
 created: '2026-05-03'
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Paths/Software%20Development/Professional%20Certificates/TestMu%20AI%20Test%20Automation%20Professional%20Certificate.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Paths/Software%20Development/Professional%20Certificates/TestMu%20AI%20Test%20Automation%20Professional%20Certificate.md)
 
 # TestMu AI Test Automation Professional Certificate
 

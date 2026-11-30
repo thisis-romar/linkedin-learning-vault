@@ -31,7 +31,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Software%20Development/Performing%20a%20Sustainability%20Audit%20with%20Microsoft%20Sustainability%20Manager.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Software%20Development/Performing%20a%20Sustainability%20Audit%20with%20Microsoft%20Sustainability%20Manager.md)
 
 ![Performing a Sustainability Audit with Microsoft Sustainability Manager](https://media.licdn.com/dms/image/v2/D4E0DAQHf-0PhG9Y_ng/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1727465768247?e=2147483647&amp;v=beta&amp;t=DhQhKXR9EFQJMXbRnRvBk7BWBINjCJP-Orp0RR_bJwA)
 

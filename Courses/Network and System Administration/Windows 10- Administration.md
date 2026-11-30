@@ -37,7 +37,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Network%20and%20System%20Administration/Windows%2010-%20Administration.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Network%20and%20System%20Administration/Windows%2010-%20Administration.md)
 
 ![Windows 10: Administration](https://media.licdn.com/dms/image/v2/C4D0DAQFqZKdHBoYpXg/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1603818996523?e=2147483647&amp;v=beta&amp;t=A8oeIXuglxvpOm7pMmg1vcTD2WAW_rc-xFlHwDWPTJ0)
 

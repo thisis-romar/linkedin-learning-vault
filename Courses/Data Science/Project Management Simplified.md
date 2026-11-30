@@ -31,7 +31,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Data%20Science/Project%20Management%20Simplified.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Data%20Science/Project%20Management%20Simplified.md)
 
 ![Project Management Simplified](https://media.licdn.com/dms/image/v2/C4E0DAQF9Ffx0ZFkVew/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1584382503938?e=2147483647&amp;v=beta&amp;t=JIcWEaFpo4fpfvPHNJuIp-KEu6YgNpVF9PX1YH-1DqA)
 

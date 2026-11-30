@@ -46,7 +46,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Artificial%20Intelligence%20(AI)/Python%20for%20Data%20Science%20and%20Machine%20Learning%20Essential%20Training%20Part%202.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Artificial%20Intelligence%20%28AI%29/Python%20for%20Data%20Science%20and%20Machine%20Learning%20Essential%20Training%20Part%202.md)
 
 ![Python for Data Science and Machine Learning Essential Training Part 2](https://media.licdn.com/dms/image/v2/D560DAQFegskomg_xPw/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1721845430135?e=2147483647&amp;v=beta&amp;t=4emRXKD9iouCsMXP41dfztrC3sqyi39kt53-98xG26M)
 

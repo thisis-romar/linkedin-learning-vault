@@ -31,7 +31,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Data%20Science/Program%20Evaluation%20for%20Data%20Science.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Data%20Science/Program%20Evaluation%20for%20Data%20Science.md)
 
 ![Program Evaluation for Data Science](https://media.licdn.com/dms/image/v2/D4D0DAQE-6T9z9Au1Kg/learning-public-crop_675_1200/B4DZetNEzxH4Ag-/0/1750957575729?e=2147483647&amp;v=beta&amp;t=tTd6MY_7V_HjbXZhb0mZ0ZQYWKX7vFhoaFbH4rDJbUE)
 

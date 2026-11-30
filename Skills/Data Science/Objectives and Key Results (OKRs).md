@@ -14,7 +14,7 @@ tags:
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Skills/Data%20Science/Objectives%20and%20Key%20Results%20(OKRs).md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Skills/Data%20Science/Objectives%20and%20Key%20Results%20%28OKRs%29.md)
 
 # Objectives and Key Results (OKRs)
 

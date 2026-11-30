@@ -27,7 +27,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Web%20Development/Ux%20Foundations%20Research.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Web%20Development/Ux%20Foundations%20Research.md)
 
 ![Ux Foundations Research](https://media.licdn.com/dms/image/v2/C560DAQHF3wbeSsVklw/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1677112277892?e=2147483647&amp;v=beta&amp;t=lmgY4FhRESMdTTtbfJvu-r6nSw_gMGiDl_EBm7kR9jc)
 

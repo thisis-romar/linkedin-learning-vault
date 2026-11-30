@@ -27,7 +27,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Web%20Development/How%20To%20Become%20A%20Thought%20Leader%20And%20Advance%20Your%20Career.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Web%20Development/How%20To%20Become%20A%20Thought%20Leader%20And%20Advance%20Your%20Career.md)
 
 ![How To Become A Thought Leader And Advance Your Career](https://media.licdn.com/dms/image/v2/C560DAQHLz2gIpGitgA/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1630007018007?e=2147483647&amp;v=beta&amp;t=NuDtlRZn2ZQV726H5Put5Zsyjbt5uifpnzMyzOKlup0)
 

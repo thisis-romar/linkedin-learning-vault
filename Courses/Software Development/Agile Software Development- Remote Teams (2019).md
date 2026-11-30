@@ -35,7 +35,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Software%20Development/Agile%20Software%20Development-%20Remote%20Teams%20(2019).md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Software%20Development/Agile%20Software%20Development-%20Remote%20Teams%20%282019%29.md)
 
 ![Agile Software Development: Remote Teams (2019)](https://media.licdn.com/dms/image/v2/D560DAQF9vZn-1sn78Q/learning-public-crop_675_1200/B56ZrBOK43HYAY-/0/1764178309251?e=2147483647&amp;v=beta&amp;t=vYl9oTScmclGVTN-a2Uj7DsxdPdRbZ7M0U3JpQi3R7k)
 

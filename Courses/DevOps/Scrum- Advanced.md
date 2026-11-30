@@ -32,7 +32,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/DevOps/Scrum-%20Advanced.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/DevOps/Scrum-%20Advanced.md)
 
 ![Scrum: Advanced](https://media.licdn.com/dms/image/v2/D560DAQGIuTXjYvOoZQ/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1694724642528?e=2147483647&amp;v=beta&amp;t=x9pZJiW5jo8ghYA-OP5Ih8wTxgzf59nhnGrFFGgRX0I)
 

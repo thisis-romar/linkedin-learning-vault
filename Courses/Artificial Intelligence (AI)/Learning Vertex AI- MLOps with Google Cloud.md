@@ -36,7 +36,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Artificial%20Intelligence%20(AI)/Learning%20Vertex%20AI-%20MLOps%20with%20Google%20Cloud.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Artificial%20Intelligence%20%28AI%29/Learning%20Vertex%20AI-%20MLOps%20with%20Google%20Cloud.md)
 
 ![Learning Vertex AI: MLOps with Google Cloud](https://media.licdn.com/dms/image/v2/D4D0DAQGW2u39Kq1kjA/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1727390394338?e=2147483647&amp;v=beta&amp;t=N9FouCaiGWlHWH8_UaVRHToPDxxto73D8RKGk8chnRE)
 

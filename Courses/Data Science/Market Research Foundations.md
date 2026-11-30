@@ -31,7 +31,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Data%20Science/Market%20Research%20Foundations.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Data%20Science/Market%20Research%20Foundations.md)
 
 ![Market Research Foundations](https://media.licdn.com/dms/image/v2/C4E0DAQGBhYyLO49QYQ/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1578096374665?e=2147483647&amp;v=beta&amp;t=gw8hPGbnFyT0fGPqYmVBjUc22_-NIRTyaY8tRY-5Uc4)
 

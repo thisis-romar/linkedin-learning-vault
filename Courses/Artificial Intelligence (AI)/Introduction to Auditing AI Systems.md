@@ -41,7 +41,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Artificial%20Intelligence%20(AI)/Introduction%20to%20Auditing%20AI%20Systems.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Artificial%20Intelligence%20%28AI%29/Introduction%20to%20Auditing%20AI%20Systems.md)
 
 ![Introduction to Auditing AI Systems](https://media.licdn.com/dms/image/v2/D560DAQFQ-T4a317kXw/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1694814155919?e=2147483647&amp;v=beta&amp;t=14WPhtMGwsnVUvOxaDFj_cpg9T2-CrXE2dtsd-dBkpw)
 

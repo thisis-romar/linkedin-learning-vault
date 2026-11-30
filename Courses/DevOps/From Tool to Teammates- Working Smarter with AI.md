@@ -36,7 +36,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/DevOps/From%20Tool%20to%20Teammates-%20Working%20Smarter%20with%20AI.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/DevOps/From%20Tool%20to%20Teammates-%20Working%20Smarter%20with%20AI.md)
 
 ![From Tool to Teammates: Working Smarter with AI](https://media.licdn.com/dms/image/v2/D4E0DAQFiSqwGvS9dsg/learning-public-crop_675_1200/B4EZspW9_CHUAY-/0/1765925446298?e=2147483647&amp;v=beta&amp;t=5Xu5hPn4WT5zpxD2U6ReAmOmCIZGlvkihKXfM6yeZbE)
 

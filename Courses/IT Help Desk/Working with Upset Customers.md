@@ -31,7 +31,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/IT%20Help%20Desk/Working%20with%20Upset%20Customers.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/IT%20Help%20Desk/Working%20with%20Upset%20Customers.md)
 
 ![Working with Upset Customers](https://media.licdn.com/dms/image/v2/D560DAQE6o_Qe0bAf8w/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1680800481821?e=2147483647&amp;v=beta&amp;t=msC2GFOe5y5EsgG-spq8VqIA2P9IgJSGkE-7KDYvKBM)
 

@@ -31,7 +31,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Artificial%20Intelligence%20(AI)/Principles%20of%20Responsible%20AI-%20Identifying%2C%20Understanding%2C%20and%20Mitigating%20Risks%20by%20All%20Tech%20Is%20Human.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Artificial%20Intelligence%20%28AI%29/Principles%20of%20Responsible%20AI-%20Identifying%2C%20Understanding%2C%20and%20Mitigating%20Risks%20by%20All%20Tech%20Is%20Human.md)
 
 ![Principles of Responsible AI: Identifying, Understanding, and Mitigating Risks by All Tech Is Human](https://media.licdn.com/dms/image/v2/D4D0DAQGOvmZCxzgEDw/learning-public-crop_675_1200/B4DZsyfMblJcAY-/0/1766078597734?e=2147483647&amp;v=beta&amp;t=Cprg1SFhO6nLKZTlwXuTKIpWO68QxgsdS40awE36bRw)
 

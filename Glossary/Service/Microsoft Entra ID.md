@@ -26,7 +26,7 @@ course_count: 65
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Glossary/Service/Microsoft%20Entra%20ID.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Glossary/Service/Microsoft%20Entra%20ID.md)
 
 # Microsoft Entra ID
 

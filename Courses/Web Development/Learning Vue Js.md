@@ -27,7 +27,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Web%20Development/Learning%20Vue%20Js.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Web%20Development/Learning%20Vue%20Js.md)
 
 ![Learning Vue Js](https://media.licdn.com/dms/image/v2/C4E0DAQEhNT8dmozWXQ/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1619710596377?e=2147483647&amp;v=beta&amp;t=xY6VfyDqX57bYyuzBV0vmDefnYLPx17Xj90DFnNBHNU)
 

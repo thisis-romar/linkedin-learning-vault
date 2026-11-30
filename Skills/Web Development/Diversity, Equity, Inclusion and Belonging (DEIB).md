@@ -14,7 +14,7 @@ tags:
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Skills/Web%20Development/Diversity%2C%20Equity%2C%20Inclusion%20and%20Belonging%20(DEIB).md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Skills/Web%20Development/Diversity%2C%20Equity%2C%20Inclusion%20and%20Belonging%20%28DEIB%29.md)
 
 # Diversity, Equity, Inclusion and Belonging (DEIB)
 

@@ -34,7 +34,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Cloud%20Computing/Google%20Cloud%20Security%20for%20Beginners-%20Tools%20and%20Services.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Cloud%20Computing/Google%20Cloud%20Security%20for%20Beginners-%20Tools%20and%20Services.md)
 
 ![Google Cloud Security for Beginners: Tools and Services](https://media.licdn.com/dms/image/v2/D560DAQFHeulfw28gmQ/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1722024827811?e=2147483647&amp;v=beta&amp;t=SF4gELCvppitTc6BG6bxKghH4A1aBKBV3rYq3xv9hbE)
 

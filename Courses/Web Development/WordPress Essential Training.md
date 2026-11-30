@@ -39,7 +39,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Web%20Development/WordPress%20Essential%20Training.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Web%20Development/WordPress%20Essential%20Training.md)
 
 ![WordPress Essential Training](https://media.licdn.com/dms/image/v2/D4E0DAQHxdDia9xNA2w/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1724879645029?e=2147483647&amp;v=beta&amp;t=oY1fEaZtRd4gtXx5BHfiESMFQpoko03RXBNs9dd2v6U)
 

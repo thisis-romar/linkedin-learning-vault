@@ -40,7 +40,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Cloud%20Computing/Strategic%20Agility%20for%20Organizational%20Leaders.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Cloud%20Computing/Strategic%20Agility%20for%20Organizational%20Leaders.md)
 
 ![Strategic Agility for Organizational Leaders](https://media.licdn.com/dms/image/v2/D4E0DAQGyR_Aoh74kPQ/learning-public-crop_675_1200/B4EZhioHl6GUAc-/0/1754001341119?e=2147483647&amp;v=beta&amp;t=cWchP4y9PypDfjK2X0s3S6ngb0RcdrsYX9GHRsL26o4)
 

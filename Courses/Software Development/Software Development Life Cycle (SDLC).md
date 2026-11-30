@@ -35,7 +35,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Software%20Development/Software%20Development%20Life%20Cycle%20(SDLC).md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Software%20Development/Software%20Development%20Life%20Cycle%20%28SDLC%29.md)
 
 ![Software Development Life Cycle (SDLC)](https://media.licdn.com/dms/image/v2/D560DAQHlSuJFuSk6lw/learning-public-crop_675_1200/B56ZbF5TqNGgAY-/0/1747076856757?e=2147483647&amp;v=beta&amp;t=NLx6YNs4pIjdw2phT1s49oqQWWJ2RKknh7A1gjuDtts)
 

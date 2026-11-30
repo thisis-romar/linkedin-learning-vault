@@ -24,7 +24,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Artificial%20Intelligence%20(AI)/Leveraging%20AI%20for%20Small%20and%20Medium%20Business%20Growth.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Artificial%20Intelligence%20%28AI%29/Leveraging%20AI%20for%20Small%20and%20Medium%20Business%20Growth.md)
 
 ![Leveraging AI for Small and Medium Business Growth](https://media.licdn.com/dms/image/v2/D4E0DAQFtFJ476d7Dqw/learning-public-crop_675_1200/B4EZUaGymsH0Ac-/0/1739899743000?e=2147483647&amp;v=beta&amp;t=51x1EjYYXWRSH9b5Uk5yxNlWh27Wk3rPn6k5YDRW3PU)
 

@@ -48,7 +48,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Data%20Science/SQL%20Hands-On%20Practice-%20Solve%20Business%20Problems.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Data%20Science/SQL%20Hands-On%20Practice-%20Solve%20Business%20Problems.md)
 
 ![SQL Hands-On Practice: Solve Business Problems](https://media.licdn.com/dms/image/v2/D560DAQE39da4k5PRQg/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1692902865604?e=2147483647&amp;v=beta&amp;t=u2jP4AXKwzQWrz-Wl-NrpPQkV2lYzA3LiMSjRKxjnkg)
 

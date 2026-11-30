@@ -23,7 +23,7 @@ course_count: 13
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Glossary/Concept/Transact-SQL%20(T-SQL).md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Glossary/Concept/Transact-SQL%20%28T-SQL%29.md)
 
 # Transact-SQL (T-SQL)
 

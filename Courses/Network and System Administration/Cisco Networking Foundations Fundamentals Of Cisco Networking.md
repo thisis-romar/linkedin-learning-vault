@@ -27,7 +27,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Network%20and%20System%20Administration/Cisco%20Networking%20Foundations%20Fundamentals%20Of%20Cisco%20Networking.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Network%20and%20System%20Administration/Cisco%20Networking%20Foundations%20Fundamentals%20Of%20Cisco%20Networking.md)
 
 ![Cisco Networking Foundations Fundamentals Of Cisco Networking](https://media.licdn.com/dms/image/v2/C4E0DAQHM0BnPKta4zg/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1655413434652?e=2147483647&amp;v=beta&amp;t=9gqe9NS_5AbrQ0vwNEuDVbSXYFIK_mq-2ajUc-58uns)
 

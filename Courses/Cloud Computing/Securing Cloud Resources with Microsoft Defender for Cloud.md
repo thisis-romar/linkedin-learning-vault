@@ -36,7 +36,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Cloud%20Computing/Securing%20Cloud%20Resources%20with%20Microsoft%20Defender%20for%20Cloud.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Cloud%20Computing/Securing%20Cloud%20Resources%20with%20Microsoft%20Defender%20for%20Cloud.md)
 
 ![Securing Cloud Resources with Microsoft Defender for Cloud](https://media.licdn.com/dms/image/v2/C560DAQF9TniyjeEAFg/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1655937477081?e=2147483647&amp;v=beta&amp;t=l2jHiAZyNqcpKtfi4L2ErjYvQ1Dc3jnLZtDrMv52LZ8)
 

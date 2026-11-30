@@ -34,7 +34,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/DevOps/Program%20Management%20for%20IT%20Professionals.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/DevOps/Program%20Management%20for%20IT%20Professionals.md)
 
 ![Program Management for IT Professionals](https://media.licdn.com/dms/image/v2/D4E0DAQGAaPwbKK5H7A/learning-public-crop_675_1200/B4EZXYzA3CGwAY-/0/1743099007570?e=2147483647&amp;v=beta&amp;t=6lkj4hK99tmMNTxu-FDTrf_CtWFYk6N4dOaox8JhWVY)
 

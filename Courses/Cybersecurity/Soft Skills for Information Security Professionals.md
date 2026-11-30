@@ -51,7 +51,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Cybersecurity/Soft%20Skills%20for%20Information%20Security%20Professionals.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Cybersecurity/Soft%20Skills%20for%20Information%20Security%20Professionals.md)
 
 ![Soft Skills for Information Security Professionals](https://media.licdn.com/dms/image/v2/C4E0DAQGOk-h1z609hw/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1588015081106?e=2147483647&amp;v=beta&amp;t=gD2aZYdi1WE3d1Zp7DbCuISF-J4NROMQ9FlPhprw1lc)
 

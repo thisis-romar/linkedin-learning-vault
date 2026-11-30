@@ -39,7 +39,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Artificial%20Intelligence%20(AI)/Applications%20of%20Generative%20AI%20in%20Learning%20and%20Development.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Artificial%20Intelligence%20%28AI%29/Applications%20of%20Generative%20AI%20in%20Learning%20and%20Development.md)
 
 ![Applications of Generative AI in Learning and Development](https://media.licdn.com/dms/image/v2/D4D0DAQHYi1lwinFVjA/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1729634612563?e=2147483647&amp;v=beta&amp;t=Yre81IjpTfYxJc0tshLTGNTTEo556CkE97QfDpOXmFE)
 

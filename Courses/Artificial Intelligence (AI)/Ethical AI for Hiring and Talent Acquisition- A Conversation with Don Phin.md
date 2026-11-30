@@ -24,7 +24,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Artificial%20Intelligence%20(AI)/Ethical%20AI%20for%20Hiring%20and%20Talent%20Acquisition-%20A%20Conversation%20with%20Don%20Phin.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Artificial%20Intelligence%20%28AI%29/Ethical%20AI%20for%20Hiring%20and%20Talent%20Acquisition-%20A%20Conversation%20with%20Don%20Phin.md)
 
 ![Ethical AI for Hiring and Talent Acquisition: A Conversation with Don Phin](https://media.licdn.com/dms/image/v2/D4D0DAQHv-LXoPC8_1Q/learning-public-crop_675_1200/B4DZYh33BxG8AY-/0/1744325014343?e=2147483647&amp;v=beta&amp;t=vB0e8AfKvZcVoPoNkelwatt3R2d3Xw-8Bza1dD4xE2s)
 

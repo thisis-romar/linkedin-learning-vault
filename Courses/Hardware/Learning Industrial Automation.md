@@ -27,7 +27,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Hardware/Learning%20Industrial%20Automation.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Hardware/Learning%20Industrial%20Automation.md)
 
 ![Learning Industrial Automation](https://media.licdn.com/dms/image/v2/C4E0DAQH7-WAsAUGMQw/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1638212551748?e=2147483647&amp;v=beta&amp;t=lfwpoXtom98EyFjnoLmTNZE6xfInlHjyPL138d4SA90)
 

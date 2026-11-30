@@ -30,7 +30,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Database%20Management/Cloud%20NoSQL%20for%20SQL%20Professionals.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Database%20Management/Cloud%20NoSQL%20for%20SQL%20Professionals.md)
 
 ![Cloud NoSQL for SQL Professionals](https://media.licdn.com/dms/image/v2/C4E0DAQGNUCZPOxVoDA/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1583278789254?e=2147483647&amp;v=beta&amp;t=5Qg38Nj78yqHsAgZ3aP3LbtpO0xwXIUdmMfwIesqTxs)
 

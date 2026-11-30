@@ -41,7 +41,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Artificial%20Intelligence%20(AI)/GitHub%20Copilot%20for%20System-Level%20Development.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Artificial%20Intelligence%20%28AI%29/GitHub%20Copilot%20for%20System-Level%20Development.md)
 
 ![GitHub Copilot for System-Level Development](https://media.licdn.com/dms/image/v2/D4E0DAQEiOE4zLSamSA/learning-public-crop_675_1200/B4EZq3xl0EHgAg-/0/1764019822781?e=2147483647&amp;v=beta&amp;t=q7q7NxNA-jEl2tx_EWMP0t-pMCrhKuEYepSex2HPb4k)
 

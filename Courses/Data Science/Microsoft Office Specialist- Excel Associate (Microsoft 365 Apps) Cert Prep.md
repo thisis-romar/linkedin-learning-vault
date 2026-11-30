@@ -31,7 +31,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Data%20Science/Microsoft%20Office%20Specialist-%20Excel%20Associate%20(Microsoft%20365%20Apps)%20Cert%20Prep.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Data%20Science/Microsoft%20Office%20Specialist-%20Excel%20Associate%20%28Microsoft%20365%20Apps%29%20Cert%20Prep.md)
 
 ![Microsoft Office Specialist: Excel Associate (Microsoft 365 Apps) Cert Prep](https://media.licdn.com/dms/image/v2/C560DAQF5PQbuYzhUSA/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1661967949779?e=2147483647&amp;v=beta&amp;t=5UFJGwsW3xQouKKUNOBApjH7FqX8tKzFLCk5GbEHcFg)
 

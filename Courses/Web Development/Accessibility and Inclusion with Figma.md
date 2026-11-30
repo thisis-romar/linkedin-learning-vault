@@ -34,7 +34,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Web%20Development/Accessibility%20and%20Inclusion%20with%20Figma.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Web%20Development/Accessibility%20and%20Inclusion%20with%20Figma.md)
 
 ![Accessibility and Inclusion with Figma](https://media.licdn.com/dms/image/v2/D4E0DAQGej-kCGWen5A/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1702942360733?e=2147483647&amp;v=beta&amp;t=-fsVDINc_vFNf80PIB-w7699jpxo_qaZhgXoIApODMQ)
 

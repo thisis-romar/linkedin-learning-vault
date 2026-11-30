@@ -36,7 +36,7 @@ course_activity:
 created: '2026-05-03'
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Paths/Data%20Science/Learning%20Paths/Build%20Your%20Analytical%20Skills%20with%20Statistical%20Analysis.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Paths/Data%20Science/Learning%20Paths/Build%20Your%20Analytical%20Skills%20with%20Statistical%20Analysis.md)
 
 # Build Your Analytical Skills with Statistical Analysis
 

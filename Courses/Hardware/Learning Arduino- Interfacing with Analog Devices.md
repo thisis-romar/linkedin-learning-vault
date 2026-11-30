@@ -33,7 +33,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Hardware/Learning%20Arduino-%20Interfacing%20with%20Analog%20Devices.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Hardware/Learning%20Arduino-%20Interfacing%20with%20Analog%20Devices.md)
 
 ![Learning Arduino: Interfacing with Analog Devices](https://media.licdn.com/dms/image/v2/C4E0DAQFyD5zHSy5t6Q/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1568660773632?e=2147483647&amp;v=beta&amp;t=XObMuw9A5C8iAra0Saz3-tdHinGa86yC2vkrqAfGjs4)
 

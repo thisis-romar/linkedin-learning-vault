@@ -25,7 +25,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Data%20Science/Data-Informed%20Strategic%20Thinking%20for%20Senior%20Analysts%20and%20Data%20Scientists.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Data%20Science/Data-Informed%20Strategic%20Thinking%20for%20Senior%20Analysts%20and%20Data%20Scientists.md)
 
 ![Data-Informed Strategic Thinking for Senior Analysts and Data Scientists](https://media.licdn.com/dms/image/v2/D4E0DAQHyQKmbszFmQA/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1723579114106?e=2147483647&amp;v=beta&amp;t=BZM-_0BA9OVgHGaamhl_ENCZSXmt_SDohbN7Kr3z200)
 

@@ -35,7 +35,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Cybersecurity/Kali%20Linux%20for%20Advanced%20Pen%20Testing%20and%20Ethical%20Hacking.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Cybersecurity/Kali%20Linux%20for%20Advanced%20Pen%20Testing%20and%20Ethical%20Hacking.md)
 
 ![Kali Linux for Advanced Pen Testing and Ethical Hacking](https://media.licdn.com/dms/image/v2/C4E0DAQH8rqHfztTzfw/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1639417323558?e=2147483647&amp;v=beta&amp;t=N1tnavHLaR2qVBXDm20jYQZd4wjZpkP6-ex8j3dL3Kw)
 

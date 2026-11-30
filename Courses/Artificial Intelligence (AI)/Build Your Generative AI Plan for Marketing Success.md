@@ -35,7 +35,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Artificial%20Intelligence%20(AI)/Build%20Your%20Generative%20AI%20Plan%20for%20Marketing%20Success.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Artificial%20Intelligence%20%28AI%29/Build%20Your%20Generative%20AI%20Plan%20for%20Marketing%20Success.md)
 
 ![Build Your Generative AI Plan for Marketing Success](https://media.licdn.com/dms/image/v2/D4D0DAQG5lZLQiFF0xQ/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1721766754918?e=2147483647&amp;v=beta&amp;t=1MNPyCxCx_BAyTkDjbvb7itgg_ipW2HsrOQQ-WikOrs)
 

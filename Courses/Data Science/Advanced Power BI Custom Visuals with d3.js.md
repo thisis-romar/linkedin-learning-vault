@@ -33,7 +33,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Data%20Science/Advanced%20Power%20BI%20Custom%20Visuals%20with%20d3.js.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Data%20Science/Advanced%20Power%20BI%20Custom%20Visuals%20with%20d3.js.md)
 
 ![Advanced Power BI Custom Visuals with d3.js](https://media.licdn.com/dms/image/v2/C560DAQE51N9VyMW78g/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1619811804272?e=2147483647&amp;v=beta&amp;t=KaytQ8GK6AKu9vBw29OeSFAeiJAfF9Q2y1mVvFIGA04)
 

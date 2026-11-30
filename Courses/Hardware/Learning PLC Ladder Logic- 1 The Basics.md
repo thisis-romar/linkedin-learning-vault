@@ -31,7 +31,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Hardware/Learning%20PLC%20Ladder%20Logic-%201%20The%20Basics.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Hardware/Learning%20PLC%20Ladder%20Logic-%201%20The%20Basics.md)
 
 ![Learning PLC Ladder Logic: 1 The Basics](https://media.licdn.com/dms/image/v2/D4E0DAQHUfFwJtXJYEg/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1692377629184?e=2147483647&amp;v=beta&amp;t=beUXRnlvechO_6OlRUOvbPDAu9C8YsfNs4OxLLIdJNo)
 

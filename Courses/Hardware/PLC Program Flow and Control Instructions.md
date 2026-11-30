@@ -31,7 +31,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Hardware/PLC%20Program%20Flow%20and%20Control%20Instructions.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Hardware/PLC%20Program%20Flow%20and%20Control%20Instructions.md)
 
 ![PLC Program Flow and Control Instructions](https://media.licdn.com/dms/image/v2/C4E0DAQH7WzdT8xZtLQ/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1602860356984?e=2147483647&amp;v=beta&amp;t=nq9HIO7d69cXYHqEFwISzC0eSvcZDnHx6taNLhDK0YA)
 

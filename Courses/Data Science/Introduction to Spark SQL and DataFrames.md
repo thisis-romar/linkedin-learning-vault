@@ -33,7 +33,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Data%20Science/Introduction%20to%20Spark%20SQL%20and%20DataFrames.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Data%20Science/Introduction%20to%20Spark%20SQL%20and%20DataFrames.md)
 
 ![Introduction to Spark SQL and DataFrames](https://media.licdn.com/dms/image/v2/C4E0DAQGjxRntuIsp3A/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1568662046264?e=2147483647&amp;v=beta&amp;t=T3jrCRC7bcGiNBzFTvrHYVcrrIJVn9IMln_Z3FTupAo)
 

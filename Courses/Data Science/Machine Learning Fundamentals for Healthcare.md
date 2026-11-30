@@ -34,7 +34,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Data%20Science/Machine%20Learning%20Fundamentals%20for%20Healthcare.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Data%20Science/Machine%20Learning%20Fundamentals%20for%20Healthcare.md)
 
 ![Machine Learning Fundamentals for Healthcare](https://media.licdn.com/dms/image/v2/D560DAQGnyiQWZapb8w/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1719429863191?e=2147483647&amp;v=beta&amp;t=UjctZ-TdGGKEZBYHRbLQQGTfAU5xTiCsoOg7ohG5TjA)
 

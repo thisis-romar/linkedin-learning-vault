@@ -32,7 +32,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Software%20Development/JavaScript-%20Recursion.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Software%20Development/JavaScript-%20Recursion.md)
 
 ![JavaScript: Recursion](https://media.licdn.com/dms/image/v2/C560DAQETCQbptznOVw/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1637347099901?e=2147483647&amp;v=beta&amp;t=vMmRnT78QbyIr74Pmd1kT8J9w3xT_yPsj1pFWY3hNVs)
 

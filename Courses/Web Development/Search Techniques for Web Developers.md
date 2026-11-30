@@ -36,7 +36,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Web%20Development/Search%20Techniques%20for%20Web%20Developers.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Web%20Development/Search%20Techniques%20for%20Web%20Developers.md)
 
 ![Search Techniques for Web Developers](https://media.licdn.com/dms/image/v2/C560DAQEcRfIBAEJ9Lg/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1627407418577?e=2147483647&amp;v=beta&amp;t=RS1_gS3ArtFQFZcm9muSGbX6a6wrk9yXRC7kmZjfnNY)
 

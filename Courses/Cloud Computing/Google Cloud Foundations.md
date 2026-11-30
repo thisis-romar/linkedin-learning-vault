@@ -30,7 +30,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Cloud%20Computing/Google%20Cloud%20Foundations.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Cloud%20Computing/Google%20Cloud%20Foundations.md)
 
 ![Google Cloud Foundations](https://media.licdn.com/dms/image/v2/C4E0DAQFtf4ukot7t9w/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1643303075841?e=2147483647&amp;v=beta&amp;t=a0cWG8fR2JYv0rWLoTKCj2X37FpBgss5lfXWlQTfTrc)
 

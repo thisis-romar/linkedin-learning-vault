@@ -42,7 +42,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Artificial%20Intelligence%20(AI)/Learning%20Microsoft%20365%20Copilot%20for%20Work.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Artificial%20Intelligence%20%28AI%29/Learning%20Microsoft%20365%20Copilot%20for%20Work.md)
 
 ![Learning Microsoft 365 Copilot for Work](https://media.licdn.com/dms/image/v2/D4E0DAQGLqDpZ_D9_nA/learning-public-crop_675_1200/B4EZiu6Du3HIAY-/0/1755281112853?e=2147483647&amp;v=beta&amp;t=DtspwDseZEn10xY7PymFH-ylht9RLXzIhDvMfA4mrrA)
 

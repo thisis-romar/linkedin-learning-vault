@@ -31,7 +31,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/IT%20Help%20Desk/Building%20Rapport%20with%20Customers%20(2022).md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/IT%20Help%20Desk/Building%20Rapport%20with%20Customers%20%282022%29.md)
 
 ![Building Rapport with Customers (2022)](https://media.licdn.com/dms/image/v2/C4E0DAQGTQWOLo1WKUw/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1568663692557?e=2147483647&amp;v=beta&amp;t=cQC5TpN-e4wnpz9MPFVZJ1iZL9w1jC02QQWhVZFoUgQ)
 

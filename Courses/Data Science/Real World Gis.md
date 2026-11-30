@@ -27,7 +27,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Data%20Science/Real%20World%20Gis.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Data%20Science/Real%20World%20Gis.md)
 
 ![Real World Gis](https://media.licdn.com/dms/image/v2/D4E0DAQGmyUYEfnh5vA/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1693588036922?e=2147483647&amp;v=beta&amp;t=f7I9DuMJME5dNBOED-PjQdm0jftIqeMAPfJoGrVt1zI)
 

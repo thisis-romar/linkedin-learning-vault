@@ -27,7 +27,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Cybersecurity/Ethics%20in%20Cybersecurity.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Cybersecurity/Ethics%20in%20Cybersecurity.md)
 
 ![Ethics in Cybersecurity](https://media.licdn.com/dms/image/v2/D560DAQG8iLo0AGhfBg/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1720814079251?e=2147483647&amp;v=beta&amp;t=wogpc7s6AJvH0IkQ0r4NgaZz6vsxzzFobZCoeX6iNVE)
 

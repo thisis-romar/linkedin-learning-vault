@@ -48,7 +48,7 @@ course_activity:
 created: '2026-05-03'
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Paths/Data%20Science/Professional%20Certificates/Statistics%20Foundations%20Professional%20Certificate%20by%20Wolfram%20Research.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Paths/Data%20Science/Professional%20Certificates/Statistics%20Foundations%20Professional%20Certificate%20by%20Wolfram%20Research.md)
 
 # Statistics Foundations Professional Certificate by Wolfram Research
 

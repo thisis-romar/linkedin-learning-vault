@@ -35,7 +35,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Network%20and%20System%20Administration/Cisco%20Networking%20Foundations-%20Switching%20and%20Routing.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Network%20and%20System%20Administration/Cisco%20Networking%20Foundations-%20Switching%20and%20Routing.md)
 
 ![Cisco Networking Foundations: Switching and Routing](https://media.licdn.com/dms/image/v2/C560DAQHcNdXQfxQLtw/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1661796832117?e=2147483647&amp;v=beta&amp;t=jaeJ4QHP4Xi5wfipZOwwqY1T71qPRjJ2l3CBCTuKuh0)
 

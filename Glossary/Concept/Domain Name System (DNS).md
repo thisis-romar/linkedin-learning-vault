@@ -23,7 +23,7 @@ course_count: 25
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Glossary/Concept/Domain%20Name%20System%20(DNS).md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Glossary/Concept/Domain%20Name%20System%20%28DNS%29.md)
 
 # Domain Name System (DNS)
 

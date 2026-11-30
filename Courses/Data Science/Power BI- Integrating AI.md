@@ -39,7 +39,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Data%20Science/Power%20BI-%20Integrating%20AI.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Data%20Science/Power%20BI-%20Integrating%20AI.md)
 
 ![Power BI: Integrating AI](https://media.licdn.com/dms/image/v2/D560DAQGO1pcjVw3clg/learning-public-crop_675_1200/B56ZgfQ3K3HQAc-/0/1752871171037?e=2147483647&amp;v=beta&amp;t=MlCg90U9FgA6KxNRJozL_hjkyQsFUxotSuWTStR31Qg)
 

@@ -36,7 +36,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Data%20Science/Requirements%20Elicitation%20for%20Business%20Analysis-%20Stakeholder%20Conversations.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Data%20Science/Requirements%20Elicitation%20for%20Business%20Analysis-%20Stakeholder%20Conversations.md)
 
 ![Requirements Elicitation for Business Analysis: Stakeholder Conversations](https://media.licdn.com/dms/image/v2/D560DAQGI7CrhTI-Ouw/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1706571770307?e=2147483647&amp;v=beta&amp;t=CUlQFf1RdD2uNr4buBXE37w_24bPqnuNno6iT0Z35og)
 

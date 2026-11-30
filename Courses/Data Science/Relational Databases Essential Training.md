@@ -33,7 +33,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Data%20Science/Relational%20Databases%20Essential%20Training.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Data%20Science/Relational%20Databases%20Essential%20Training.md)
 
 ![Relational Databases Essential Training](https://media.licdn.com/dms/image/v2/D560DAQHRVJv64vl5vw/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1727207319739?e=2147483647&amp;v=beta&amp;t=vgCdRgO7nVfvUfDnTMDqXWCbfrZCQ1x0wBFLBDQIyNc)
 

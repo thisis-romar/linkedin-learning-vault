@@ -23,7 +23,7 @@ course_count: 21
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Glossary/Concept/Generative%20Adversarial%20Networks%20(GANs).md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Glossary/Concept/Generative%20Adversarial%20Networks%20%28GANs%29.md)
 
 # Generative Adversarial Networks (GANs)
 

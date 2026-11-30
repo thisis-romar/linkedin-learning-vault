@@ -31,7 +31,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Web%20Development/CSS-%20Display.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Web%20Development/CSS-%20Display.md)
 
 ![CSS: Display](https://media.licdn.com/dms/image/v2/C4E0DAQF629fARgLMzA/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1612547411492?e=2147483647&amp;v=beta&amp;t=L4rdXNyTwfbgLY7DSVSlWqhzJapMIySkqnMFxImHg3g)
 

@@ -23,7 +23,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Cloud%20Computing/Digital%20Transformation%20Foundations.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Cloud%20Computing/Digital%20Transformation%20Foundations.md)
 
 ![Digital Transformation Foundations](https://media.licdn.com/dms/image/v2/C560DAQGFm8tI3mqi-A/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1636999013644?e=2147483647&amp;v=beta&amp;t=5Qse51nZsZ8yWfljWf39pOsKZcSf_IvM1cqxezU32WE)
 

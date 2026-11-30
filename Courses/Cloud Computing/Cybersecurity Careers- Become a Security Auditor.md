@@ -38,7 +38,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Cloud%20Computing/Cybersecurity%20Careers-%20Become%20a%20Security%20Auditor.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Cloud%20Computing/Cybersecurity%20Careers-%20Become%20a%20Security%20Auditor.md)
 
 ![Cybersecurity Careers: Become a Security Auditor](https://media.licdn.com/dms/image/v2/C560DAQF3UaX0Ar1gaw/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1675285610762?e=2147483647&amp;v=beta&amp;t=kh7eK6dOH-JQpYG0Qbw2ZnZnr4tUDmNQn9Of0jCPRgo)
 

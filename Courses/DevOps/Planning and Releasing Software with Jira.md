@@ -45,7 +45,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/DevOps/Planning%20and%20Releasing%20Software%20with%20Jira.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/DevOps/Planning%20and%20Releasing%20Software%20with%20Jira.md)
 
 ![Planning and Releasing Software with Jira](https://media.licdn.com/dms/image/v2/C560DAQHODFfhOcps3w/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1639764947946?e=2147483647&amp;v=beta&amp;t=tcZAXSkJCT9AkYn0xUjIdTYlZLMy2kgbIdsJDR6J10E)
 

@@ -38,7 +38,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Artificial%20Intelligence%20(AI)/Navigating%20the%20EU%20AI%20Act.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Artificial%20Intelligence%20%28AI%29/Navigating%20the%20EU%20AI%20Act.md)
 
 ![Navigating the EU AI Act](https://media.licdn.com/dms/image/v2/D4E0DAQHwNPi5Ey3fFg/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1726009053071?e=2147483647&amp;v=beta&amp;t=hRu1mpELnB8TcNriJBBoxYmZnr-XYSOUiDZi5wWDVKc)
 

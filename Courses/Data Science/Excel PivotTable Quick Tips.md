@@ -31,7 +31,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Data%20Science/Excel%20PivotTable%20Quick%20Tips.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Data%20Science/Excel%20PivotTable%20Quick%20Tips.md)
 
 ![Excel PivotTable Quick Tips](https://media.licdn.com/dms/image/v2/D560DAQHFM0wQMsWD0Q/learning-public-crop_675_1200/B56ZhSFQw_G4Ac-/0/1753723768152?e=2147483647&amp;v=beta&amp;t=iOtQSL_4FWirioT8HKejK0Hycr5f4MwKcHckpZAR3iE)
 

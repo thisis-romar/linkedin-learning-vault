@@ -37,7 +37,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Artificial%20Intelligence%20(AI)/Sales%20Strategy-%20Key%20Account%20Growth%20with%20AI.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Artificial%20Intelligence%20%28AI%29/Sales%20Strategy-%20Key%20Account%20Growth%20with%20AI.md)
 
 ![Sales Strategy: Key Account Growth with AI](https://media.licdn.com/dms/image/v2/D4D0DAQFiA6HJbhchhw/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1735950639400?e=2147483647&amp;v=beta&amp;t=qEB905uZa2MfVl4km_ra47Xuz3JW3tocSfPx9lD_xxQ)
 

@@ -32,7 +32,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Cybersecurity/Cisco%20Network%20Security-%20Content%20and%20Endpoint%20Security.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Cybersecurity/Cisco%20Network%20Security-%20Content%20and%20Endpoint%20Security.md)
 
 ![Cisco Network Security: Content and Endpoint Security](https://media.licdn.com/dms/image/v2/C4E0DAQGr1JVqAreS-g/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1568669233744?e=2147483647&amp;v=beta&amp;t=tHfCTkSGT5n2qopnyT_lvKcQhtLFpjGhMGdHdZFFRqQ)
 

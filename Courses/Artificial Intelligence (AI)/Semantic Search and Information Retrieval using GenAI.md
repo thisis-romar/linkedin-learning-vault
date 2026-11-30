@@ -38,7 +38,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Artificial%20Intelligence%20(AI)/Semantic%20Search%20and%20Information%20Retrieval%20using%20GenAI.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Artificial%20Intelligence%20%28AI%29/Semantic%20Search%20and%20Information%20Retrieval%20using%20GenAI.md)
 
 ![Semantic Search and Information Retrieval using GenAI](https://media.licdn.com/dms/image/v2/D4E0DAQFmH3PA62yg4w/learning-public-crop_675_1200/B4EZbZ_qUFHIAY-/0/1747414066828?e=2147483647&amp;v=beta&amp;t=GJ-M2l-IcZUUMuvTi3Exo9BuNPzZ3HpolEbX_L7TD4c)
 

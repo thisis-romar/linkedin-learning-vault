@@ -46,7 +46,7 @@ course_activity:
 created: '2026-05-03'
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Paths/Cybersecurity/Learning%20Paths/Network%20Administration-%20Build%20Core%20Skills%20for%20Network%20Management%20and%20Security.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Paths/Cybersecurity/Learning%20Paths/Network%20Administration-%20Build%20Core%20Skills%20for%20Network%20Management%20and%20Security.md)
 
 # Network Administration: Build Core Skills for Network Management and Security
 

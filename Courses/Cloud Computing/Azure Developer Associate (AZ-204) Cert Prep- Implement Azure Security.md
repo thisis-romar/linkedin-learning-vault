@@ -26,7 +26,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Cloud%20Computing/Azure%20Developer%20Associate%20(AZ-204)%20Cert%20Prep-%20Implement%20Azure%20Security.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Cloud%20Computing/Azure%20Developer%20Associate%20%28AZ-204%29%20Cert%20Prep-%20Implement%20Azure%20Security.md)
 
 ![Azure Developer Associate (AZ-204) Cert Prep: Implement Azure Security](https://media.licdn.com/dms/image/v2/D560DAQEtDcyZYAW1GA/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1730768603460?e=2147483647&amp;v=beta&amp;t=jNqm5Zbs3AVZDJqAZoVAhSsemsOz78usqiHR3CdpMRw)
 

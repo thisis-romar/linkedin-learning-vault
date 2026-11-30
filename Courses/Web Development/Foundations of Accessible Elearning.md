@@ -24,7 +24,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Web%20Development/Foundations%20of%20Accessible%20Elearning.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Web%20Development/Foundations%20of%20Accessible%20Elearning.md)
 
 ![Foundations of Accessible Elearning](https://media.licdn.com/dms/image/v2/C560DAQGYXMOan21_Xw/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1639687049424?e=2147483647&amp;v=beta&amp;t=0xzHwvuZsGNy7b0-9PX6iXdfqRs6blUXRR7KhzDe-mU)
 

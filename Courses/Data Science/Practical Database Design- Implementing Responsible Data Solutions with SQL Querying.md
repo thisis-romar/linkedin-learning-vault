@@ -39,7 +39,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Data%20Science/Practical%20Database%20Design-%20Implementing%20Responsible%20Data%20Solutions%20with%20SQL%20Querying.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Data%20Science/Practical%20Database%20Design-%20Implementing%20Responsible%20Data%20Solutions%20with%20SQL%20Querying.md)
 
 ![Practical Database Design: Implementing Responsible Data Solutions with SQL Querying](https://media.licdn.com/dms/image/v2/D560DAQEJyvvVXH1rHw/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1719007502300?e=2147483647&amp;v=beta&amp;t=gyN7XQNU3wtCS5fWULS6ESFqVhIiHFXxNwGLb73qBuk)
 

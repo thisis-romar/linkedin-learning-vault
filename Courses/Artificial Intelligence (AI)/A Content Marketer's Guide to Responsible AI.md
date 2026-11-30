@@ -33,7 +33,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Artificial%20Intelligence%20(AI)/A%20Content%20Marketer's%20Guide%20to%20Responsible%20AI.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Artificial%20Intelligence%20%28AI%29/A%20Content%20Marketer%27s%20Guide%20to%20Responsible%20AI.md)
 
 ![A Content Marketer's Guide to Responsible AI](https://media.licdn.com/dms/image/v2/D4D0DAQGJNpyyGwdSZA/learning-public-crop_675_1200/B4DZTdu_f4HIAY-/0/1738886871620?e=2147483647&amp;v=beta&amp;t=Tt-MJLQOKxFKY9uv_CwJP9wXfoFmyOYuZleK_h3sybA)
 

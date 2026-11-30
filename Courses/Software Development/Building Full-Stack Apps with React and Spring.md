@@ -34,7 +34,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Software%20Development/Building%20Full-Stack%20Apps%20with%20React%20and%20Spring.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Software%20Development/Building%20Full-Stack%20Apps%20with%20React%20and%20Spring.md)
 
 ![Building Full-Stack Apps with React and Spring](https://media.licdn.com/dms/image/v2/C4E0DAQF-K27TCH4AoQ/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1567118627641?e=2147483647&amp;v=beta&amp;t=KKUIh9ScJZH1j85bom748v-d6xj8LzjFyXwnIk9sXT4)
 

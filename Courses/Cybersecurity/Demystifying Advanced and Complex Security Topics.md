@@ -31,7 +31,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Cybersecurity/Demystifying%20Advanced%20and%20Complex%20Security%20Topics.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Cybersecurity/Demystifying%20Advanced%20and%20Complex%20Security%20Topics.md)
 
 ![Demystifying Advanced and Complex Security Topics](https://media.licdn.com/dms/image/v2/D560DAQFJnaepTrxv3Q/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1723151141731?e=2147483647&amp;v=beta&amp;t=M7K2kfCsFSSQhW4aTOnpzYfxtVi14Y6onbfm9iKspbw)
 

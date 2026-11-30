@@ -25,7 +25,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Artificial%20Intelligence%20(AI)/Structure%20Vibe%20Coding%20to%20Save%20Build%20Time.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Artificial%20Intelligence%20%28AI%29/Structure%20Vibe%20Coding%20to%20Save%20Build%20Time.md)
 
 ![Structure Vibe Coding to Save Build Time](https://media.licdn.com/dms/image/v2/D4E0DAQGWa-Uqs4gQKw/learning-public-crop_675_1200/B4EZc8ainZHQAY-/0/1749065281226?e=2147483647&amp;v=beta&amp;t=8kSq-zLGHH3x5Hmv2ZQfMHgtp2hSwT1homjmKk51O8I)
 

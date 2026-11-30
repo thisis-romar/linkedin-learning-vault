@@ -32,7 +32,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Cybersecurity/Foundations%20of%20Decentralized%20Finance%20(DeFi).md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Cybersecurity/Foundations%20of%20Decentralized%20Finance%20%28DeFi%29.md)
 
 ![Foundations of Decentralized Finance (DeFi)](https://media.licdn.com/dms/image/v2/C4E0DAQGhvO-VcL7c7w/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1653581151064?e=2147483647&amp;v=beta&amp;t=JSM62rVxO3DbsQWuulxLz_836zQ9WfiUmx-Qon3AJnA)
 

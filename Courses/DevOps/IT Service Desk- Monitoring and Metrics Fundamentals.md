@@ -30,7 +30,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/DevOps/IT%20Service%20Desk-%20Monitoring%20and%20Metrics%20Fundamentals.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/DevOps/IT%20Service%20Desk-%20Monitoring%20and%20Metrics%20Fundamentals.md)
 
 ![IT Service Desk: Monitoring and Metrics Fundamentals](https://media.licdn.com/dms/image/v2/C4E0DAQFtlgzD59tnZw/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1568669856812?e=2147483647&amp;v=beta&amp;t=4WUW7jfU6-xRe4ocxrobi7IiL9JHGK-tYJ94wDXYV8k)
 

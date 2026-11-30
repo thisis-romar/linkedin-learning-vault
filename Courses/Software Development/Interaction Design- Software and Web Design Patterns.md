@@ -24,7 +24,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Software%20Development/Interaction%20Design-%20Software%20and%20Web%20Design%20Patterns.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Software%20Development/Interaction%20Design-%20Software%20and%20Web%20Design%20Patterns.md)
 
 ![Interaction Design: Software and Web Design Patterns](https://media.licdn.com/dms/image/v2/C560DAQHvb4ZXlRWWWg/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1571957838671?e=2147483647&amp;v=beta&amp;t=ygtLeijZiIirU2X2Po6yTolT5rfSejWoLMbRLkLtsHU)
 

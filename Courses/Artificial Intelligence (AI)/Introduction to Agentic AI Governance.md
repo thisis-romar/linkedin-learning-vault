@@ -23,7 +23,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Artificial%20Intelligence%20(AI)/Introduction%20to%20Agentic%20AI%20Governance.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Artificial%20Intelligence%20%28AI%29/Introduction%20to%20Agentic%20AI%20Governance.md)
 
 ![Introduction to Agentic AI Governance](https://media.licdn.com/dms/image/v2/D4E0DAQFdsz-QjWmURQ/learning-public-crop_675_1200/B4EZeyKqqoGcAY-/0/1751040830902?e=2147483647&amp;v=beta&amp;t=QilXymGvljMeZ4VTwDd4Ls4rvjOyOG-fLZ89eh3vR9s)
 

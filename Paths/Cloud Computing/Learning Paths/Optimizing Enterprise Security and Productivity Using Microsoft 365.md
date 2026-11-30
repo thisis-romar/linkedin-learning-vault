@@ -66,7 +66,7 @@ course_activity:
 created: '2026-05-03'
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Paths/Cloud%20Computing/Learning%20Paths/Optimizing%20Enterprise%20Security%20and%20Productivity%20Using%20Microsoft%20365.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Paths/Cloud%20Computing/Learning%20Paths/Optimizing%20Enterprise%20Security%20and%20Productivity%20Using%20Microsoft%20365.md)
 
 # Optimizing Enterprise Security and Productivity Using Microsoft 365
 

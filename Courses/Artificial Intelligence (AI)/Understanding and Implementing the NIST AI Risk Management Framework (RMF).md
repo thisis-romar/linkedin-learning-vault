@@ -38,7 +38,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Artificial%20Intelligence%20(AI)/Understanding%20and%20Implementing%20the%20NIST%20AI%20Risk%20Management%20Framework%20(RMF).md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Artificial%20Intelligence%20%28AI%29/Understanding%20and%20Implementing%20the%20NIST%20AI%20Risk%20Management%20Framework%20%28RMF%29.md)
 
 ![Understanding and Implementing the NIST AI Risk Management Framework (RMF)](https://media.licdn.com/dms/image/v2/D560DAQE9ivTR2vg4EQ/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1719527423345?e=2147483647&amp;v=beta&amp;t=nFMrFlUS7hy0XFx5levnT74W-21SIpz4NEvvWau1hLU)
 

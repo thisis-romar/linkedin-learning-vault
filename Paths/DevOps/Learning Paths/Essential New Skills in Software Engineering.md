@@ -38,7 +38,7 @@ course_activity:
 created: '2026-05-03'
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Paths/DevOps/Learning%20Paths/Essential%20New%20Skills%20in%20Software%20Engineering.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Paths/DevOps/Learning%20Paths/Essential%20New%20Skills%20in%20Software%20Engineering.md)
 
 # Essential New Skills in Software Engineering
 

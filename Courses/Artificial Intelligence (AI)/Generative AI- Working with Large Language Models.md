@@ -47,7 +47,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Artificial%20Intelligence%20(AI)/Generative%20AI-%20Working%20with%20Large%20Language%20Models.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Artificial%20Intelligence%20%28AI%29/Generative%20AI-%20Working%20with%20Large%20Language%20Models.md)
 
 ![Generative AI: Working with Large Language Models](https://media.licdn.com/dms/image/v2/D4D0DAQG2yukDqW63ng/learning-public-crop_675_1200/B4DZWV8al1HYAY-/0/1741977398303?e=2147483647&amp;v=beta&amp;t=Xex0OtLCWwCSjtwZ0oQftd1kfJBM6b7gf-U-nhwE2RM)
 

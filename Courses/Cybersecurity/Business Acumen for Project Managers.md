@@ -31,7 +31,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Cybersecurity/Business%20Acumen%20for%20Project%20Managers.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Cybersecurity/Business%20Acumen%20for%20Project%20Managers.md)
 
 ![Business Acumen for Project Managers](https://media.licdn.com/dms/image/v2/C4E0DAQFFPbbhlAz4CQ/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1633393936793?e=2147483647&amp;v=beta&amp;t=CzumajONt4Il2_GBmbWSXm7NoorHIMDf3MULwqXq3eI)
 

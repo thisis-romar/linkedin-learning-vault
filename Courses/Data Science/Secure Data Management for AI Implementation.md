@@ -42,7 +42,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Data%20Science/Secure%20Data%20Management%20for%20AI%20Implementation.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Data%20Science/Secure%20Data%20Management%20for%20AI%20Implementation.md)
 
 ![Secure Data Management for AI Implementation](https://media.licdn.com/dms/image/v2/D4D0DAQFaOJuzsD37dw/learning-public-crop_675_1200/B4DZWmXFzLHYAY-/0/1742252826072?e=2147483647&amp;v=beta&amp;t=0HlVubzti3pTdKmgKsy8juzWDUDrfLbRnWp2sZLLtuE)
 

@@ -23,7 +23,7 @@ course_count: 137
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Glossary/Concept/Natural%20Language%20Processing%20(NLP).md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Glossary/Concept/Natural%20Language%20Processing%20%28NLP%29.md)
 
 # Natural Language Processing (NLP)
 

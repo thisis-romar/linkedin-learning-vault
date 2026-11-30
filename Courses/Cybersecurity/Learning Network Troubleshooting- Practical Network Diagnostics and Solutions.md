@@ -32,7 +32,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Cybersecurity/Learning%20Network%20Troubleshooting-%20Practical%20Network%20Diagnostics%20and%20Solutions.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Cybersecurity/Learning%20Network%20Troubleshooting-%20Practical%20Network%20Diagnostics%20and%20Solutions.md)
 
 ![Learning Network Troubleshooting: Practical Network Diagnostics and Solutions](https://media.licdn.com/dms/image/v2/C4E0DAQFpm7wKg0o82A/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1616002667822?e=2147483647&amp;v=beta&amp;t=Y78LSSeYuss2iTCX9qmYO_l8k2zox5gK9sSStSKOG4U)
 

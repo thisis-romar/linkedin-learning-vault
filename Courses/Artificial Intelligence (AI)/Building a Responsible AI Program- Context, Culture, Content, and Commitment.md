@@ -44,7 +44,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Artificial%20Intelligence%20(AI)/Building%20a%20Responsible%20AI%20Program-%20Context%2C%20Culture%2C%20Content%2C%20and%20Commitment.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Artificial%20Intelligence%20%28AI%29/Building%20a%20Responsible%20AI%20Program-%20Context%2C%20Culture%2C%20Content%2C%20and%20Commitment.md)
 
 ![Building a Responsible AI Program: Context, Culture, Content, and Commitment](https://media.licdn.com/dms/image/v2/D4E0DAQHNxBr2sOH8ow/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1712267299315?e=2147483647&amp;v=beta&amp;t=DJH8i475ufUXDYuM1ik8MiZx4xGPD92CQDYe3fWcbnU)
 

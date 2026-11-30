@@ -38,7 +38,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Artificial%20Intelligence%20(AI)/Machine%20Learning%20and%20AI%20Foundations-%20Producing%20Explainable%20AI%20(XAI)%20and%20Interpretable%20Machine%20Learning%20Solutions.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Artificial%20Intelligence%20%28AI%29/Machine%20Learning%20and%20AI%20Foundations-%20Producing%20Explainable%20AI%20%28XAI%29%20and%20Interpretable%20Machine%20Learning%20Solutions.md)
 
 ![Machine Learning and AI Foundations: Producing Explainable AI (XAI) and Interpretable Machine Learning Solutions](https://media.licdn.com/dms/image/v2/C560DAQE3BMUZBYYfJA/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1644966154242?e=2147483647&amp;v=beta&amp;t=npGnvgcw3abA8ToRQTR0sh7dWphxbhkZ4sUP7tFiuh0)
 

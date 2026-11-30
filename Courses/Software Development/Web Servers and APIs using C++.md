@@ -35,7 +35,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Software%20Development/Web%20Servers%20and%20APIs%20using%20C%2B%2B.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Software%20Development/Web%20Servers%20and%20APIs%20using%20C%2B%2B.md)
 
 ![Web Servers and APIs using C++](https://media.licdn.com/dms/image/v2/C4E0DAQHrBt9kMUW87g/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1568666500963?e=2147483647&amp;v=beta&amp;t=cW6jJz22RAucIpxgPlHj10WipwN3hS-RckYxD80DDVQ)
 

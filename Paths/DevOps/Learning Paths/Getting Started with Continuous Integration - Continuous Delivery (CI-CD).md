@@ -34,7 +34,7 @@ course_activity:
 created: '2026-05-03'
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Paths/DevOps/Learning%20Paths/Getting%20Started%20with%20Continuous%20Integration%20-%20Continuous%20Delivery%20(CI-CD).md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Paths/DevOps/Learning%20Paths/Getting%20Started%20with%20Continuous%20Integration%20-%20Continuous%20Delivery%20%28CI-CD%29.md)
 
 # Getting Started with Continuous Integration / Continuous Delivery (CI/CD)
 

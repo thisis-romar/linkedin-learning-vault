@@ -33,7 +33,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Web%20Development/WordPress-%20SEO.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Web%20Development/WordPress-%20SEO.md)
 
 ![WordPress: SEO](https://media.licdn.com/dms/image/v2/C560DAQFFqJDW-FWhIw/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1657656223890?e=2147483647&amp;v=beta&amp;t=JdeVmO1hfSdNGzMdqGa0NpHzxlZS9iX8UOgiDNdXGJY)
 

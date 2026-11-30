@@ -35,7 +35,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Data%20Science/Complete%20Your%20First%20Project%20in%20R.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Data%20Science/Complete%20Your%20First%20Project%20in%20R.md)
 
 ![Complete Your First Project in R](https://media.licdn.com/dms/image/v2/D560DAQE-8a_4wXztkQ/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1709678710971?e=2147483647&amp;v=beta&amp;t=6wGBExSdBJB7ULQGD7PUbYyD-hg1ZOI3ThoKtfuD5bA)
 

@@ -30,7 +30,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Artificial%20Intelligence%20(AI)/Understanding%20Ai%20S%20Global%20Impact%20Governance%20Equity%20And%20Responsibility.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Artificial%20Intelligence%20%28AI%29/Understanding%20Ai%20S%20Global%20Impact%20Governance%20Equity%20And%20Responsibility.md)
 
 ![Understanding Ai S Global Impact Governance Equity And Responsibility](https://media.licdn.com/dms/image/v2/D560DAQEkh-39u_r_fA/learning-public-crop_675_1200/B56Z0bzRJ1KYAc-/0/1774287918043?e=2147483647&amp;v=beta&amp;t=eafy93nDqFH84kPwaWDeqsT-tybnSHKk0DqhjE0TZ54)
 

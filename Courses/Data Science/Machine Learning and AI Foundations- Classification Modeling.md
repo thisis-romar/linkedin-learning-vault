@@ -39,7 +39,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Data%20Science/Machine%20Learning%20and%20AI%20Foundations-%20Classification%20Modeling.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Data%20Science/Machine%20Learning%20and%20AI%20Foundations-%20Classification%20Modeling.md)
 
 ![Machine Learning and AI Foundations: Classification Modeling](https://media.licdn.com/dms/image/v2/D4D0DAQEifgzbCWI6eQ/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1706120134449?e=2147483647&amp;v=beta&amp;t=vOw7WYdE3evt6MW_G87ovtjuEjtnixeIXChl4NblvpM)
 

@@ -30,7 +30,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/DevOps/Characteristics%20of%20a%20Great%20Scrum%20Master.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/DevOps/Characteristics%20of%20a%20Great%20Scrum%20Master.md)
 
 ![Characteristics of a Great Scrum Master](https://media.licdn.com/dms/image/v2/C4E0DAQHnQhv-MUQ5sQ/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1568668837277?e=2147483647&amp;v=beta&amp;t=_iGyrHNWcPlKf5fEl3YFDhtixO4d3FN4k1-PGjlMLU4)
 

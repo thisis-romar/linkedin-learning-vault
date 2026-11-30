@@ -46,7 +46,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Artificial%20Intelligence%20(AI)/How%20to%20Boost%20Your%20Productivity%20with%20AI%20Tools%20(2023).md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Artificial%20Intelligence%20%28AI%29/How%20to%20Boost%20Your%20Productivity%20with%20AI%20Tools%20%282023%29.md)
 
 ![How to Boost Your Productivity with AI Tools (2023)](https://media.licdn.com/dms/image/v2/D560DAQEyqtbenL5uPg/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1689184260073?e=2147483647&amp;v=beta&amp;t=7sBW0t2hdFYiSW-ps9jfsLOIjYY0VCvmTxIxrZUzs5U)
 

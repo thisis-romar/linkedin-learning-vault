@@ -31,7 +31,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Web%20Development/Creating%20LinkedIn%20Newsletters.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Web%20Development/Creating%20LinkedIn%20Newsletters.md)
 
 ![Creating LinkedIn Newsletters](https://media.licdn.com/dms/image/v2/C560DAQFwwEdQ-WlFHw/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1634847225959?e=2147483647&amp;v=beta&amp;t=S5cxZVErrxgXwB2ULRQ4vgnJSHfnpKn16X4egBZ4fx0)
 

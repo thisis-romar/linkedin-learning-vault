@@ -37,7 +37,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Cloud%20Computing/Google%20Cloud%20Digital%20Leader%20Cert%20Prep-%204%20Modernize%20Infrastructure%20and%20Applications%20with%20Google%20Cloud.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Cloud%20Computing/Google%20Cloud%20Digital%20Leader%20Cert%20Prep-%204%20Modernize%20Infrastructure%20and%20Applications%20with%20Google%20Cloud.md)
 
 ![Google Cloud Digital Leader Cert Prep: 4 Modernize Infrastructure and Applications with Google Cloud](https://media.licdn.com/dms/image/v2/D4E0DAQHLwR3BjjXqWw/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1711389580529?e=2147483647&amp;v=beta&amp;t=IYySmd42QkFB2-ptpyaB8FXKypT-Hh-j2t6EbF_Ppj8)
 

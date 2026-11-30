@@ -39,7 +39,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Cloud%20Computing/Azure%20for%20Architects-%20Security%20and%20Identity%20Management%20with%20Microsoft%20Entra.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Cloud%20Computing/Azure%20for%20Architects-%20Security%20and%20Identity%20Management%20with%20Microsoft%20Entra.md)
 
 ![Azure for Architects: Security and Identity Management with Microsoft Entra](https://media.licdn.com/dms/image/v2/D4D0DAQE35STgQ-7-Gg/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1728680931860?e=2147483647&amp;v=beta&amp;t=3eElO4M-oq2AdZb7IVw92k7sgco26H6TDHoq99rlW78)
 

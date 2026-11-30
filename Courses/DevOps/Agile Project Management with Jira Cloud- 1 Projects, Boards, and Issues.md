@@ -33,7 +33,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/DevOps/Agile%20Project%20Management%20with%20Jira%20Cloud-%201%20Projects%2C%20Boards%2C%20and%20Issues.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/DevOps/Agile%20Project%20Management%20with%20Jira%20Cloud-%201%20Projects%2C%20Boards%2C%20and%20Issues.md)
 
 ![Agile Project Management with Jira Cloud: 1 Projects, Boards, and Issues](https://media.licdn.com/dms/image/v2/C560DAQH_EJZKQzQRMw/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1633624673369?e=2147483647&amp;v=beta&amp;t=E9TLuAANcsbfaTrUENMJBQRHtDUnVOFP2WFHJybdQ8Q)
 

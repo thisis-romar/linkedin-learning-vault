@@ -34,7 +34,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Software%20Development/PHP%20with%20MySQL%20Essential%20Training-%202%20Build%20a%20CMS.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Software%20Development/PHP%20with%20MySQL%20Essential%20Training-%202%20Build%20a%20CMS.md)
 
 ![PHP with MySQL Essential Training: 2 Build a CMS](https://media.licdn.com/dms/image/v2/C4E0DAQE5HNwqPD3Fvg/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1631663332774?e=2147483647&amp;v=beta&amp;t=LTFXMYF5ICLFDOhjt5UKWCxDddnka0AchPdNammw7z0)
 

@@ -31,7 +31,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Web%20Development/Making%20A%20Case%20For%20Accessibility%20In%20Your%20Organization.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Web%20Development/Making%20A%20Case%20For%20Accessibility%20In%20Your%20Organization.md)
 
 ![Making A Case For Accessibility In Your Organization](https://media.licdn.com/dms/image/v2/C560DAQFnljeoi7JYxQ/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1672773910156?e=2147483647&amp;v=beta&amp;t=6_tM86pBXyegZZwmGIp7HlPaJyouC9l0s-Qm8xPZVPU)
 

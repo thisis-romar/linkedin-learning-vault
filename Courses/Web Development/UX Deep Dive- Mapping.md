@@ -31,7 +31,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Web%20Development/UX%20Deep%20Dive-%20Mapping.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Web%20Development/UX%20Deep%20Dive-%20Mapping.md)
 
 ![UX Deep Dive: Mapping](https://media.licdn.com/dms/image/v2/C560DAQFudXWd13cM1g/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1589904875160?e=2147483647&amp;v=beta&amp;t=8yqy06KXCZH9xVjljq3fq2I5SF1YxkQlV_GDgx--nnM)
 

@@ -31,7 +31,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Data%20Science/Building%20a%20Successful%20Business%20Analysis%20Career.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Data%20Science/Building%20a%20Successful%20Business%20Analysis%20Career.md)
 
 ![Building a Successful Business Analysis Career](https://media.licdn.com/dms/image/v2/D560DAQE99rczPvp5Yw/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1707525791244?e=2147483647&amp;v=beta&amp;t=bIfz1UBwxSPvnULIKN-rnpUhoO82GpRXSpB_aTmeQ5s)
 

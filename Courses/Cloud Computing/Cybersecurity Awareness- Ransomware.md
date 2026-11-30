@@ -36,7 +36,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Cloud%20Computing/Cybersecurity%20Awareness-%20Ransomware.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Cloud%20Computing/Cybersecurity%20Awareness-%20Ransomware.md)
 
 ![Cybersecurity Awareness: Ransomware](https://media.licdn.com/dms/image/v2/D560DAQFSkQIR-DYJkw/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1692989330148?e=2147483647&amp;v=beta&amp;t=X3-qPimb5sdeWekaZdUXHK5mW3libl-n6mpSp_Sdyk4)
 

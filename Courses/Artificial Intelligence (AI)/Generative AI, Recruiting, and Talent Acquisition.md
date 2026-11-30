@@ -42,7 +42,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Artificial%20Intelligence%20(AI)/Generative%20AI%2C%20Recruiting%2C%20and%20Talent%20Acquisition.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Artificial%20Intelligence%20%28AI%29/Generative%20AI%2C%20Recruiting%2C%20and%20Talent%20Acquisition.md)
 
 ![Generative AI, Recruiting, and Talent Acquisition](https://media.licdn.com/dms/image/v2/D560DAQHxGy-CJZ5wvA/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1695680417870?e=2147483647&amp;v=beta&amp;t=oBUjeYScixc-EKatZ6WDzDEAfWszH8YSleOKh5LgYV4)
 

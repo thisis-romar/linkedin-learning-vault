@@ -25,7 +25,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Cloud%20Computing/Foundations%20of%20the%20Fourth%20Industrial%20Revolution%20(Industry%204.0).md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Cloud%20Computing/Foundations%20of%20the%20Fourth%20Industrial%20Revolution%20%28Industry%204.0%29.md)
 
 ![Foundations of the Fourth Industrial Revolution (Industry 4.0)](https://media.licdn.com/dms/image/v2/D560DAQHvk1cN7OUFsA/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1692727596949?e=2147483647&amp;v=beta&amp;t=5nd8udtEX4lJu2hzUAWmQ894exKcdwBFFM5QFg-38vE)
 

@@ -36,7 +36,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Artificial%20Intelligence%20(AI)/Integrating%20Generative%20AI%20into%20Business%20Strategy.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Artificial%20Intelligence%20%28AI%29/Integrating%20Generative%20AI%20into%20Business%20Strategy.md)
 
 ![Integrating Generative AI into Business Strategy](https://media.licdn.com/dms/image/v2/D560DAQEcOVJOBn2aMA/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1704764400565?e=2147483647&amp;v=beta&amp;t=w3HFY88QAGlt0GHUG8eybGc3N8IVF_sClTOQo4tJVco)
 

@@ -43,7 +43,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Artificial%20Intelligence%20(AI)/LLM%20Foundations-%20Vector%20Databases%20for%20Caching%20and%20Retrieval%20Augmented%20Generation%20(RAG).md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Artificial%20Intelligence%20%28AI%29/LLM%20Foundations-%20Vector%20Databases%20for%20Caching%20and%20Retrieval%20Augmented%20Generation%20%28RAG%29.md)
 
 ![LLM Foundations: Vector Databases for Caching and Retrieval Augmented Generation (RAG)](https://media.licdn.com/dms/image/v2/D560DAQFEZRGBDXpACg/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1708559021759?e=2147483647&amp;v=beta&amp;t=ZeBU9WKvFl8bsqczkk0x86BBL5bBcNP5Vxeht0v-_7o)
 

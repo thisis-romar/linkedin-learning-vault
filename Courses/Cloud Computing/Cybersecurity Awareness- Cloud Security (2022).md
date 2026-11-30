@@ -39,7 +39,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Cloud%20Computing/Cybersecurity%20Awareness-%20Cloud%20Security%20(2022).md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Cloud%20Computing/Cybersecurity%20Awareness-%20Cloud%20Security%20%282022%29.md)
 
 ![Cybersecurity Awareness: Cloud Security (2022)](https://media.licdn.com/dms/image/v2/D560DAQEGAvyIJDYcWg/learning-public-crop_675_1200/B56ZgfRdMzHQAY-/0/1752871327211?e=2147483647&amp;v=beta&amp;t=cqqxPZMtXncYLxGEcDvoXKhuwS8NfJ7VDhXCO6Xmiwc)
 

@@ -31,7 +31,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Software%20Development/Digital%20Sustainability-%20How%20to%20Reduce%20Your%20Digital%20Footprint.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Software%20Development/Digital%20Sustainability-%20How%20to%20Reduce%20Your%20Digital%20Footprint.md)
 
 ![Digital Sustainability: How to Reduce Your Digital Footprint](https://media.licdn.com/dms/image/v2/D560DAQHPotTw83qRXQ/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1686593064074?e=2147483647&amp;v=beta&amp;t=g8094OU7WMqXGTVLmIFFFYoXxe5mHXIxlVlaRs-EFoc)
 

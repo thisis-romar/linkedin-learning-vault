@@ -33,7 +33,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Hardware/Learning%20Arduino-%20Pulse%20Width%20Modulation.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Hardware/Learning%20Arduino-%20Pulse%20Width%20Modulation.md)
 
 ![Learning Arduino: Pulse Width Modulation](https://media.licdn.com/dms/image/v2/C4E0DAQFmJV_0Jz54qg/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1568669931109?e=2147483647&amp;v=beta&amp;t=fsGXsszYjCbEzP4dRHnvAdfr_cUshhHTRyVt-q7Hbik)
 

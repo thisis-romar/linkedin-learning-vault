@@ -29,7 +29,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Data%20Science/Financial%20Modeling%20Foundations%20(2018).md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Data%20Science/Financial%20Modeling%20Foundations%20%282018%29.md)
 
 ![Financial Modeling Foundations (2018)](https://media.licdn.com/dms/image/v2/D4E0DAQFDG8Y4p_1BBA/learning-public-crop_675_1200/B4EZnzj.5JGcA8-/0/1760727920560?e=2147483647&amp;v=beta&amp;t=r43hCGTg2qhrC05ZzDV4B8M1E1NIq_NEoScnbUxtVRg)
 

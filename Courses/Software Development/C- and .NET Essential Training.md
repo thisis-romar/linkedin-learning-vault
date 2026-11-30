@@ -38,7 +38,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Software%20Development/C-%20and%20.NET%20Essential%20Training.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Software%20Development/C-%20and%20.NET%20Essential%20Training.md)
 
 ![C# and .NET Essential Training](https://media.licdn.com/dms/image/v2/D4E0DAQFHiX0T9gzFUA/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1724260774336?e=2147483647&amp;v=beta&amp;t=5ILnAHWlvAeRyOXdtf4IeK8ZFRINR4StZgvSvaxDXZc)
 

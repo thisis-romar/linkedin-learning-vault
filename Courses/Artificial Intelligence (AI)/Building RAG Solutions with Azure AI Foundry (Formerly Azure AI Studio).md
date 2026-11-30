@@ -39,7 +39,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Artificial%20Intelligence%20(AI)/Building%20RAG%20Solutions%20with%20Azure%20AI%20Foundry%20(Formerly%20Azure%20AI%20Studio).md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Artificial%20Intelligence%20%28AI%29/Building%20RAG%20Solutions%20with%20Azure%20AI%20Foundry%20%28Formerly%20Azure%20AI%20Studio%29.md)
 
 ![Building RAG Solutions with Azure AI Foundry (Formerly Azure AI Studio)](https://media.licdn.com/dms/image/v2/D560DAQEFLbl9QHJO2w/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1722011200013?e=2147483647&amp;v=beta&amp;t=ZtwuRFzr9WRj02hKOeLknDCG62pvDR7f8VjyNqCjiKs)
 

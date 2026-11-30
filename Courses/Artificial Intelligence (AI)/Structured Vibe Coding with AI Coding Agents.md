@@ -23,7 +23,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Artificial%20Intelligence%20(AI)/Structured%20Vibe%20Coding%20with%20AI%20Coding%20Agents.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Artificial%20Intelligence%20%28AI%29/Structured%20Vibe%20Coding%20with%20AI%20Coding%20Agents.md)
 
 ![Structured Vibe Coding with AI Coding Agents](https://media.licdn.com/dms/image/v2/D4E0DAQGblmIjX3hAGA/learning-public-crop_675_1200/B4EZjJo7P6HoAY-/0/1755729606438?e=2147483647&amp;v=beta&amp;t=cWx-QrFtzJi65mzeYlbBQh79RGQ19F8i2608pEvmJMo)
 

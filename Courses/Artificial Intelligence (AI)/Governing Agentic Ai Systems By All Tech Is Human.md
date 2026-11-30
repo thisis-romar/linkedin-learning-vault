@@ -32,7 +32,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Artificial%20Intelligence%20(AI)/Governing%20Agentic%20Ai%20Systems%20By%20All%20Tech%20Is%20Human.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Artificial%20Intelligence%20%28AI%29/Governing%20Agentic%20Ai%20Systems%20By%20All%20Tech%20Is%20Human.md)
 
 ![Governing Agentic Ai Systems By All Tech Is Human](https://media.licdn.com/dms/image/v2/D560DAQEzXcBYLxEsUA/learning-public-crop_675_1200/B56Zu5YN5EH4AY-/0/1768341692673?e=2147483647&amp;v=beta&amp;t=5b0UOsaa-3lRYyY1TdBmCWlHaXmO9XbSG3xsJOGSYBE)
 

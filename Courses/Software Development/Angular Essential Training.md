@@ -29,7 +29,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Software%20Development/Angular%20Essential%20Training.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Software%20Development/Angular%20Essential%20Training.md)
 
 ![Angular Essential Training](https://media.licdn.com/dms/image/v2/D560DAQG0p3shexhy_g/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1696456346503?e=2147483647&amp;v=beta&amp;t=3Y8eyRjTW4ND7kQ6n1GPAINVjkAqTWUBl-wtk43gqfQ)
 

@@ -34,7 +34,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Cybersecurity/Blockchain-%20Learning%20Solidity.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Cybersecurity/Blockchain-%20Learning%20Solidity.md)
 
 ![Blockchain: Learning Solidity](https://media.licdn.com/dms/image/v2/D560DAQHUJvpNCRtrIQ/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1696014871160?e=2147483647&amp;v=beta&amp;t=JcBanBnYhQ35mO9wiZmn2eibKhKvYvmELFI2eIyZwYc)
 

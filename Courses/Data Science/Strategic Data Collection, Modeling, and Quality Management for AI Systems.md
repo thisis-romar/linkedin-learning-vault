@@ -43,7 +43,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Data%20Science/Strategic%20Data%20Collection%2C%20Modeling%2C%20and%20Quality%20Management%20for%20AI%20Systems.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Data%20Science/Strategic%20Data%20Collection%2C%20Modeling%2C%20and%20Quality%20Management%20for%20AI%20Systems.md)
 
 ![Strategic Data Collection, Modeling, and Quality Management for AI Systems](https://media.licdn.com/dms/image/v2/D4D0DAQFse636pRif1g/learning-public-crop_675_1200/B4DZWW5B43H4Ac-/0/1741993287498?e=2147483647&amp;v=beta&amp;t=FuFVbo5bhEHH7Q7XC_9QElK83gk5Yig7HQXoWSgrC70)
 

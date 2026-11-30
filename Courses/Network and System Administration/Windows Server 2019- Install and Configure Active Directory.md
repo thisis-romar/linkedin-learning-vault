@@ -33,7 +33,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Network%20and%20System%20Administration/Windows%20Server%202019-%20Install%20and%20Configure%20Active%20Directory.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Network%20and%20System%20Administration/Windows%20Server%202019-%20Install%20and%20Configure%20Active%20Directory.md)
 
 ![Windows Server 2019: Install and Configure Active Directory](https://media.licdn.com/dms/image/v2/C560DAQGYPODclmTADg/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1567796822271?e=2147483647&amp;v=beta&amp;t=wyAt0q-iHIPpv5-ep3kYuBUgZUc4Z4M8jmlARGy4t38)
 

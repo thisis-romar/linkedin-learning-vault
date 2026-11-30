@@ -45,7 +45,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Data%20Science/ETL%20in%20Python%20and%20SQL.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Data%20Science/ETL%20in%20Python%20and%20SQL.md)
 
 ![ETL in Python and SQL](https://media.licdn.com/dms/image/v2/D560DAQEb7W3zMX2CfA/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1709597051025?e=2147483647&amp;v=beta&amp;t=wp85iSevtpQSOwRH3j6xpiy6IciVIJwiUGuFnjaSq24)
 

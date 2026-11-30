@@ -34,7 +34,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Cybersecurity/Cybersecurity%20At%20Work.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Cybersecurity/Cybersecurity%20At%20Work.md)
 
 ![Cybersecurity At Work](https://media.licdn.com/dms/image/v2/D560DAQHazkyQbVTgPA/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1689868262275?e=2147483647&amp;v=beta&amp;t=JnjYnjVGheCX8sNtBmjo0_gp6pFoX-ZvpCSG1830AXw)
 

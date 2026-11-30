@@ -37,7 +37,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Software%20Development/C%20Sharp%20Algorithms.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Software%20Development/C%20Sharp%20Algorithms.md)
 
 ![C Sharp Algorithms](https://media.licdn.com/dms/image/v2/D4D0DAQHZokrKJL6ULg/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1702603208967?e=2147483647&amp;v=beta&amp;t=qrRiP3Zr6KY9yBSihnpoJKwirgkPaBp1r93ksUAtNb0)
 

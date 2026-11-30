@@ -27,7 +27,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Network%20and%20System%20Administration/Windows%20Server%202019%20Essential%20Training.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Network%20and%20System%20Administration/Windows%20Server%202019%20Essential%20Training.md)
 
 ![Windows Server 2019 Essential Training](https://media.licdn.com/dms/image/v2/C4E0DAQEFR5kAepYKVw/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1567114990426?e=2147483647&amp;v=beta&amp;t=C4CYHAn-e7QI0pQfNpYafbsRB50NUATJf_gsbn5RRMc)
 

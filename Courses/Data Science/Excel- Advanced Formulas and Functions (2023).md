@@ -37,7 +37,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Data%20Science/Excel-%20Advanced%20Formulas%20and%20Functions%20(2023).md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Data%20Science/Excel-%20Advanced%20Formulas%20and%20Functions%20%282023%29.md)
 
 ![Excel: Advanced Formulas and Functions (2023)](https://media.licdn.com/dms/image/v2/C4E0DAQHqXcCF5d8sWg/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1679434079033?e=2147483647&amp;v=beta&amp;t=V7AYahSkmUNtc_-izynzQAhQnpQurWnij1WyJWIJn9k)
 

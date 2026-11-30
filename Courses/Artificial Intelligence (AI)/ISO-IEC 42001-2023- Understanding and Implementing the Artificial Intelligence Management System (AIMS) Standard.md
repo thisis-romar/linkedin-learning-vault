@@ -38,7 +38,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Artificial%20Intelligence%20(AI)/ISO-IEC%2042001-2023-%20Understanding%20and%20Implementing%20the%20Artificial%20Intelligence%20Management%20System%20(AIMS)%20Standard.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Artificial%20Intelligence%20%28AI%29/ISO-IEC%2042001-2023-%20Understanding%20and%20Implementing%20the%20Artificial%20Intelligence%20Management%20System%20%28AIMS%29%20Standard.md)
 
 ![ISO/IEC 42001:2023: Understanding and Implementing the Artificial Intelligence Management System (AIMS) Standard](https://media.licdn.com/dms/image/v2/D560DAQE_k-_pcsQGJQ/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1720721406341?e=2147483647&amp;v=beta&amp;t=ZQX11RX1wwmD-wnugm-tMlFH9eJzqpCgp-JhDBhGt7w)
 

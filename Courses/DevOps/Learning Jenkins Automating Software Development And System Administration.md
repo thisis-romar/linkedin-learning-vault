@@ -28,7 +28,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/DevOps/Learning%20Jenkins%20Automating%20Software%20Development%20And%20System%20Administration.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/DevOps/Learning%20Jenkins%20Automating%20Software%20Development%20And%20System%20Administration.md)
 
 ![Learning Jenkins Automating Software Development And System Administration](https://media.licdn.com/dms/image/v2/D4E0DAQFZ3ThMkUkY5g/learning-public-crop_675_1200/B4EZfGx09oHYAc-/0/1751386640462?e=2147483647&amp;v=beta&amp;t=PhfL4qKtTQicCmDjl4I_8xnECrbq0dPOECxRgA7z0Q0)
 

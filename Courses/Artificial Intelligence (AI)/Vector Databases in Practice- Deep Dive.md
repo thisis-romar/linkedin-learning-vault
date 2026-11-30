@@ -44,7 +44,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Artificial%20Intelligence%20(AI)/Vector%20Databases%20in%20Practice-%20Deep%20Dive.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Artificial%20Intelligence%20%28AI%29/Vector%20Databases%20in%20Practice-%20Deep%20Dive.md)
 
 ![Vector Databases in Practice: Deep Dive](https://media.licdn.com/dms/image/v2/D560DAQExzIHfNrjPEw/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1710796088760?e=2147483647&amp;v=beta&amp;t=zPT5HbEEOP1hqMzL_wzXM5L6Kg2qzovDoTUdf0o0tLo)
 

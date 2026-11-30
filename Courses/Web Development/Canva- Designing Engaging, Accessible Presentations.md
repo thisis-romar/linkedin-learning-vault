@@ -33,7 +33,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Web%20Development/Canva-%20Designing%20Engaging%2C%20Accessible%20Presentations.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Web%20Development/Canva-%20Designing%20Engaging%2C%20Accessible%20Presentations.md)
 
 ![Canva: Designing Engaging, Accessible Presentations](https://media.licdn.com/dms/image/v2/D560DAQHNC5bxkmq1ng/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1721952030728?e=2147483647&amp;v=beta&amp;t=LrKQU8VJaqykVzJ_zXOxIMm0IYRN_h7zoHH3Uks7DEs)
 

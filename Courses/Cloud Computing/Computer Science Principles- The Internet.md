@@ -40,7 +40,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Cloud%20Computing/Computer%20Science%20Principles-%20The%20Internet.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Cloud%20Computing/Computer%20Science%20Principles-%20The%20Internet.md)
 
 ![Computer Science Principles: The Internet](https://media.licdn.com/dms/image/v2/C4E0DAQElGJzUhFVsOw/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1567118502014?e=2147483647&amp;v=beta&amp;t=cto-tvVIGi0pVizzJ5NxPsCcXpubZPy_A8lWc3rD-no)
 

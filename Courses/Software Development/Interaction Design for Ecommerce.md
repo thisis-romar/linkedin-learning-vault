@@ -24,7 +24,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Software%20Development/Interaction%20Design%20for%20Ecommerce.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Software%20Development/Interaction%20Design%20for%20Ecommerce.md)
 
 ![Interaction Design for Ecommerce](https://media.licdn.com/dms/image/v2/C560DAQEtNdv1C9w8sg/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1621613828587?e=2147483647&amp;v=beta&amp;t=GpFBXrS6Pa3KmT9WtEtGVkrnF8hMrghKoGC_4c-ZYIo)
 

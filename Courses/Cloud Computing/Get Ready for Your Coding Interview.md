@@ -38,7 +38,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Cloud%20Computing/Get%20Ready%20for%20Your%20Coding%20Interview.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Cloud%20Computing/Get%20Ready%20for%20Your%20Coding%20Interview.md)
 
 ![Get Ready for Your Coding Interview](https://media.licdn.com/dms/image/v2/C4E0DAQFrq1wSWkhVZg/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1634577405359?e=2147483647&amp;v=beta&amp;t=FpZTEA6FHlVRbIXMqcm5AidQewzVxvjD3a0ILxXuc_o)
 

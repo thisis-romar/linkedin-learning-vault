@@ -28,7 +28,7 @@ course_activity:
 created: '2026-05-03'
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Paths/Network%20and%20System%20Administration/Learning%20Paths/Prepare%20for%20the%20Managing%20Microsoft%20Teams%20(MS-700)%20Exam.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Paths/Network%20and%20System%20Administration/Learning%20Paths/Prepare%20for%20the%20Managing%20Microsoft%20Teams%20%28MS-700%29%20Exam.md)
 
 # Prepare for the Managing Microsoft Teams (MS-700) Exam
 

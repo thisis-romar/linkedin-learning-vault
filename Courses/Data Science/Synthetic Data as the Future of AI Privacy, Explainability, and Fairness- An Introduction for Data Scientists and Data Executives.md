@@ -23,7 +23,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Data%20Science/Synthetic%20Data%20as%20the%20Future%20of%20AI%20Privacy%2C%20Explainability%2C%20and%20Fairness-%20An%20Introduction%20for%20Data%20Scientists%20and%20Data%20Executives.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Data%20Science/Synthetic%20Data%20as%20the%20Future%20of%20AI%20Privacy%2C%20Explainability%2C%20and%20Fairness-%20An%20Introduction%20for%20Data%20Scientists%20and%20Data%20Executives.md)
 
 ![Synthetic Data as the Future of AI Privacy, Explainability, and Fairness: An Introduction for Data Scientists and Data Executives](https://media.licdn.com/dms/image/v2/D560DAQGGUnvlQabHMw/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1693344324699?e=2147483647&amp;v=beta&amp;t=OzIVEzKbfoBNE5L0ixO2ZNVVX5CmagOCFJS9DunLtWM)
 

@@ -36,7 +36,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Artificial%20Intelligence%20(AI)/Security%20Risks%20in%20AI%20and%20Machine%20Learning-%20Categorizing%20Attacks%20and%20Failure%20Modes%20(2022).md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Artificial%20Intelligence%20%28AI%29/Security%20Risks%20in%20AI%20and%20Machine%20Learning-%20Categorizing%20Attacks%20and%20Failure%20Modes%20%282022%29.md)
 
 ![Security Risks in AI and Machine Learning: Categorizing Attacks and Failure Modes (2022)](https://media.licdn.com/dms/image/v2/D560DAQHhUUuH979xIA/learning-public-crop_675_1200/B56Zm6nBRSHkAY-/0/1759772415815?e=2147483647&amp;v=beta&amp;t=pdfcdwtoQPJ71B7YZmpVgtHNh0KM2iy-wsr9ynM0AfM)
 

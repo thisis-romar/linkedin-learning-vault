@@ -35,7 +35,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Data%20Science/SQL%20Server%20Fundamentals-%20Master%20Basic%20Query%20Techniques.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Data%20Science/SQL%20Server%20Fundamentals-%20Master%20Basic%20Query%20Techniques.md)
 
 ![SQL Server Fundamentals: Master Basic Query Techniques](https://media.licdn.com/dms/image/v2/D4D0DAQFZ5RInMGc4Tw/learning-public-crop_675_1200/B4DZVN0T3.GkAY-/0/1740767314055?e=2147483647&amp;v=beta&amp;t=bw7wK_y3-_PGUDTr6XbTIa7GpVHo3qoY6fw0zS0A-Hw)
 

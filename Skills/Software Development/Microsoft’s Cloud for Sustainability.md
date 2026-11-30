@@ -14,7 +14,7 @@ tags:
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Skills/Software%20Development/Microsoft%E2%80%99s%20Cloud%20for%20Sustainability.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Skills/Software%20Development/Microsoft%E2%80%99s%20Cloud%20for%20Sustainability.md)
 
 # Microsoft’s Cloud for Sustainability
 

@@ -36,7 +36,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/IT%20Help%20Desk/Creating%20Positive%20Conversations%20with%20Challenging%20Customers.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/IT%20Help%20Desk/Creating%20Positive%20Conversations%20with%20Challenging%20Customers.md)
 
 ![Creating Positive Conversations with Challenging Customers](https://media.licdn.com/dms/image/v2/C4E0DAQGZuQRAhcxfyA/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1645204997331?e=2147483647&amp;v=beta&amp;t=_QsbXwiUzEW7nymW_uLVQYeoxUFQMUUrVlfaJhoKGeU)
 

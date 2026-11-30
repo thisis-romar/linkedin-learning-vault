@@ -38,7 +38,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Cloud%20Computing/Cybersecurity%20Careers-%20Become%20a%20Business%20Information%20Security%20Officer%20(BISO).md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Cloud%20Computing/Cybersecurity%20Careers-%20Become%20a%20Business%20Information%20Security%20Officer%20%28BISO%29.md)
 
 ![Cybersecurity Careers: Become a Business Information Security Officer (BISO)](https://media.licdn.com/dms/image/v2/C4E0DAQHLvq2USJUnUQ/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1658853529504?e=2147483647&amp;v=beta&amp;t=BXyh2IdLVnUcARnOHrsSCdHb26TVPAlmNnJGyDOqxPg)
 

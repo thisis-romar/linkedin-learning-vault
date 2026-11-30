@@ -33,7 +33,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Software%20Development/Python-%20Working%20with%20Predictive%20Analytics%20(2019).md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Software%20Development/Python-%20Working%20with%20Predictive%20Analytics%20%282019%29.md)
 
 ![Python: Working with Predictive Analytics (2019)](https://media.licdn.com/dms/image/v2/C4E0DAQG3bGexV7b4AA/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1619134533264?e=2147483647&amp;v=beta&amp;t=vjpaM5PUTUUEblsVs0IGP6vPzfLmqaVGfwB2Uh9D3zw)
 

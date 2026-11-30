@@ -33,7 +33,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Data%20Science/Python%20In%20Excel%20Getting%20Started%20With%20Data%20Analysis.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Data%20Science/Python%20In%20Excel%20Getting%20Started%20With%20Data%20Analysis.md)
 
 ![Python In Excel Getting Started With Data Analysis](https://media.licdn.com/dms/image/v2/D4D0DAQFxadV7_oR6xw/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1709943037883?e=2147483647&amp;v=beta&amp;t=CYezBfgHHhzDam6YkSstly2wAtly4oWOfgaKXw_Yh7w)
 

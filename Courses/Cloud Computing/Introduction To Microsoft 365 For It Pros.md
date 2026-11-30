@@ -28,7 +28,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Cloud%20Computing/Introduction%20To%20Microsoft%20365%20For%20It%20Pros.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Cloud%20Computing/Introduction%20To%20Microsoft%20365%20For%20It%20Pros.md)
 
 ![Introduction To Microsoft 365 For It Pros](https://media.licdn.com/dms/image/v2/D560DAQF9rn5O3IiFVw/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1689359082992?e=2147483647&amp;v=beta&amp;t=UKxrZE_mADWnbXMHepcKgXuPiaUnq8h1jm4odOJzz9M)
 

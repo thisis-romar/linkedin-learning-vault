@@ -34,7 +34,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/IT%20Help%20Desk/Windows%20Server%202022-%20DHCP%20and%20DNS.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/IT%20Help%20Desk/Windows%20Server%202022-%20DHCP%20and%20DNS.md)
 
 ![Windows Server 2022: DHCP and DNS](https://media.licdn.com/dms/image/v2/C4E0DAQFVEwRUQ-idOQ/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1660581463282?e=2147483647&amp;v=beta&amp;t=at1jmnwdiA5ZMRZy8RiLpZ4JRe8e5Er6V860PUD5sKY)
 

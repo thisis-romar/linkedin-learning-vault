@@ -40,7 +40,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/DevOps/Agile%20Software%20Development-%20Scrum%20for%20Developers.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/DevOps/Agile%20Software%20Development-%20Scrum%20for%20Developers.md)
 
 ![Agile Software Development: Scrum for Developers](https://media.licdn.com/dms/image/v2/C560DAQHv3QRGOJQr7A/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1675111308312?e=2147483647&amp;v=beta&amp;t=OsYOvO3FjgmQGRRAIWVHUabuWR32kFLwyqKowJAD2EI)
 

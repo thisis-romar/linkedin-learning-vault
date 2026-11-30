@@ -34,7 +34,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Software%20Development/Introduction%20to%20ESG-%20Environmental%2C%20Social%2C%20and%20Governance.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Software%20Development/Introduction%20to%20ESG-%20Environmental%2C%20Social%2C%20and%20Governance.md)
 
 ![Introduction to ESG: Environmental, Social, and Governance](https://media.licdn.com/dms/image/v2/C560DAQEaM3Ad6Pr8-A/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1663182985086?e=2147483647&amp;v=beta&amp;t=Z13F6ihOcgKY958GXrvT1FKemESqvgAbdhuRyJMq2M8)
 

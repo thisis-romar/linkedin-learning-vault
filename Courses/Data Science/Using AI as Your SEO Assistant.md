@@ -33,7 +33,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Data%20Science/Using%20AI%20as%20Your%20SEO%20Assistant.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Data%20Science/Using%20AI%20as%20Your%20SEO%20Assistant.md)
 
 ![Using AI as Your SEO Assistant](https://media.licdn.com/dms/image/v2/D560DAQE65vC11v-WgQ/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1689184813152?e=2147483647&amp;v=beta&amp;t=syqYLQNyn0Nqsz4mwawELe34C1SgbRdhrYb6i-qoXnE)
 

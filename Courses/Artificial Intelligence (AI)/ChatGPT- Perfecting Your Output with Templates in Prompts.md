@@ -33,7 +33,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Artificial%20Intelligence%20(AI)/ChatGPT-%20Perfecting%20Your%20Output%20with%20Templates%20in%20Prompts.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Artificial%20Intelligence%20%28AI%29/ChatGPT-%20Perfecting%20Your%20Output%20with%20Templates%20in%20Prompts.md)
 
 ![ChatGPT: Perfecting Your Output with Templates in Prompts](https://media.licdn.com/dms/image/v2/D4D0DAQEbhIwyLpvDuA/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1728672186430?e=2147483647&amp;v=beta&amp;t=S-vJ9zkO7wCQ-p8t4DJafNHrFDAPH4C8zebSHxT54xI)
 

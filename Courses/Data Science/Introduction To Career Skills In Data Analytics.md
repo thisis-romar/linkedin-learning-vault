@@ -22,7 +22,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Data%20Science/Introduction%20To%20Career%20Skills%20In%20Data%20Analytics.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Data%20Science/Introduction%20To%20Career%20Skills%20In%20Data%20Analytics.md)
 
 ![Introduction To Career Skills In Data Analytics](https://media.licdn.com/dms/image/v2/C560DAQGJPu6Bpt_6gw/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1660147884175?e=2147483647&amp;v=beta&amp;t=kQ5PYdjHkCHJKUBySW8sc4bq-Muan8C1jcqz__M_MT8)
 

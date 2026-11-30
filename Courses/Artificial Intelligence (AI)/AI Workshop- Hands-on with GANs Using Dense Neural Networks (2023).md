@@ -38,7 +38,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Artificial%20Intelligence%20(AI)/AI%20Workshop-%20Hands-on%20with%20GANs%20Using%20Dense%20Neural%20Networks%20(2023).md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Artificial%20Intelligence%20%28AI%29/AI%20Workshop-%20Hands-on%20with%20GANs%20Using%20Dense%20Neural%20Networks%20%282023%29.md)
 
 ![AI Workshop: Hands-on with GANs Using Dense Neural Networks (2023)](https://media.licdn.com/dms/image/v2/D4E0DAQEcm6S7SoEdQQ/learning-public-crop_675_1200/B4EZj3dmcYIMAY-/0/1756498389566?e=2147483647&amp;v=beta&amp;t=I9gSHIkkxtudmaX2aZWwb8QHem-ZmqcsHxL9WXxH_DI)
 

@@ -38,7 +38,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Database%20Management/Finding%20New%20Career%20Paths%20with%20SQL.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Database%20Management/Finding%20New%20Career%20Paths%20with%20SQL.md)
 
 ![Finding New Career Paths with SQL](https://media.licdn.com/dms/image/v2/C560DAQEjfbkJ3te4OQ/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1634842881769?e=2147483647&amp;v=beta&amp;t=hddEvLs3coNMQBi3bsiknrxYJcFlU8xwujVaXnoy2rk)
 

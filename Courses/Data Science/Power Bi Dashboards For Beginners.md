@@ -31,7 +31,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Data%20Science/Power%20Bi%20Dashboards%20For%20Beginners.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Data%20Science/Power%20Bi%20Dashboards%20For%20Beginners.md)
 
 ![Power Bi Dashboards For Beginners](https://media.licdn.com/dms/image/v2/D560DAQGD665B0rXo0w/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1718725456568?e=2147483647&amp;v=beta&amp;t=iDMNvfiEgR9UK4qdFIvOM81Il_aaOBkvw4fp48iSLvo)
 

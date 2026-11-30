@@ -34,7 +34,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Web%20Development/Accessible%20Layout%20for%20the%20Web.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Web%20Development/Accessible%20Layout%20for%20the%20Web.md)
 
 ![Accessible Layout for the Web](https://media.licdn.com/dms/image/v2/D560DAQH23NLY2hQeNQ/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1712947676463?e=2147483647&amp;v=beta&amp;t=C-M4iKqJzuhkZ9Xse2yvyx_OVMdOoLjaRPSZ-F3OSYY)
 

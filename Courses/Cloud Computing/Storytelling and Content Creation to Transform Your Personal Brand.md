@@ -38,7 +38,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Cloud%20Computing/Storytelling%20and%20Content%20Creation%20to%20Transform%20Your%20Personal%20Brand.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Cloud%20Computing/Storytelling%20and%20Content%20Creation%20to%20Transform%20Your%20Personal%20Brand.md)
 
 ![Storytelling and Content Creation to Transform Your Personal Brand](https://media.licdn.com/dms/image/v2/D560DAQFz1xLDMkO9mQ/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1694544933174?e=2147483647&amp;v=beta&amp;t=LuamQXCqfbttcavGEznIDFyfxZM1QB9EfxM1gQP64YE)
 

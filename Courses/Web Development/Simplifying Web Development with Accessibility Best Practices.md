@@ -27,7 +27,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Web%20Development/Simplifying%20Web%20Development%20with%20Accessibility%20Best%20Practices.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Web%20Development/Simplifying%20Web%20Development%20with%20Accessibility%20Best%20Practices.md)
 
 ![Simplifying Web Development with Accessibility Best Practices](https://media.licdn.com/dms/image/v2/C560DAQGvnExQWRvuDQ/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1622152004842?e=2147483647&amp;v=beta&amp;t=0qellubEwrYR9nJeO84vRKbAdxom225hGsHAiQj6a6g)
 

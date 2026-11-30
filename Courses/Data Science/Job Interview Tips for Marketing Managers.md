@@ -31,7 +31,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Data%20Science/Job%20Interview%20Tips%20for%20Marketing%20Managers.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Data%20Science/Job%20Interview%20Tips%20for%20Marketing%20Managers.md)
 
 ![Job Interview Tips for Marketing Managers](https://media.licdn.com/dms/image/v2/C4E0DAQFRUjdyNW8-FQ/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1617138178983?e=2147483647&amp;v=beta&amp;t=3PWJDvATYfFQ1CNoExBlNmVEYy7oJz6Yb_RidY_pLYs)
 

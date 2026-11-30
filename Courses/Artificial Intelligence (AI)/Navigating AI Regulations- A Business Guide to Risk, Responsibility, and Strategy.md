@@ -41,7 +41,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Artificial%20Intelligence%20(AI)/Navigating%20AI%20Regulations-%20A%20Business%20Guide%20to%20Risk%2C%20Responsibility%2C%20and%20Strategy.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Artificial%20Intelligence%20%28AI%29/Navigating%20AI%20Regulations-%20A%20Business%20Guide%20to%20Risk%2C%20Responsibility%2C%20and%20Strategy.md)
 
 ![Navigating AI Regulations: A Business Guide to Risk, Responsibility, and Strategy](https://media.licdn.com/dms/image/v2/D560DAQHv_puzuKqWDQ/learning-public-crop_675_1200/B56ZfrLyxXGQAc-/0/1751997427552?e=2147483647&amp;v=beta&amp;t=kTNdEFvTmUl5SsszEKqYKAxRRRpzsqAy5ERS4Zb6K3k)
 

@@ -31,7 +31,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Web%20Development/CSS-%20Inheritance%2C%20Specificity%2C%20and%20the%20Cascade.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Web%20Development/CSS-%20Inheritance%2C%20Specificity%2C%20and%20the%20Cascade.md)
 
 ![CSS: Inheritance, Specificity, and the Cascade](https://media.licdn.com/dms/image/v2/C4E0DAQGwLxjQhKixlQ/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1655150232771?e=2147483647&amp;v=beta&amp;t=Zch2qczrQv8q2Qy1SjsXWdPkuZPO49bBCecCs_ybzP0)
 

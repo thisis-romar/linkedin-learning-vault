@@ -38,7 +38,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Data%20Science/SQL%20for%20Healthcare%20Professionals.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Data%20Science/SQL%20for%20Healthcare%20Professionals.md)
 
 ![SQL for Healthcare Professionals](https://media.licdn.com/dms/image/v2/D560DAQEFQQ9GdEwkMA/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1721949636556?e=2147483647&amp;v=beta&amp;t=AkxGz98sHDaIiuPIfx5MwIlJ4_HN903kK97E9kLwlAc)
 

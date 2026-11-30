@@ -37,7 +37,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Software%20Development/C-%20Interfaces%20and%20Generics.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Software%20Development/C-%20Interfaces%20and%20Generics.md)
 
 ![C#: Interfaces and Generics](https://media.licdn.com/dms/image/v2/C560DAQEcsgjIa7rZSQ/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1634834103497?e=2147483647&amp;v=beta&amp;t=hVHXRMAZp-qAWMJKcjOIA79h6HYGXOcPJAukQ3mjPfc)
 

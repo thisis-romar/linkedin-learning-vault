@@ -36,7 +36,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Data%20Science/Learning%20Excel-%20Data%20Analysis.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Data%20Science/Learning%20Excel-%20Data%20Analysis.md)
 
 ![Learning Excel: Data Analysis](https://media.licdn.com/dms/image/v2/C4E0DAQGEvQe-eyfHEg/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1663357252182?e=2147483647&amp;v=beta&amp;t=TeAvyOEaJY9bYXh4nWiZ7Ynd9feVOA7KxrNaT81bQNM)
 

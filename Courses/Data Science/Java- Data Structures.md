@@ -39,7 +39,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Data%20Science/Java-%20Data%20Structures.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Data%20Science/Java-%20Data%20Structures.md)
 
 ![Java: Data Structures](https://media.licdn.com/dms/image/v2/D560DAQELe07gbOJkkw/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1719351837356?e=2147483647&amp;v=beta&amp;t=qF2X11bb4lrEAT8rSE6ZGdOhnBHco4gvcAZ51lNwMYE)
 

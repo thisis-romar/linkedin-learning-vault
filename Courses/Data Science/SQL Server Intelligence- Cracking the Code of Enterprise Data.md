@@ -38,7 +38,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Data%20Science/SQL%20Server%20Intelligence-%20Cracking%20the%20Code%20of%20Enterprise%20Data.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Data%20Science/SQL%20Server%20Intelligence-%20Cracking%20the%20Code%20of%20Enterprise%20Data.md)
 
 ![SQL Server Intelligence: Cracking the Code of Enterprise Data](https://media.licdn.com/dms/image/v2/D560DAQGpN01DNvFKCA/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1719008952462?e=2147483647&amp;v=beta&amp;t=qQRo8X3UPedx88r4iGvp584FHqrvDAicllcC1VMXjPE)
 

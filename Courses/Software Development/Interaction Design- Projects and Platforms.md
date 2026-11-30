@@ -22,7 +22,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Software%20Development/Interaction%20Design-%20Projects%20and%20Platforms.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Software%20Development/Interaction%20Design-%20Projects%20and%20Platforms.md)
 
 ![Interaction Design: Projects and Platforms](https://media.licdn.com/dms/image/v2/C4E0DAQGzebhqDV9ExQ/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1567117820084?e=2147483647&amp;v=beta&amp;t=j7G1qcVb6N6PPSFiuqKXjuGNpanGo2IJDBY5QxudVas)
 

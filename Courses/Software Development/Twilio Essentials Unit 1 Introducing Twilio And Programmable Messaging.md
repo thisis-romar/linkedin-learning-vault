@@ -29,7 +29,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Software%20Development/Twilio%20Essentials%20Unit%201%20Introducing%20Twilio%20And%20Programmable%20Messaging.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Software%20Development/Twilio%20Essentials%20Unit%201%20Introducing%20Twilio%20And%20Programmable%20Messaging.md)
 
 ![Twilio Essentials Unit 1 Introducing Twilio And Programmable Messaging](https://media.licdn.com/dms/image/v2/C560DAQHUR-J9VL-J2g/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1661383837519?e=2147483647&amp;v=beta&amp;t=ZrdnTjq1zphsfwkb_o2Ry5UuxwVWpZ75onlvqN6zle0)
 

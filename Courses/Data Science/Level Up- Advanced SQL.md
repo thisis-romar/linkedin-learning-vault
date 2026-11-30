@@ -36,7 +36,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Data%20Science/Level%20Up-%20Advanced%20SQL.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Data%20Science/Level%20Up-%20Advanced%20SQL.md)
 
 ![Level Up: Advanced SQL](https://media.licdn.com/dms/image/v2/C4E0DAQHtM4L47HiTTA/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1678834688263?e=2147483647&amp;v=beta&amp;t=7CBLHsw2w23u97x8-tYOP5jk2qRXptwQ3xTm2n8Y7xU)
 

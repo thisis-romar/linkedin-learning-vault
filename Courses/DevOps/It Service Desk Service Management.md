@@ -28,7 +28,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/DevOps/It%20Service%20Desk%20Service%20Management.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/DevOps/It%20Service%20Desk%20Service%20Management.md)
 
 ![It Service Desk Service Management](https://media.licdn.com/dms/image/v2/C4E0DAQHo0SYemZodQQ/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1575307734721?e=2147483647&amp;v=beta&amp;t=Odtp2xzNapKfy4fzDoU_3Ma9xlfmtI-r_86iIdvq79g)
 

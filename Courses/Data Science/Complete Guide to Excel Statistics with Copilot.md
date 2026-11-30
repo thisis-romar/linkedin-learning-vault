@@ -41,7 +41,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Data%20Science/Complete%20Guide%20to%20Excel%20Statistics%20with%20Copilot.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Data%20Science/Complete%20Guide%20to%20Excel%20Statistics%20with%20Copilot.md)
 
 ![Complete Guide to Excel Statistics with Copilot](https://media.licdn.com/dms/image/v2/D4E0DAQHTDXpuIqUo4g/learning-public-crop_675_1200/B4EZThwkjAGgAY-/0/1738954394457?e=2147483647&amp;v=beta&amp;t=LT4SPB_5g-pS1jct-r_lugz3gc8U62rchA4lrompLIo)
 

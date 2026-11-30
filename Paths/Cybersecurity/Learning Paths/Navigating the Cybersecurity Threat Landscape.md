@@ -52,7 +52,7 @@ course_activity:
 created: '2026-05-03'
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Paths/Cybersecurity/Learning%20Paths/Navigating%20the%20Cybersecurity%20Threat%20Landscape.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Paths/Cybersecurity/Learning%20Paths/Navigating%20the%20Cybersecurity%20Threat%20Landscape.md)
 
 # Navigating the Cybersecurity Threat Landscape
 

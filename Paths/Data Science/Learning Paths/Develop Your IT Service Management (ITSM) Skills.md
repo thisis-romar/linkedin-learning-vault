@@ -44,7 +44,7 @@ course_activity:
 created: '2026-05-03'
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Paths/Data%20Science/Learning%20Paths/Develop%20Your%20IT%20Service%20Management%20(ITSM)%20Skills.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Paths/Data%20Science/Learning%20Paths/Develop%20Your%20IT%20Service%20Management%20%28ITSM%29%20Skills.md)
 
 # Develop Your IT Service Management (ITSM) Skills
 

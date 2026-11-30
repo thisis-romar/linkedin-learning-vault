@@ -29,7 +29,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Artificial%20Intelligence%20(AI)/Amplify%20Your%20Critical%20Thinking%20with%20Generative%20AI.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Artificial%20Intelligence%20%28AI%29/Amplify%20Your%20Critical%20Thinking%20with%20Generative%20AI.md)
 
 ![Amplify Your Critical Thinking with Generative AI](https://media.licdn.com/dms/image/v2/D560DAQGnlBu8p3T2nQ/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1704757669591?e=2147483647&amp;v=beta&amp;t=r5KbqCh7k37AA9B4D57gkTVzXP8QgrmiJvm3m-_oL6w)
 

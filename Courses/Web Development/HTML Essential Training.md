@@ -60,7 +60,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Web%20Development/HTML%20Essential%20Training.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Web%20Development/HTML%20Essential%20Training.md)
 
 ![HTML Essential Training](https://media.licdn.com/dms/image/v2/D4E0DAQEcLUxJ7yEa9g/learning-public-crop_675_1200/B4EZVEb4pzH0Ag-/0/1740609915762?e=2147483647&amp;v=beta&amp;t=FjGHD6-hKF9biWFtW-HmEN6h6HOXWx8OYHdxLqdfAvY)
 

@@ -32,7 +32,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Cybersecurity/Using%20Custom%20Meta%20Boxes%20in%20WordPress.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Cybersecurity/Using%20Custom%20Meta%20Boxes%20in%20WordPress.md)
 
 ![Using Custom Meta Boxes in WordPress](https://media.licdn.com/dms/image/v2/C560DAQEaanmvNCpt1Q/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1639506601351?e=2147483647&amp;v=beta&amp;t=dlaorsXV1vwvvGA0QOX7u_FiZQNZzvVQRAL5JENCi2w)
 

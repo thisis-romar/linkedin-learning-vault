@@ -37,7 +37,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Artificial%20Intelligence%20(AI)/RAG%20for%20Cybersecurity-%20Use%20Cases%20and%20Implementation.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Artificial%20Intelligence%20%28AI%29/RAG%20for%20Cybersecurity-%20Use%20Cases%20and%20Implementation.md)
 
 ![RAG for Cybersecurity: Use Cases and Implementation](https://media.licdn.com/dms/image/v2/D4E0DAQE11amsuV0i8w/learning-public-crop_675_1200/B4EZXYZ2LIGgAY-/0/1743092409901?e=2147483647&amp;v=beta&amp;t=FkPyTXmH20AleuXGeZnNeYfloYHyPMUKNWug92hnOaw)
 

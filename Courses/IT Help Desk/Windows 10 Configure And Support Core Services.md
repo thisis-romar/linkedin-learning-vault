@@ -29,7 +29,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/IT%20Help%20Desk/Windows%2010%20Configure%20And%20Support%20Core%20Services.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/IT%20Help%20Desk/Windows%2010%20Configure%20And%20Support%20Core%20Services.md)
 
 ![Windows 10 Configure And Support Core Services](https://media.licdn.com/dms/image/v2/C560DAQFWeE9toDLZ-A/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1638901954967?e=2147483647&amp;v=beta&amp;t=5DDsMvf2LBMeBnjcyg4TgzgS4LXAOFl0LQGjA0orAO8)
 

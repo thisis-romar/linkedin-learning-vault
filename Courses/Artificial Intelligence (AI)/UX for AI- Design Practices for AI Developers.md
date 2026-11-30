@@ -35,7 +35,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Artificial%20Intelligence%20(AI)/UX%20for%20AI-%20Design%20Practices%20for%20AI%20Developers.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Artificial%20Intelligence%20%28AI%29/UX%20for%20AI-%20Design%20Practices%20for%20AI%20Developers.md)
 
 ![UX for AI: Design Practices for AI Developers](https://media.licdn.com/dms/image/v2/D4D0DAQFiEQVxfaM3Mg/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1691161973383?e=2147483647&amp;v=beta&amp;t=FRnGt-pmxobjyMxUmxdoPc4yJnPX9EnL58wV6i9M-Uw)
 

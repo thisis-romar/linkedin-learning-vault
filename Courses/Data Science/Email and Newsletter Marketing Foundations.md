@@ -34,7 +34,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Data%20Science/Email%20and%20Newsletter%20Marketing%20Foundations.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Data%20Science/Email%20and%20Newsletter%20Marketing%20Foundations.md)
 
 ![Email and Newsletter Marketing Foundations](https://media.licdn.com/dms/image/v2/C560DAQFIvPWor5KA0A/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1567137323251?e=2147483647&amp;v=beta&amp;t=QlXpYR9H-s8dyspqX87IAtPGq2ZMm2C04ZogcfjqF64)
 

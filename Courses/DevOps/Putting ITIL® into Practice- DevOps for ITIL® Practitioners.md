@@ -34,7 +34,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/DevOps/Putting%20ITIL%C2%AE%20into%20Practice-%20DevOps%20for%20ITIL%C2%AE%20Practitioners.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/DevOps/Putting%20ITIL%C2%AE%20into%20Practice-%20DevOps%20for%20ITIL%C2%AE%20Practitioners.md)
 
 ![Putting ITIL® into Practice: DevOps for ITIL® Practitioners](https://media.licdn.com/dms/image/v2/D560DAQEJ9TTMVczZgw/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1708447720851?e=2147483647&amp;v=beta&amp;t=JMkqh1L9P9L2I5MB2-80PtiKhLGNImzdZ_eKHTCRkxY)
 

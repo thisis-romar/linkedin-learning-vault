@@ -32,7 +32,7 @@ course_activity:
 created: '2026-05-03'
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Paths/DevOps/Learning%20Paths/Continuous%20Integration-Continuous%20Delivery%20(CI-CD)%20with%20Jenkins.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Paths/DevOps/Learning%20Paths/Continuous%20Integration-Continuous%20Delivery%20%28CI-CD%29%20with%20Jenkins.md)
 
 # Continuous Integration/Continuous Delivery (CI/CD) with Jenkins
 

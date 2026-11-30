@@ -23,7 +23,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/DevOps/Lean%20Technology%20Strategy-%20Moving%20Fast%20With%20Defined%20Constraints.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/DevOps/Lean%20Technology%20Strategy-%20Moving%20Fast%20With%20Defined%20Constraints.md)
 
 ![Lean Technology Strategy: Moving Fast With Defined Constraints](https://media.licdn.com/dms/image/v2/C4E0DAQE63dzt3n5REw/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1567117545423?e=2147483647&amp;v=beta&amp;t=s7NmJxOAaYoi4MCgo4Np96RyYVEqCHdKH1jGdHUxa88)
 

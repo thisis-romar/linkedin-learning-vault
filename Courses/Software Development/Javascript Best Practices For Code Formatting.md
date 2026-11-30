@@ -27,7 +27,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Software%20Development/Javascript%20Best%20Practices%20For%20Code%20Formatting.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Software%20Development/Javascript%20Best%20Practices%20For%20Code%20Formatting.md)
 
 ![Javascript Best Practices For Code Formatting](https://media.licdn.com/dms/image/v2/D560DAQHdN0e3vJKDpQ/learning-public-crop_675_1200/B56ZbF5UuRGkAY-/0/1747076861533?e=2147483647&amp;v=beta&amp;t=19W5OcUTcULII8Qk1ApBLeqcmGZCyzh14SHA59mdMxs)
 

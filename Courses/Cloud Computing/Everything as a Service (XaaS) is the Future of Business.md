@@ -23,7 +23,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Cloud%20Computing/Everything%20as%20a%20Service%20(XaaS)%20is%20the%20Future%20of%20Business.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Cloud%20Computing/Everything%20as%20a%20Service%20%28XaaS%29%20is%20the%20Future%20of%20Business.md)
 
 ![Everything as a Service (XaaS) is the Future of Business](https://media.licdn.com/dms/image/v2/C4E0DAQEn0755Tz8meg/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1595977263026?e=2147483647&amp;v=beta&amp;t=tCQT9QlH9sLolyuUqHLaUwQ3YF_TYVtOFik5UCRBrsY)
 

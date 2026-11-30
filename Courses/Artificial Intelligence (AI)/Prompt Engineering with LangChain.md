@@ -35,7 +35,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Artificial%20Intelligence%20(AI)/Prompt%20Engineering%20with%20LangChain.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Artificial%20Intelligence%20%28AI%29/Prompt%20Engineering%20with%20LangChain.md)
 
 ![Prompt Engineering with LangChain](https://media.licdn.com/dms/image/v2/D560DAQHu5CCKBy4pyA/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1713212432463?e=2147483647&amp;v=beta&amp;t=IYFJ7ivG7FaMm2fPpWCfZiBWLW_ckaXzz2Q58sD-r0k)
 

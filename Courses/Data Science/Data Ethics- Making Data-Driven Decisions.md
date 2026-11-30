@@ -33,7 +33,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Data%20Science/Data%20Ethics-%20Making%20Data-Driven%20Decisions.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Data%20Science/Data%20Ethics-%20Making%20Data-Driven%20Decisions.md)
 
 ![Data Ethics: Making Data-Driven Decisions](https://media.licdn.com/dms/image/v2/C560DAQH5bKMkxYAYxA/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1644606814036?e=2147483647&amp;v=beta&amp;t=BZdzlrx7ALv9QBKEOeuaTNVMfukAeIoCoSu9iPozW_I)
 

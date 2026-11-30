@@ -38,7 +38,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Cloud%20Computing/Cybersecurity%20Awareness-%20AI.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Cloud%20Computing/Cybersecurity%20Awareness-%20AI.md)
 
 ![Cybersecurity Awareness: AI](https://media.licdn.com/dms/image/v2/D4D0DAQGhAAbEq9iM4Q/learning-public-crop_675_1200/B4DZZApE5gG8AY-/0/1744841233017?e=2147483647&amp;v=beta&amp;t=ETlTkqGimQmbQXqSUJTi9dbDdCJZ3jYa9P0Sa2QDJNw)
 

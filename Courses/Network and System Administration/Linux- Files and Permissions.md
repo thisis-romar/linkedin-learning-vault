@@ -29,7 +29,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Network%20and%20System%20Administration/Linux-%20Files%20and%20Permissions.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Network%20and%20System%20Administration/Linux-%20Files%20and%20Permissions.md)
 
 ![Linux: Files and Permissions](https://media.licdn.com/dms/image/v2/C560DAQHHLD8nck6tzA/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1623695334038?e=2147483647&amp;v=beta&amp;t=RXCr8DX8NaYvhnSvsBkwdc28EsXwcn9Dpc4ajEaOJU8)
 

@@ -35,7 +35,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Mobile%20Development/Xcode%2015%20Essential%20Training.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Mobile%20Development/Xcode%2015%20Essential%20Training.md)
 
 ![Xcode 15 Essential Training](https://media.licdn.com/dms/image/v2/D560DAQGYik8ZFXnpIQ/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1711149305087?e=2147483647&amp;v=beta&amp;t=3E-HNHG1MtzPh9Djjvq4OlC2WYTf6amA4kqydT1VHxo)
 

@@ -25,7 +25,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Artificial%20Intelligence%20(AI)/Deep%20Learning%20Fundamentals%20for%20Healthcare.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Artificial%20Intelligence%20%28AI%29/Deep%20Learning%20Fundamentals%20for%20Healthcare.md)
 
 ![Deep Learning Fundamentals for Healthcare](https://media.licdn.com/dms/image/v2/D4E0DAQHLvL9ul_FWwg/learning-public-crop_675_1200/B4EZWHE3d5HUAg-/0/1741727955118?e=2147483647&amp;v=beta&amp;t=X49Enfvm0NEG5-tyAzBPLpEkIog97lJ06DyJAT8zbfc)
 

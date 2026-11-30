@@ -39,7 +39,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Cloud%20Computing/Scalable%20Data%20Storage%20and%20Processing%20for%20AI%20Workloads.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Cloud%20Computing/Scalable%20Data%20Storage%20and%20Processing%20for%20AI%20Workloads.md)
 
 ![Scalable Data Storage and Processing for AI Workloads](https://media.licdn.com/dms/image/v2/D4E0DAQE1Qqi57VoW4Q/learning-public-crop_675_1200/B4EZVssGVvH0Ac-/0/1741285254779?e=2147483647&amp;v=beta&amp;t=GYjaq7OPlRcOb9ejTjf7yNoSGSNw6XDMOsrJ9XJzCTY)
 

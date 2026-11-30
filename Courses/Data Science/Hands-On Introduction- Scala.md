@@ -33,7 +33,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Data%20Science/Hands-On%20Introduction-%20Scala.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Data%20Science/Hands-On%20Introduction-%20Scala.md)
 
 ![Hands-On Introduction: Scala](https://media.licdn.com/dms/image/v2/D560DAQELF_sWWhlfzw/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1705617575948?e=2147483647&amp;v=beta&amp;t=cAx9x4WqbGhEO-4SyL9Hm1jCcQLLesNJMxHVJEToxKI)
 

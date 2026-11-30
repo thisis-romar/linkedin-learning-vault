@@ -35,7 +35,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Cybersecurity/Building%20Your%20Cybersecurity%20Talent%20Pipeline.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Cybersecurity/Building%20Your%20Cybersecurity%20Talent%20Pipeline.md)
 
 ![Building Your Cybersecurity Talent Pipeline](https://media.licdn.com/dms/image/v2/C560DAQHjivPM2MHi0g/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1656091209822?e=2147483647&amp;v=beta&amp;t=_NbplTQXpAbqAQSZJimXstAxzMHPmIBcCms_Oqp5mXc)
 

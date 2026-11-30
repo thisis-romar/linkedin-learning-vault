@@ -22,7 +22,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Web%20Development/Figma%20For%20Ux%20Design.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Web%20Development/Figma%20For%20Ux%20Design.md)
 
 ![Figma For Ux Design](https://media.licdn.com/dms/image/v2/D560DAQGKCRh3ZF49AA/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1706569088409?e=2147483647&amp;v=beta&amp;t=Zns0FYeIGEwhTEeZCaRJ3lnnSB_1LcOP9xebw3CVty4)
 

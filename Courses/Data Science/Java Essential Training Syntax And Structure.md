@@ -31,7 +31,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Data%20Science/Java%20Essential%20Training%20Syntax%20And%20Structure.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Data%20Science/Java%20Essential%20Training%20Syntax%20And%20Structure.md)
 
 ![Java Essential Training Syntax And Structure](https://media.licdn.com/dms/image/v2/D560DAQHJ39iKZdeJeg/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1724878410217?e=2147483647&amp;v=beta&amp;t=SNPFodc0nkml-jZeEtt0KAs-QEAP2ezO9qFoASAhsaY)
 

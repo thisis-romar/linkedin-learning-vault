@@ -30,7 +30,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Web%20Development/Advanced%20Django%20Project-%20Build%20High-Traffic%20Websites%20with%20Django.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Web%20Development/Advanced%20Django%20Project-%20Build%20High-Traffic%20Websites%20with%20Django.md)
 
 ![Advanced Django Project: Build High-Traffic Websites with Django](https://media.licdn.com/dms/image/v2/C560DAQHAN9_TtAzwNA/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1641428255827?e=2147483647&amp;v=beta&amp;t=OoNht7OMh7OnP5UaLtCek_xaeQ_WnzIyhRG7q929WbE)
 

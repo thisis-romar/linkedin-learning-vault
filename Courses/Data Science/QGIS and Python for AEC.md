@@ -35,7 +35,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Data%20Science/QGIS%20and%20Python%20for%20AEC.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Data%20Science/QGIS%20and%20Python%20for%20AEC.md)
 
 ![QGIS and Python for AEC](https://media.licdn.com/dms/image/v2/C560DAQHm9q1H_lQ6Ug/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1595962530536?e=2147483647&amp;v=beta&amp;t=LlCHhOnRDECiv4Fk8VdGq6p_KmJcm9CDpytSXq7bMJE)
 

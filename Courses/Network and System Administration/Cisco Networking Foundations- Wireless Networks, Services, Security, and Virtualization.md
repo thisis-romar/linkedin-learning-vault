@@ -31,7 +31,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Network%20and%20System%20Administration/Cisco%20Networking%20Foundations-%20Wireless%20Networks%2C%20Services%2C%20Security%2C%20and%20Virtualization.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Network%20and%20System%20Administration/Cisco%20Networking%20Foundations-%20Wireless%20Networks%2C%20Services%2C%20Security%2C%20and%20Virtualization.md)
 
 ![Cisco Networking Foundations: Wireless Networks, Services, Security, and Virtualization](https://media.licdn.com/dms/image/v2/C560DAQF5opf-JIT4Dg/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1665506796977?e=2147483647&amp;v=beta&amp;t=eMclgGaC59ST0BSw2WW0UtNe5LW7xVzBaMtKyZKNhYk)
 

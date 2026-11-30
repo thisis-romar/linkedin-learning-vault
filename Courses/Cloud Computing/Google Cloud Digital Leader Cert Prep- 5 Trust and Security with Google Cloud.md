@@ -35,7 +35,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Cloud%20Computing/Google%20Cloud%20Digital%20Leader%20Cert%20Prep-%205%20Trust%20and%20Security%20with%20Google%20Cloud.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Cloud%20Computing/Google%20Cloud%20Digital%20Leader%20Cert%20Prep-%205%20Trust%20and%20Security%20with%20Google%20Cloud.md)
 
 ![Google Cloud Digital Leader Cert Prep: 5 Trust and Security with Google Cloud](https://media.licdn.com/dms/image/v2/D4E0DAQHI27HDfYHu7Q/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1711389635804?e=2147483647&amp;v=beta&amp;t=ui9KcdgqGOrM9ob7N-p0f1vg5USB86bdmJMK7kagmLM)
 

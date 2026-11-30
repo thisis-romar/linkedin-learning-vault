@@ -40,7 +40,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Data%20Science/Strategic%20Thinking.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Data%20Science/Strategic%20Thinking.md)
 
 ![Strategic Thinking](https://media.licdn.com/dms/image/v2/D560DAQGJFjBHlbRjaA/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1687911200974?e=2147483647&amp;v=beta&amp;t=UTkulsN-j1uuWiLXWOWH9LU8yvvXRhhy0bciWN-xk_Y)
 

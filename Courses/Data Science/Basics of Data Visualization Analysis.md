@@ -37,7 +37,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Data%20Science/Basics%20of%20Data%20Visualization%20Analysis.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Data%20Science/Basics%20of%20Data%20Visualization%20Analysis.md)
 
 ![Basics of Data Visualization Analysis](https://media.licdn.com/dms/image/v2/D4E0DAQEVVcvJXVKIFA/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1706638056102?e=2147483647&amp;v=beta&amp;t=5bS8JWBCgqcGcLSBqBMbIIS8Ag46VktEiZ3jHIodgwI)
 

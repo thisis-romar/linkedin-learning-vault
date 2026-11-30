@@ -48,7 +48,7 @@ course_activity:
 created: '2026-05-03'
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Paths/Data%20Science/Learning%20Paths/Master%20Advanced%20Excel%20Data%20%26%20Analytics%20Skills.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Paths/Data%20Science/Learning%20Paths/Master%20Advanced%20Excel%20Data%20%26%20Analytics%20Skills.md)
 
 # Master Advanced Excel Data & Analytics Skills
 

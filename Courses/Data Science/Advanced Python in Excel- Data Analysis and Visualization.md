@@ -39,7 +39,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Data%20Science/Advanced%20Python%20in%20Excel-%20Data%20Analysis%20and%20Visualization.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Data%20Science/Advanced%20Python%20in%20Excel-%20Data%20Analysis%20and%20Visualization.md)
 
 ![Advanced Python in Excel: Data Analysis and Visualization](https://media.licdn.com/dms/image/v2/D4D0DAQENZljX71ArEQ/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1721771083260?e=2147483647&amp;v=beta&amp;t=NzkW1NlgfhULhS4HI4-zbAQZNMRODJgY5P7aBcmHf9c)
 

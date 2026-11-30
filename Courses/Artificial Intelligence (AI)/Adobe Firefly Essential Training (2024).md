@@ -35,7 +35,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Artificial%20Intelligence%20(AI)/Adobe%20Firefly%20Essential%20Training%20(2024).md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Artificial%20Intelligence%20%28AI%29/Adobe%20Firefly%20Essential%20Training%20%282024%29.md)
 
 ![Adobe Firefly Essential Training (2024)](https://media.licdn.com/dms/image/v2/D560DAQFp10iebFeFwA/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1719008950985?e=2147483647&amp;v=beta&amp;t=jeVMmpzlCZzjy9Q41Y95SDhtoWix7c3FGfHOJbGjH20)
 

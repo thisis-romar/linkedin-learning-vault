@@ -39,7 +39,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Artificial%20Intelligence%20(AI)/Building%20Generative%20AI%20Apps%20to%20Talk%20to%20Your%20Data.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Artificial%20Intelligence%20%28AI%29/Building%20Generative%20AI%20Apps%20to%20Talk%20to%20Your%20Data.md)
 
 ![Building Generative AI Apps to Talk to Your Data](https://media.licdn.com/dms/image/v2/D4E0DAQHUqCPEmlrWMw/learning-public-crop_675_1200/B4EZb4xRIlGUAY-/0/1747930387743?e=2147483647&amp;v=beta&amp;t=MB7KK_CZ5Nk3r-wlTm2UZ9Uk10d_pv-PmYYsCiYTbf8)
 

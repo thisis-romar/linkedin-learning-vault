@@ -33,7 +33,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Software%20Development/Practical%20GitHub%20Project%20Management%20and%20Collaboration.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Software%20Development/Practical%20GitHub%20Project%20Management%20and%20Collaboration.md)
 
 ![Practical GitHub Project Management and Collaboration](https://media.licdn.com/dms/image/v2/D560DAQED-m1hwFpEWw/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1686944899848?e=2147483647&amp;v=beta&amp;t=VnE1Lybft4PfkhKsuPymyh2Epl4MAN_ESCEQuXWLTXY)
 

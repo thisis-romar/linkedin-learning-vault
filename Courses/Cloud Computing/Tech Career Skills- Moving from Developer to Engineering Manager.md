@@ -41,7 +41,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Cloud%20Computing/Tech%20Career%20Skills-%20Moving%20from%20Developer%20to%20Engineering%20Manager.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Cloud%20Computing/Tech%20Career%20Skills-%20Moving%20from%20Developer%20to%20Engineering%20Manager.md)
 
 ![Tech Career Skills: Moving from Developer to Engineering Manager](https://media.licdn.com/dms/image/v2/C4E0DAQHWO-MrAlQlYQ/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1581710297848?e=2147483647&amp;v=beta&amp;t=iCNHPdpAHaWUUocgGTHURyVIIPudX95V76aQ_QSNCuM)
 

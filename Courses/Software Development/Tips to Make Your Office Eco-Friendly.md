@@ -31,7 +31,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/Software%20Development/Tips%20to%20Make%20Your%20Office%20Eco-Friendly.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/Software%20Development/Tips%20to%20Make%20Your%20Office%20Eco-Friendly.md)
 
 ![Tips to Make Your Office Eco-Friendly](https://media.licdn.com/dms/image/v2/D560DAQH0Yy4gOl3p1Q/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1685052444936?e=2147483647&amp;v=beta&amp;t=lmhU-4w952THtB6ZpQiW_9tDG6xdg8ZnhH4t3gD_fmE)
 

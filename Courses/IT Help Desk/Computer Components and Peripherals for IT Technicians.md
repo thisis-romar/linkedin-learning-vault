@@ -29,7 +29,7 @@ status: not-started
 created: 2026-05-03
 ---
 
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/Courses/IT%20Help%20Desk/Computer%20Components%20and%20Peripherals%20for%20IT%20Technicians.md)
+> <!-- lle:github-source --> [View this note for Obsidian](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/Courses/IT%20Help%20Desk/Computer%20Components%20and%20Peripherals%20for%20IT%20Technicians.md)
 
 ![Computer Components and Peripherals for IT Technicians](https://media.licdn.com/dms/image/v2/D560DAQHp9iAHclkIBA/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1693851737005?e=2147483647&amp;v=beta&amp;t=-_l9H3OGTOsGVL5q68WUFoTXRd9lkpuhzCxUADnfXso)
 
