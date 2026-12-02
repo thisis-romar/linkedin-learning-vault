@@ -2,7 +2,7 @@
 
 An Obsidian vault of course, path, instructor, skill, and glossary notes from the LinkedIn Learning Technology catalog. The `audit/blender-all-courses` branch also contains sanitized Blender audit reports.
 
-The companion [LinkedIn Learning Extractor](https://github.com/thisis-romar/linkedin-learning-extractor/tree/audit/blender-all-courses) generates the vault and contains the CLI, analytics tools, and technical audit notes. The existing generated note collection and the Blender audit have separate scopes: the audit did not add downloaded Blender assets or claim that the existing notes contain those assets.
+The companion [LinkedIn Learning Extractor (access required)](https://github.com/thisis-romar/linkedin-learning-extractor/tree/audit/blender-all-courses) generates the vault and contains the CLI, analytics tools, and technical audit notes. The existing generated note collection and the Blender audit have separate scopes: the audit did not add downloaded Blender assets or claim that the existing notes contain those assets.
 
 ## Blender audit — November 2026
 
@@ -41,7 +41,7 @@ The reports contain sanitized metadata only. They exclude session material, card
 - Refresh the dated catalog snapshot and cached observations only if a uniformly current snapshot is required.
 - Keep archive members, textures/dependencies, media and text fidelity, playback, compatibility, and asset-byte integrity unverified under the no-download constraint. The full asset denominator remains unknown.
 
-Production CLI account validation, retry/session handling, debug-output permissions, reusable audit tooling, and Linux CI remain separate work in the [extractor technical report](https://github.com/thisis-romar/linkedin-learning-extractor/blob/audit/blender-all-courses/docs/audits/blender-2026-11-11/README.md).
+Production CLI account validation, retry/session handling, debug-output permissions, reusable audit tooling, and Linux CI remain separate work in the [extractor technical report (access required)](https://github.com/thisis-romar/linkedin-learning-extractor/blob/audit/blender-all-courses/docs/audits/blender-2026-11-11/README.md).
 
 ## Open the vault
 
@@ -78,10 +78,11 @@ Course notes can include transcript callouts, timestamp links, semantic content 
 | Branch or destination                                                                                                 | Purpose                                                                                     |
 | --------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------- |
 | [`audit/blender-all-courses`](https://github.com/thisis-romar/linkedin-learning-vault/tree/audit/blender-all-courses) | Existing notes plus the sanitized Blender audit                                             |
-| [`main`](https://github.com/thisis-romar/linkedin-learning-vault/tree/main)                                           | Source vault in Obsidian wikilink format                                                    |
-| [`github-browse`](https://github.com/thisis-romar/linkedin-learning-vault/tree/github-browse)                         | Generated Markdown-link view of `main`; not the audit branch                                |
+| [`main`](https://github.com/thisis-romar/linkedin-learning-vault/tree/main)                                           | Default branch for browsing the main catalog on GitHub                                                    |
+| [`github-browse`](https://github.com/thisis-romar/linkedin-learning-vault/tree/github-browse)                         | Compatibility mirror of the GitHub catalog                                |
+| [`obsidian-browse`](https://github.com/thisis-romar/linkedin-learning-vault/tree/obsidian-browse) | Current Obsidian source for the main catalog |
 | [Quartz site](https://thisis-romar.github.io/linkedin-learning-vault)                                                 | A separately built GitHub Pages view; this audit did not verify or update its live contents |
 
-The configured [link-conversion workflow](.github/workflows/convert-links.yml) runs on pushes to `main` and force-updates `github-browse`. The [Quartz workflow](.github/workflows/quartz.yml) runs on pushes to `main` or manual dispatch and deploys a Pages artifact; it does not maintain a `gh-pages` content branch.
+This audit branch retains the legacy [link-conversion workflow](.github/workflows/convert-links.yml) and [Quartz workflow](.github/workflows/quartz.yml) from the snapshot. The current [publishing workflow](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/.github/workflows/convert-links.yml) builds both GitHub browsing branches from `obsidian-browse`. The [current Quartz workflow](https://github.com/thisis-romar/linkedin-learning-vault/blob/obsidian-browse/.github/workflows/quartz.yml) also reads `obsidian-browse` and deploys a GitHub Pages artifact.
 
-The current Quartz build copies selected catalog directories, strips transcript callouts, and does not copy `Audits/` or `Glossary/`. It is therefore not the publication path for these audit reports. Neither workflow is triggered by a push to `audit/blender-all-courses`. This audit did not invoke either workflow.
+The current Quartz build copies selected catalog directories, strips transcript callouts, and does not copy `Audits/` or `Glossary/`. It is therefore not the publication path for these audit reports. Pushes to `audit/blender-all-courses` leave the catalog and site publishing workflows idle.
