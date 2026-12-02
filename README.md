@@ -20,7 +20,8 @@ Start at [000 Map of Content](000%20Map%20of%20Content.md), [000 Glossary Index]
 | Software search group | 1 |
 | Local course collection | 1 |
 | Provider learning paths established by this query | 0 |
-| Generated Markdown notes, including indexes/conventions | 83 |
+| Markdown files counted by the vault validation report | 85 |
+| Tracked Markdown files, including repository documentation | 86 |
 
 The collection's title ordering supports navigation and engagement; it is not a LinkedIn learning path or a prerequisite sequence. The Blender software group is a search facet, not an asserted official provider topic. Similar course titles remain separate identities. The earlier all-language audit's 33 courses are a different scope and are preserved on [audit/blender-all-courses](https://github.com/thisis-romar/linkedin-learning-vault/tree/audit/blender-all-courses).
 
@@ -31,7 +32,7 @@ git clone --branch blender-only \
   https://github.com/thisis-romar/linkedin-learning-vault.git blender-vault
 ```
 
-Use **Open folder as vault**, choose `blender-vault/`, and enable the included community plugins after reviewing their source. The plugins are built from the [extractor's dedicated branch](https://github.com/thisis-romar/linkedin-learning-extractor/tree/feat/blender-only-vault).
+Use **Open folder as vault**, choose `blender-vault/`, and enable the included community plugins after reviewing their source. The plugins are built from the [extractor's dedicated branch (access required)](https://github.com/thisis-romar/linkedin-learning-extractor/tree/feat/blender-only-vault).
 
 Course notes provide chapter/lesson jumps, public course links, related courses, glossary mentions, and collection prev/next links. The graph defaults to hiding skill notes; clear the graph filter to include them. Four CSS snippets are enabled: `timestamps`, `note-types`, `graph-view`, and `tag-colors`.
 
@@ -45,7 +46,7 @@ The message “Private transcript is not installed or could not be verified” m
 npm run blender:install-cache -- --cache /path/to/your/private-cache --vault /path/to/blender-vault
 ```
 
-The installer verifies the complete selected cache before copying. Directories use mode `700` and files `600` on supported filesystems. Keep `.private/` and local plugin settings ignored by Git, and exclude full transcripts from any public sharing. Your own authorized session and private retrieval/preparation commands are documented in the [extractor README](https://github.com/thisis-romar/linkedin-learning-extractor/blob/feat/blender-only-vault/README.md#private-transcript-setup).
+The installer verifies the complete selected cache before copying. Directories use mode `700` and files `600` on supported filesystems. Keep `.private/` and local plugin settings ignored by Git, and exclude full transcripts from any public sharing. Your own authorized session and private retrieval/preparation commands are documented in the [extractor README (access required)](https://github.com/thisis-romar/linkedin-learning-extractor/blob/feat/blender-only-vault/README.md#private-transcript-setup).
 
 Normal Obsidian search covers public note metadata. Use **Search private transcripts** for captions. Timestamp links open LinkedIn Learning with `t` measured in seconds and may require your own sign-in. Private caches are local content and are not bundled with the GitHub mirror or any public site.
 
@@ -57,7 +58,7 @@ Glossary notes retain sources for available definitions and recomputed per-cours
 
 ## Build and validation
 
-The vault is generated from sanitized metadata and the [selection manifest](Reports/selection.json), using the extractor's `blender:prepare`, `blender:build`, `blender:install-cache`, and `blender:validate` commands. The template comes from vault main revision `fa97a813fdfe41acfa24445c5abfac3da29cdd76`.
+The vault is generated from sanitized metadata and the [selection manifest](Reports/selection.json), using the extractor's `blender:prepare`, `blender:build`, `blender:install-cache`, and `blender:validate` commands. The template comes from the former Obsidian source at revision `fa97a813fdfe41acfa24445c5abfac3da29cdd76`.
 
 See [feature parity](Reports/features.md), [structural validation](Reports/validation.json), [transcript readiness](Reports/transcript-readiness.json), and [Obsidian runtime checks](Reports/obsidian-runtime.json). The reports contain metadata, counts, methods, and hashes; raw authenticated evidence and full captions remain private. Nineteen cached default-lesson observations retain their original dates; 1,177 transcript lessons were freshly retrieved. No uniform-freshness or transcript-fidelity claim is made.
 
