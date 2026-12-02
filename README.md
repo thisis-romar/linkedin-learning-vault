@@ -1,61 +1,64 @@
-> <!-- lle:github-source --> [View this note on GitHub](https://github.com/thisis-romar/linkedin-learning-vault/blob/github-browse/README.md)
-
 # LinkedIn Learning Vault
 
-Obsidian knowledge vault with 3,600+ interlinked notes from the LinkedIn Learning Technology catalog.
+Obsidian knowledge vault with interlinked notes from the LinkedIn Learning Technology catalog.
 
-The [[30-60-90|VMC fixture-to-port roadmap]] starts with SQL and ETL, then uses the reconciled ports for reporting and business operations. [13-week plan](Roadmaps/vmc-week-by-week.md) · [Milestones](Roadmaps/30-60-90.md) · [Credential order, coverage and fees](Roadmaps/credentials.md) · [Three hands-on courses](Roadmaps/vmc-applied-practice.json)
+The [VMC fixture-to-port roadmap](Roadmaps/30-60-90.md) starts with SQL and ETL, then uses the reconciled ports for reporting and business operations. [13-week plan](Roadmaps/vmc-week-by-week.md) · [Credential order, coverage and fees](Roadmaps/credentials.md) · [Three hands-on courses](Roadmaps/vmc-applied-practice.json)
 
 | | Count |
 |---|---:|
-| Learning Paths + Certificates | 376 |
-| Courses (with transcripts) | 1,719 |
+| Learning paths | 315 |
+| Professional certificates | 59 |
+| Course notes | 1,728 |
+| Course notes with transcript callouts | 1,712 |
 | Instructors | 641 |
 | Skills | 916 |
+| Glossary notes | 799 |
 | LinkedIn Official Topics | 12 |
 
-> **You are on `main` or a study branch based on it.** The source vault uses Obsidian `[[wikilinks]]`. To follow those links on GitHub, browse the **[github-browse](../../tree/github-browse)** mirror of `main`. To view the vault as a website, visit the **[Quartz site](https://thisis-romar.github.io/linkedin-learning-vault)**.
+> **You are on `roadmaps/analytics-automation-business-analysis`.** This branch contains the VMC fixture-to-port study roadmap. Use the branch-specific clone below to open it in Obsidian.
 
 ## How to Access
 
 ### Open in Obsidian (recommended)
 
 ```bash
-git clone https://github.com/thisis-romar/linkedin-learning-vault.git
+git clone --branch roadmaps/analytics-automation-business-analysis https://github.com/thisis-romar/linkedin-learning-vault.git
 ```
 
 1. Open Obsidian → "Open folder as vault" → select the cloned folder
 2. Trust the vault when prompted
 3. Verify CSS snippets are enabled: Settings → Appearance → CSS snippets → enable `timestamps`, `note-types`, `graph-view`, and `tag-colors`
 4. Open `000 Map of Content.md` to start navigating
-5. Press `Ctrl+G` / `Cmd+G` to open the graph view (46 color groups pre-configured)
+5. In the command palette, run **Graph view: Open graph view**. The vault has 62 configured color groups.
 
 ### Web alternatives
 
 | Option | URL |
 |---|---|
-| Browse on GitHub (clickable links) | Switch to **[github-browse](../../tree/github-browse)** branch |
-| Browse on the web (full Quartz experience) | **[thisis-romar.github.io/linkedin-learning-vault](https://thisis-romar.github.io/linkedin-learning-vault)** |
+| Browse the main catalog on GitHub | [main](https://github.com/thisis-romar/linkedin-learning-vault/tree/main) |
+| Browse selected catalog sections on Quartz | **[thisis-romar.github.io/linkedin-learning-vault](https://thisis-romar.github.io/linkedin-learning-vault)** |
 
-## Branch Structure
+The Quartz site includes selected catalog sections. The glossary and transcript callouts are available in the vault.
 
-| Branch | Purpose |
-|--------|---------|
-| `main` | Source of truth — Obsidian `[[wikilinks]]` format. Clone this for local use. |
-| `github-browse` | Auto-generated — relative markdown links for browsing on GitHub. |
-| `gh-pages` | Auto-generated — Quartz static site deployed to GitHub Pages. |
+## Current publishing branches
 
-Both `github-browse` and `gh-pages` update automatically when `main` is pushed.
+- [`obsidian-browse`](https://github.com/thisis-romar/linkedin-learning-vault/tree/obsidian-browse) is the current Obsidian source.
+- [`main`](https://github.com/thisis-romar/linkedin-learning-vault/tree/main) is the default branch for GitHub browsing.
+- [`github-browse`](https://github.com/thisis-romar/linkedin-learning-vault/tree/github-browse) is the compatibility mirror.
+
+The publishing workflow regenerates both browsing branches from `obsidian-browse`.
 
 ## Vault Structure
 
+[Roadmaps](Roadmaps/) contains the study plan and credential notes.
+
 ```
-Paths/{Topic}/Learning Paths/     — 376 path notes grouped by LinkedIn topic
-Paths/{Topic}/Professional Certificates/
-Courses/                          — 1,719 course notes with full transcripts
+Paths/{Topic}/Learning Paths/     — 315 learning path notes grouped by LinkedIn topic
+Paths/{Topic}/Professional Certificates/ — 59 certificate notes
+Courses/                          — 1,728 course notes
 Instructors/                      — 641 instructor notes
 Skills/{Topic}/                   — 916 skill MOC notes, topic-colored
-Glossary/{Type}/                  — 916 glossary pages ranked by transcript mentions
+Glossary/{Type}/                  — 799 glossary notes
 Topics/                           — 12 LinkedIn official topic MOCs
 000 Map of Content.md             — Top-level index (start here)
 000 Glossary Index.md             — Glossary ranked by type and topic
@@ -63,4 +66,4 @@ Topics/                           — 12 LinkedIn official topic MOCs
 
 ## Generated By
 
-This vault is generated from [linkedin-learning-extractor](https://github.com/thisis-romar/linkedin-learning-extractor) via `npm run obsidian`.
+The base catalog is generated from [linkedin-learning-extractor (access required)](https://github.com/thisis-romar/linkedin-learning-extractor) via `npm run obsidian`.
