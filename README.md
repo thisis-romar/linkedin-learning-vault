@@ -42,6 +42,10 @@ git clone --branch obsidian-browse https://github.com/thisis-romar/linkedin-lear
 
 The Quartz site includes selected catalog sections. The glossary and transcript callouts are available in the vault.
 
+### Search transcript mentions
+
+The linked extractor can rank chapters and lessons by exact transcript mentions and export a report with timestamped excerpts. See [the transcript report instructions](AGENTS.md) for the local command and how to resume from its output.
+
 ## Branch Structure
 
 | Branch | Purpose |
