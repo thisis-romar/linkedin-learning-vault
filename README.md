@@ -8,8 +8,9 @@ Obsidian knowledge vault with interlinked notes from the LinkedIn Learning Techn
 |---|---:|
 | Learning paths | 315 |
 | Professional certificates | 59 |
-| Course notes | 1,719 |
+| Course notes | 1,721 |
 | Course notes with transcript callouts | 1,712 |
+| Course notes with reviewed lesson evidence | 2 |
 | Instructors | 641 |
 | Skills | 916 |
 | Glossary notes | 799 |
@@ -42,6 +43,13 @@ git clone --branch obsidian-browse https://github.com/thisis-romar/linkedin-lear
 
 The Quartz site includes selected catalog sections. The glossary and transcript callouts are available in the vault.
 
+### Bash scripting courses
+
+- [Learning Bash Scripting](Courses/Software%20Development/Learning%20Bash%20Scripting.md)
+- [Découvrir l’écriture de scripts en Bash](Courses/Software%20Development/D%C3%A9couvrir%20l%E2%80%99%C3%A9criture%20de%20scripts%20en%20Bash.md)
+
+Both notes include the complete lesson outline and link to original playback timestamps for the reviewed passages.
+
 ### Search transcript mentions
 
 The linked extractor can rank chapters and lessons by exact transcript mentions and export a report with timestamped excerpts. See [the transcript report instructions](AGENTS.md) for the local command and how to resume from its output.
@@ -61,7 +69,7 @@ Pushes to `obsidian-browse` regenerate both browsing branches.
 ```
 Paths/{Topic}/Learning Paths/     — 315 learning path notes grouped by LinkedIn topic
 Paths/{Topic}/Professional Certificates/ — 59 certificate notes
-Courses/                          — 1,719 course notes
+Courses/                          — 1,721 course notes
 Instructors/                      — 641 instructor notes
 Skills/{Topic}/                   — 916 skill MOC notes, topic-colored
 Glossary/{Type}/                  — 799 glossary notes
